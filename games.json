@@ -13545,5 +13545,21 @@
   "license": "Free to play (not open source; all rights PuffballsUnited)",
   "source": "https://github.com/Spaghettiboi67/flash-games",
   "description": "Pick your moves and help Henry break into the Toppat Clan's airship. Many endings, most of them bad."
+ },
+ {
+  "id": 100998,
+  "name": "Poly Track",
+  "author": "Kodub",
+  "authorLink": "https://www.kodub.com",
+  "path": "games/polytrack/index.html",
+  "cover": "covers/polytrack.png",
+  "special": [
+   "racing",
+   "3d"
+  ],
+  "license": "Free to play (not open source; all rights Kodub)",
+  "source": "https://www.kodub.com/apps/polytrack",
+  "description": "A high-speed low-poly racer with loops, jumps and a track editor. Version 0.6.3.",
+  "libraryDuplicate": true
  }
 ]
