@@ -51,7 +51,13 @@
         warningText.text = "This game is a multiplayer experience.\nand is best played with a mobile device\nand a computer with a big screen."
 
         //Initialize peer 
-        PeerObject = new Peer(makeid(),{key: PeerJSKey});
+        // GN 2.0: players meet through the GN 2.0 Server's own PeerJS lobby
+        // (PeerJS's old cloud server for this version is gone). Games are player-to-player.
+        PeerObject = new Peer(makeid(),{key: PeerJSKey, host: "data.learnresearch.org", port: 443, secure: true, path: "/ispy/",
+            config: {iceServers: [{urls: ["stun:stun.cloudflare.com:3478", "stun:stun.l.google.com:19302"]}]}});
+        // TURN too, when the server has it (for networks that block direct connections)
+        try { fetch("https://data.learnresearch.org/polytrack/iceServers").then(function (r) { return r.json(); })
+            .then(function (list) { if (Array.isArray(list) && list.length) PeerObject.options.config = {iceServers: list}; }).catch(function () {}); } catch (e) {}
 	}
 
 	exports.update = function() {

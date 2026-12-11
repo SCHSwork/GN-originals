@@ -1,6 +1,6 @@
 //These are variables and functions that should be accessable everywhere
 
-var PeerJSKey = 'ADD-YOUR-KEY-HERE'; //This is the key used to connect to the PeerCloud server
+var PeerJSKey = 'gn'; //This is the key used to connect to the PeerJS server (GN 2.0 Server, see WarningState.js)
 //Either sign up for a free one at http://peerjs.com/ or set up your own PeerCloud server
 var PeerObject;//the main PeerJS instance we use to connect
 var ConnObject;//once we connect succesfully, we use ConnObject to send and receive messages

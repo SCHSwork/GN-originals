@@ -755,13 +755,15 @@
   "path": "games/i-spy-a-ghost/index.html",
   "cover": "covers/i-spy-a-ghost.png",
   "special": [
+   "2 player",
    "puzzle"
   ],
   "license": "MIT",
   "licenseFile": "games/i-spy-a-ghost/LICENSE",
   "source": "https://github.com/OmarShehata/I-Spy-A-Ghost",
   "sourceCommit": "dc36cec249fd210de6ac65a76bd3060991e8b058",
-  "description": "Find the ghosts hiding in the haunted house."
+  "description": "Find the ghosts hiding in the haunted house. 2 players online: one shows their code, the other types it in.",
+  "multiplayer": true
  },
  {
   "id": 100048,
@@ -11130,7 +11132,8 @@
   "source": "https://wasm4.org/play/annoyingrobots",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "A compact WASM-4 adaptation of an old board game.",
-  "licenseFile": "games/wasm4/annoyingrobots/LICENSE.txt"
+  "licenseFile": "games/wasm4/annoyingrobots/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100811,
@@ -11210,7 +11213,8 @@
   "source": "https://wasm4.org/play/bombfighters",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "Player vs Player game where you try to explode your oponents! Let the best player win!",
-  "licenseFile": "games/wasm4/bombfighters/LICENSE.txt"
+  "licenseFile": "games/wasm4/bombfighters/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100816,
@@ -11338,7 +11342,8 @@
   "source": "https://wasm4.org/play/disk-0-madness",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "A WASM-4 game jam entry: a tiny retro game.",
-  "licenseFile": "games/wasm4/disk-0-madness/LICENSE.txt"
+  "licenseFile": "games/wasm4/disk-0-madness/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100825,
@@ -11594,7 +11599,8 @@
   "source": "https://wasm4.org/play/glowfish-chess",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "A simple chess implementation. Can be played against another player (Player 2) or against a simple CPU player.",
-  "licenseFile": "games/wasm4/glowfish-chess/LICENSE.txt"
+  "licenseFile": "games/wasm4/glowfish-chess/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100844,
@@ -11722,7 +11728,8 @@
   "source": "https://wasm4.org/play/kittygame",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "Find the kitties!! Move with arrow keys, jump / use cards with buttons. Supports 2-4 player netplay multiplayer. Enjoy!",
-  "licenseFile": "games/wasm4/kittygame/LICENSE.txt"
+  "licenseFile": "games/wasm4/kittygame/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100854,
@@ -12010,7 +12017,8 @@
   "source": "https://wasm4.org/play/miniciv",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "A Civilization style singleplayer and multiplayer game.  See the github repo for instructions.",
-  "licenseFile": "games/wasm4/miniciv/LICENSE.txt"
+  "licenseFile": "games/wasm4/miniciv/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100876,
@@ -12090,7 +12098,8 @@
   "source": "https://wasm4.org/play/pega-pega-the-game",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "This game is all about following each other around and firing!!!",
-  "licenseFile": "games/wasm4/pega-pega-the-game/LICENSE.txt"
+  "licenseFile": "games/wasm4/pega-pega-the-game/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100885,
@@ -12138,7 +12147,8 @@
   "source": "https://wasm4.org/play/ping",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "Move with arrow keys, lunge/catch with buttons. Supports 2-4 player local/netplay multiplayer. Enjoy!",
-  "licenseFile": "games/wasm4/ping/LICENSE.txt"
+  "licenseFile": "games/wasm4/ping/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100892,
@@ -12330,7 +12340,8 @@
   "source": "https://wasm4.org/play/shieldshooter",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "A simple platform shooter hacked together in a couple of afternoons to test the new WASM-4 netplay functionality.",
-  "licenseFile": "games/wasm4/shieldshooter/LICENSE.txt"
+  "licenseFile": "games/wasm4/shieldshooter/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100907,
@@ -12490,7 +12501,8 @@
   "source": "https://wasm4.org/play/starfighterarena",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "A multi-player only space battle.  Use the Starfighter Ship Creator to create your ship and use the generated security code to fight other players!",
-  "licenseFile": "games/wasm4/starfighterarena/LICENSE.txt"
+  "licenseFile": "games/wasm4/starfighterarena/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100921,
@@ -12506,7 +12518,8 @@
   "source": "https://wasm4.org/play/starshard-scavengers",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "A game made for WASM-4 Jam 2",
-  "licenseFile": "games/wasm4/starshard-scavengers/LICENSE.txt"
+  "licenseFile": "games/wasm4/starshard-scavengers/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100922,
@@ -12554,7 +12567,8 @@
   "source": "https://wasm4.org/play/tank-wars",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "A multiplayer 3D tank battle game written in C.",
-  "licenseFile": "games/wasm4/tank-wars/LICENSE.txt"
+  "licenseFile": "games/wasm4/tank-wars/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100925,
@@ -12570,7 +12584,8 @@
   "source": "https://wasm4.org/play/tankbattle",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "A multi-player only tank battle.  Drive your tank around the battlefield and destroy the enemy tanks.",
-  "licenseFile": "games/wasm4/tankbattle/LICENSE.txt"
+  "licenseFile": "games/wasm4/tankbattle/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100926,
@@ -12698,7 +12713,8 @@
   "source": "https://wasm4.org/play/to-the-core",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "Play as pant ant in TO THE CORE a semi-idle game journeying to the center of the",
-  "licenseFile": "games/wasm4/to-the-core/LICENSE.txt"
+  "licenseFile": "games/wasm4/to-the-core/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100935,
@@ -12714,7 +12730,8 @@
   "source": "https://wasm4.org/play/totally-not-sumo",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "\"Totally Not Sumo\" is definitively not a sumo game, but it's a game where you need to push your opponents out, while dealing with an controller duality.",
-  "licenseFile": "games/wasm4/totally-not-sumo/LICENSE.txt"
+  "licenseFile": "games/wasm4/totally-not-sumo/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100937,
@@ -12794,7 +12811,8 @@
   "source": "https://wasm4.org/play/ur",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "The Royal Game of Ur for the Wasm4",
-  "licenseFile": "games/wasm4/ur/LICENSE.txt"
+  "licenseFile": "games/wasm4/ur/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100942,
@@ -12810,7 +12828,8 @@
   "source": "https://wasm4.org/play/w4f",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "A tiny retro game for the WASM-4 fantasy console.",
-  "licenseFile": "games/wasm4/w4f/LICENSE.txt"
+  "licenseFile": "games/wasm4/w4f/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100943,
@@ -13002,7 +13021,8 @@
   "source": "https://wasm4.org/play/zoopzoop",
   "sourceCommit": "9d6c962785cfe3719d0245fd279ecbe98a4dbb63",
   "description": "Defend your meadows from Dick Dastardly Duck! Drop-in multiplayer with up to",
-  "licenseFile": "games/wasm4/zoopzoop/LICENSE.txt"
+  "licenseFile": "games/wasm4/zoopzoop/LICENSE.txt",
+  "multiplayer": true
  },
  {
   "id": 100959,
@@ -13560,6 +13580,23 @@
   "license": "Free to play (not open source; all rights Kodub)",
   "source": "https://www.kodub.com/apps/polytrack",
   "description": "A high-speed low-poly racer with loops, jumps and a track editor. Version 0.6.3.",
-  "libraryDuplicate": true
+  "libraryDuplicate": true,
+  "multiplayer": true
+ },
+ {
+  "id": 100999,
+  "name": "Join a WASM-4 Game",
+  "author": "WASM-4",
+  "authorLink": "https://wasm4.org",
+  "path": "games/wasm4/netplay/index.html",
+  "cover": "covers/wasm4/netplay.png",
+  "special": [
+   "wasm4"
+  ],
+  "license": "ISC",
+  "licenseFile": "games/wasm4/netplay/LICENSE.txt",
+  "source": "https://github.com/aduros/wasm4",
+  "description": "Type a join code to play in a friend's WASM-4 game online. The host gets the code from the WASM-4 menu (Enter) > Copy Netplay URL.",
+  "multiplayer": true
  }
 ]
