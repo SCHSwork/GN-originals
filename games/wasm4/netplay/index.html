@@ -72,7 +72,7 @@ function*ae(t,e){if(void 0!==t){let s=0;for(const i of t)yield e(i,s++)}}t.App=c
     <h1>Join a WASM-4 game</h1>
     <p>Ask the host for their join code. They get it from the WASM-4 menu (press Enter) &rarr; <b>Copy Netplay URL</b>.</p>
     <form id="gn-join-form" autocomplete="off">
-      <input id="gn-join-code" maxlength="12" placeholder="CODE" spellcheck="false" autofocus>
+      <input id="gn-join-code" maxlength="64" placeholder="CODE" spellcheck="false" autofocus>
       <button>Join</button>
     </form>
     <p class="gn-small">The host's game loads for you once you're connected.</p>
@@ -83,7 +83,7 @@ function*ae(t,e){if(void 0!==t){let s=0;for(const i of t)yield e(i,s++)}}t.App=c
     #gn-join p{max-width:32em;line-height:1.5;margin:0}
     #gn-join .gn-small{opacity:.6;font-size:.85em}
     #gn-join form{display:flex;gap:.5em;margin:.8em 0}
-    #gn-join input{font:inherit;font-size:1.6em;width:7em;text-align:center;text-transform:uppercase;letter-spacing:.15em;background:#0f2b38;color:#e0f8cf;border:2px solid #306850;padding:.25em}
+    #gn-join input{font:inherit;font-size:1.6em;width:7em;text-align:center;letter-spacing:.15em;background:#0f2b38;color:#e0f8cf;border:2px solid #306850;padding:.25em}
     #gn-join button{font:inherit;font-size:1.1em;background:#86c06c;color:#071821;border:0;padding:0 1em;cursor:pointer}
   </style>
   <script>
@@ -93,7 +93,7 @@ function*ae(t,e){if(void 0!==t){let s=0;for(const i of t)yield e(i,s++)}}t.App=c
       if (codeFrom()) { start(); return; }
       document.getElementById("gn-join-form").addEventListener("submit", function (ev) {
         ev.preventDefault();
-        var c = document.getElementById("gn-join-code").value.trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+        var c = document.getElementById("gn-join-code").value.replace(/\s+/g, "");   // as typed: codes from WASM-4's own lobby (used when the GN 2.0 Server is down) are case-sensitive; GN 2.0 codes work in any case
         if (!c) return;
         history.replaceState(null, "", location.pathname + location.search + "#?netplay=" + c);
         start();
