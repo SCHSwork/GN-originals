@@ -1,0 +1,3 @@
+Windows XP in React, by ShizukuIchi (sh1zuku)
+https://github.com/ShizukuIchi/winXP  (commit 856bb554b3667f62078010b4cee10cc2645761e1)
+MIT License, see LICENSE.txt. Built for GN 2.0 with "homepage": "." so it runs from any folder.
