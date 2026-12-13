@@ -460,17 +460,17 @@ function loadJSON(file, callback) {
 	}
 	request.onreadystatechange = function() {
 		if (request.readyState == 4) {
+			// GN 2.0: the old check compared Content-Length (bytes, and for a
+			// compressed answer the compressed size) with the text's length in
+			// characters, so a CDN that compresses JSON made it say the download
+			// failed every time. A JSON file that is cut off fails to parse instead.
 			if (request.status == 404)
 				console.log("ERROR: file '" + file + "' does not exist!");
+			else if (request.status >= 200 && request.status < 300) {
+				callback(request.responseText);
+			}
 			else {
-				var len = request.getResponseHeader("Content-Length");
-				if (len && request.responseText.length !== parseInt(len)) {
-					console.log(len, request.responseText.length);
-					alert("An error occured while downloading Emberwind, please clear your cache and try again.");
-				}
-				else {
-					callback(request.responseText);
-				}
+				alert("An error occured while downloading Emberwind, please clear your cache and try again.");
 			}
 		}
 	};
