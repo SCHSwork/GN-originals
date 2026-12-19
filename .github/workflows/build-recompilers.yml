@@ -106,6 +106,23 @@ jobs:
           python3 -m venv /w/py && . /w/py/bin/activate
           meson=$(sed -n 's/^MESON_VERSION *:= *//p' wine/libs.pins)
           pip install -q "meson${meson:+==$meson}" mako pyyaml packaging
+          # The saved build folders were made by an earlier run's user
+          git config --global --add safe.directory '*'
+          # musl.cc often refuses GitHub's runners: the musl cross toolchains it
+          # pins are fetched from mirrors instead (wine/dl.sh still checks each
+          # against its pinned sha256, so a mirror can't swap in anything else)
+          mkdir -p /w/cache/seed
+          for name in aarch64-linux-musl-cross.tgz x86_64-linux-musl-cross.tgz; do
+            [ -s "/w/cache/seed/$name" ] && continue
+            for u in "https://musl.cc/$name" "http://musl.cc/$name" \
+                     "https://web.archive.org/web/2026id_/https://musl.cc/$name" \
+                     "https://web.archive.org/web/2025id_/https://musl.cc/$name"; do
+              if curl -fsSL --connect-timeout 20 --retry 2 -o "/w/cache/seed/$name.tmp" "$u"; then
+                mv "/w/cache/seed/$name.tmp" "/w/cache/seed/$name"; echo "got $name from $u"; break
+              fi
+            done
+          done
+          export WINE32_DL_SEED=/w/cache/seed
           export CACHE=/w/cache EMSDK=/w/emsdk JOBS=$(nproc)
           case "$PART" in
             page) make page ;;
