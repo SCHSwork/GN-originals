@@ -120,7 +120,7 @@ jobs:
         if: steps.build.outcome != 'success'
         run: |
           [ -f build.log ] || exit 0
-          tail -n 25 build.log | sed 's/%/%25/g; s/\r//g' | while IFS= read -r line; do
+          grep -v "^+" build.log | tail -n 9 | sed 's/%/%25/g; s/\r//g' | while IFS= read -r line; do
             echo "::error title=${{ matrix.part }} build::${line:0:900}"
           done
           { echo "### End of the ${{ matrix.part }} build log"; echo '```'; tail -n 80 build.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
