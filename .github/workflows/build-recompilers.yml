@@ -82,7 +82,7 @@ jobs:
             python3 python3-venv python3-pip bison flex gettext gawk libtool autoconf automake \
             pkg-config cmake ninja-build file rsync unzip util-linux \
             gcc-mingw-w64-x86-64 gcc-mingw-w64-i686 g++-mingw-w64-x86-64 g++-mingw-w64-i686 \
-            wabt x11-xkb-utils >/dev/null
+            wabt x11-xkb-utils libexpat1-dev zlib1g-dev >/dev/null
           # LLVM 22 (clang and wasm-ld), from apt.llvm.org's bookworm repository
           curl -fsSL --retry 5 https://apt.llvm.org/llvm-snapshot.gpg.key -o /etc/apt/trusted.gpg.d/apt.llvm.org.asc
           echo "deb http://apt.llvm.org/bookworm/ llvm-toolchain-bookworm-22 main" > /etc/apt/sources.list.d/llvm.list
@@ -97,6 +97,8 @@ jobs:
           export CARGO_HOME=/w/cargo RUSTUP_HOME=/w/cargo/rustup PATH=/w/cargo/bin:$PATH
           [ -x /w/cargo/bin/rustup ] || curl -fsSL https://sh.rustup.rs | sh -s -- -y --no-modify-path --default-toolchain none
           cd /w/gex && rustup toolchain install && rustup show active-toolchain
+          # The kernel's shared-memory build needs nightly with its source (-Z build-std)
+          rustup toolchain install nightly --profile minimal --component rust-src --target wasm32-unknown-unknown
           command -v wasm-tools || cargo install --locked wasm-tools
           # emsdk at toolchain/pins' version
           ver=$(sed -n 's/^EMSCRIPTEN_VERSION *:= *//p' toolchain/pins)
