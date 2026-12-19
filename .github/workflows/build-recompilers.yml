@@ -1,0 +1,162 @@
+# Builds the engine behind GN 2.0's Recompilers page: Stellite's open-source fork
+# of Puter's gex (BrowserPorts/stellite-gex, AGPL-3.0), which runs Windows programs
+# in the browser by translating them to WebAssembly and drawing with WebGPU.
+#
+# Two parts, built side by side (each fits in GitHub's 6-hour limit, and each keeps
+# its finished steps in the cache, so a run that runs out of time picks up where it
+# stopped when it's run again):
+#   page: gex's page and runtime, with Mesa (OpenGL on WebGPU) and Xwayland
+#   wine: 64-bit Wine with WoW64 and a ready-made prefix
+# Both are uploaded as artifacts with a size report, so where to host them
+# (GN Originals through jsDelivr, or R2) can be decided from the real sizes.
+#
+# Run it from the Actions tab ("Build Recompilers engine" > Run workflow).
+name: Build Recompilers engine
+on:
+  # Also runs when this file changes, so a fix to the build starts it again
+  push:
+    branches: [main]
+    paths: [.github/workflows/build-recompilers.yml]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "stellite-gex commit to build"
+        default: "fff7a25eaa3b14ff87ae235fd1d678f161da8985"
+permissions:
+  contents: read
+env:
+  GEX_REF: ${{ inputs.ref || 'fff7a25eaa3b14ff87ae235fd1d678f161da8985' }}
+concurrency:
+  group: build-recompilers
+  cancel-in-progress: false
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [page, wine]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      # The runner has ~14 GB free; Wine, Mesa and their toolchains need more
+      - name: Make room
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+          sudo docker image prune --all --force >/dev/null || true
+          df -h /
+      - name: Get stellite-gex
+        run: |
+          git init -q gex && cd gex
+          git remote add origin https://github.com/BrowserPorts/stellite-gex
+          git fetch -q --depth 1 origin "$GEX_REF"
+          git checkout -q FETCH_HEAD
+          git log -1 --format='%H %cd'
+      # Everything the build fetches and every finished step is kept here
+      - uses: actions/cache/restore@v4
+        id: cache
+        with:
+          path: |
+            cache
+            emsdk
+            cargo
+            gex/target
+            gex/out
+          key: gex-${{ matrix.part }}-${{ env.GEX_REF }}-${{ github.run_id }}
+          restore-keys: |
+            gex-${{ matrix.part }}-${{ env.GEX_REF }}-
+            gex-${{ matrix.part }}-
+      # Debian bookworm: its MinGW is GCC 12, the one Wine's PE side must be built with
+      - name: Build ${{ matrix.part }}
+        id: build
+        continue-on-error: true
+        # Stops in time for the finished steps to be saved below
+        timeout-minutes: 310
+        run: |
+          mkdir -p cache emsdk cargo
+          cat > inside.sh <<'EOF'
+          set -euxo pipefail
+          export DEBIAN_FRONTEND=noninteractive
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends \
+            build-essential git curl ca-certificates gnupg lsb-release wget xz-utils zstd bzip2 \
+            python3 python3-venv python3-pip bison flex gettext gawk libtool autoconf automake \
+            pkg-config cmake ninja-build file rsync unzip util-linux \
+            gcc-mingw-w64-x86-64 gcc-mingw-w64-i686 g++-mingw-w64-x86-64 g++-mingw-w64-i686 \
+            wabt x11-xkb-utils >/dev/null
+          # LLVM 22 (clang and wasm-ld)
+          curl -fsSL https://apt.llvm.org/llvm.sh -o /tmp/llvm.sh
+          bash /tmp/llvm.sh 22 >/dev/null
+          export PATH=/usr/lib/llvm-22/bin:$PATH
+          # Node 22
+          curl -fsSL https://deb.nodesource.com/setup_22.x | bash - >/dev/null
+          apt-get install -y -qq nodejs >/dev/null
+          # Rust at the version rust-toolchain.toml names
+          export CARGO_HOME=/w/cargo RUSTUP_HOME=/w/cargo/rustup PATH=/w/cargo/bin:$PATH
+          [ -x /w/cargo/bin/rustup ] || curl -fsSL https://sh.rustup.rs | sh -s -- -y --no-modify-path --default-toolchain none
+          cd /w/gex && rustup toolchain install && rustup show active-toolchain
+          command -v wasm-tools || cargo install --locked wasm-tools
+          # emsdk at toolchain/pins' version
+          ver=$(sed -n 's/^EMSCRIPTEN_VERSION *:= *//p' toolchain/pins)
+          [ -d /w/emsdk/.git ] || git clone -q https://github.com/emscripten-core/emsdk /w/emsdk
+          (cd /w/emsdk && ./emsdk install "$ver" >/dev/null && ./emsdk activate "$ver" >/dev/null)
+          # Python tools the Wine libraries and Mesa build with
+          python3 -m venv /w/py && . /w/py/bin/activate
+          meson=$(sed -n 's/^MESON_VERSION *:= *//p' wine/libs.pins)
+          pip install -q "meson${meson:+==$meson}" mako pyyaml packaging
+          export CACHE=/w/cache EMSDK=/w/emsdk JOBS=$(nproc)
+          case "$PART" in
+            page) make page ;;
+            wine) make wine WINE64_MONO=1 ;;
+          esac
+          EOF
+          sudo docker run --rm -e PART=${{ matrix.part }} -v "$PWD:/w" debian:bookworm bash /w/inside.sh
+      # The build ran as root in its container
+      - name: Own the build files
+        if: always()
+        run: sudo chown -R "$(id -u):$(id -g)" . || true
+      # Saved even when the build stopped part way, so the next run continues from here
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            cache
+            emsdk
+            cargo
+            gex/target
+            gex/out
+          key: gex-${{ matrix.part }}-${{ env.GEX_REF }}-${{ github.run_id }}
+      - name: Collect the result
+        if: steps.build.outcome == 'success'
+        run: |
+          mkdir -p result
+          case "${{ matrix.part }}" in
+            page) cp -a gex/runtime/app/dist result/page ;;
+            wine)
+              set -a; . gex/out/wine.env; set +a
+              # The paths in wine.env are inside the build container (/w/...)
+              d=${WINE64_DIST/#\/w\//}; p=${WINE64_PREFIX/#\/w\//}
+              mkdir -p result/wine && cp -a "$d" result/wine/dist && cp -a "$p" result/wine/prefix ;;
+          esac
+          {
+            echo "## ${{ matrix.part }}"
+            echo '```'
+            du -sh result/*
+            echo "files: $(find result -type f | wc -l)"
+            echo "over 20 MB (too big for jsDelivr as one file):"
+            find result -type f -size +20M -printf '%s %p\n' | sort -rn | head -40
+            echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+          tar -C result -cf - . | zstd -T0 -10 > ${{ matrix.part }}.tar.zst
+          ls -la ${{ matrix.part }}.tar.zst
+      - uses: actions/upload-artifact@v4
+        if: steps.build.outcome == 'success'
+        with:
+          name: recompilers-${{ matrix.part }}
+          path: ${{ matrix.part }}.tar.zst
+          retention-days: 30
+      - name: Stopped before finishing
+        if: steps.build.outcome != 'success'
+        run: |
+          echo "The ${{ matrix.part }} build stopped before it finished (out of time, or an error above)." | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "What it finished is saved: run the workflow again to continue." | tee -a "$GITHUB_STEP_SUMMARY"
+          exit 1
