@@ -131,7 +131,7 @@ jobs:
           case "$PART" in
             page)
               # The kernel first on its own, so its errors are kept whole (make page hides them)
-              (cd /w/gex && GEX_ARCH= hosts/kernel/build.sh) > /w/kernel.log 2>&1 || echo "kernel build failed, see kernel.log"
+              (cd /w/gex && mkdir -p runtime/files/out/gex && GEX_ARCH= hosts/kernel/build.sh) > /w/kernel.log 2>&1 || echo "kernel build failed, see kernel.log"
               make page ;;
             wine) make wine WINE64_MONO=1 ;;
           esac
