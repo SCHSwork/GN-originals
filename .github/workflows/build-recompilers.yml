@@ -92,8 +92,8 @@ jobs:
           apt-get install -y -qq --no-install-recommends clang-22 lld-22 llvm-22 llvm-22-dev libclang-rt-22-dev >/dev/null
           export PATH=/usr/lib/llvm-22/bin:$PATH
           clang --version | head -1
-          # Node 22
-          curl -fsSL https://deb.nodesource.com/setup_22.x | bash - >/dev/null
+          # Node 24 (its V8 copies between 32- and 64-bit memories, which the kernel check needs)
+          curl -fsSL https://deb.nodesource.com/setup_24.x | bash - >/dev/null
           apt-get install -y -qq nodejs >/dev/null
           # Rust at the version rust-toolchain.toml names
           export CARGO_HOME=/w/cargo RUSTUP_HOME=/w/cargo/rustup PATH=/w/cargo/bin:$PATH
