@@ -22,6 +22,9 @@ on:
       ref:
         description: "stellite-gex commit to build"
         default: "fff7a25eaa3b14ff87ae235fd1d678f161da8985"
+      parts:
+        description: 'Which parts: ["page"], ["wine"] or ["page","wine"]'
+        default: '["page"]'
 permissions:
   contents: read
 env:
@@ -34,7 +37,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [page, wine]
+        # A push builds only the page: Wine is already built (run 6's artifact),
+        # and rebuilding it each time costs an hour and cache space
+        part: ${{ fromJSON(inputs.parts || '["page"]') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     steps:
@@ -116,17 +121,25 @@ jobs:
           # pins are fetched from mirrors instead (wine/dl.sh still checks each
           # against its pinned sha256, so a mirror can't swap in anything else)
           mkdir -p /w/cache/seed
-          for name in aarch64-linux-musl-cross.tgz x86_64-linux-musl-cross.tgz; do
+          urls_for() {
+            case $1 in
+              busybox-*) echo "https://busybox.net/downloads/$1 https://www.busybox.net/downloads/$1 https://web.archive.org/web/2026id_/https://busybox.net/downloads/$1" ;;
+              *) echo "https://musl.cc/$1 http://musl.cc/$1 https://web.archive.org/web/2026id_/https://musl.cc/$1 https://web.archive.org/web/2025id_/https://musl.cc/$1" ;;
+            esac
+          }
+          for name in aarch64-linux-musl-cross.tgz x86_64-linux-musl-cross.tgz busybox-1.37.0.tar.bz2; do
             [ -s "/w/cache/seed/$name" ] && continue
-            for u in "https://musl.cc/$name" "http://musl.cc/$name" \
-                     "https://web.archive.org/web/2026id_/https://musl.cc/$name" \
-                     "https://web.archive.org/web/2025id_/https://musl.cc/$name"; do
+            for u in $(urls_for "$name"); do
               if curl -fsSL --connect-timeout 20 --retry 2 -o "/w/cache/seed/$name.tmp" "$u"; then
                 mv "/w/cache/seed/$name.tmp" "/w/cache/seed/$name"; echo "got $name from $u"; break
               fi
             done
           done
           export WINE32_DL_SEED=/w/cache/seed
+          # Mesa's Tint (Dawn) build and wink's cache default to /tmp, which is
+          # thrown away with the container: in the saved cache they survive a
+          # run that runs out of time
+          export TMPDIR=/w/cache/tmp && mkdir -p "$TMPDIR"
           export CACHE=/w/cache EMSDK=/w/emsdk JOBS=$(nproc)
           case "$PART" in
             page)
