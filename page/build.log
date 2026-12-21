@@ -1,0 +1,847 @@
+Unable to find image 'debian:bookworm' locally
+bookworm: Pulling from library/debian
+7a0f09ed50fc: Pulling fs layer
+7a0f09ed50fc: Verifying Checksum
+7a0f09ed50fc: Download complete
+7a0f09ed50fc: Pull complete
+Digest: sha256:b67460dbc208490b4a9bc304fbf64bdbba683ac535343686e2fe5639eeffd9e6
+Status: Downloaded newer image for debian:bookworm
++ export DEBIAN_FRONTEND=noninteractive
++ DEBIAN_FRONTEND=noninteractive
++ apt-get update -qq
++ apt-get install -y -qq --no-install-recommends build-essential git curl ca-certificates gnupg lsb-release wget xz-utils zstd bzip2 python3 python3-venv python3-pip bison flex gettext gawk libtool autoconf automake pkg-config cmake ninja-build file rsync unzip util-linux gcc-mingw-w64-x86-64 gcc-mingw-w64-i686 g++-mingw-w64-x86-64 g++-mingw-w64-i686 wabt x11-xkb-utils libexpat1-dev zlib1g-dev
+debconf: delaying package configuration, since apt-utils is not installed
++ curl -fsSL --retry 5 https://apt.llvm.org/llvm-snapshot.gpg.key -o /etc/apt/trusted.gpg.d/apt.llvm.org.asc
++ echo 'deb http://apt.llvm.org/bookworm/ llvm-toolchain-bookworm-22 main'
++ apt-get update -qq
++ apt-get install -y -qq --no-install-recommends clang-22 lld-22 llvm-22 llvm-22-dev libclang-rt-22-dev
+debconf: delaying package configuration, since apt-utils is not installed
++ export PATH=/usr/lib/llvm-22/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ PATH=/usr/lib/llvm-22/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ clang --version
++ head -1
+Debian clang version 22.1.8 (1~deb12u1)
++ curl -fsSL https://deb.nodesource.com/setup_24.x
++ bash -
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+debconf: delaying package configuration, since apt-utils is not installed
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
++ apt-get install -y -qq nodejs
+debconf: delaying package configuration, since apt-utils is not installed
++ export CARGO_HOME=/w/cargo RUSTUP_HOME=/w/cargo/rustup PATH=/w/cargo/bin:/usr/lib/llvm-22/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ CARGO_HOME=/w/cargo
++ RUSTUP_HOME=/w/cargo/rustup
++ PATH=/w/cargo/bin:/usr/lib/llvm-22/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ '[' -x /w/cargo/bin/rustup ']'
++ cd /w/gex
++ rustup toolchain install
+info: using existing install for 1.96.0-x86_64-unknown-linux-gnu
+info: the active toolchain `1.96.0-x86_64-unknown-linux-gnu` has been installed
+info: it's active because: overridden by '/w/gex/rust-toolchain.toml'
+info: checking for self-update (current version: 1.29.4)
++ rustup show active-toolchain
+1.96.0-x86_64-unknown-linux-gnu (overridden by '/w/gex/rust-toolchain.toml')
++ rustup toolchain install nightly --profile minimal --component rust-src --target wasm32-unknown-unknown
+info: syncing channel updates for nightly-x86_64-unknown-linux-gnu
+info: latest update on 2026-12-21 for version 1.103.0-nightly (47a8f579a 2026-12-20)
+info: removing previous version of component rust-src
+info: removing previous version of component rust-std for target wasm32-unknown-unknown
+info: removing previous version of component cargo
+info: removing previous version of component clippy
+info: removing previous version of component rust-docs
+info: removing previous version of component rust-std
+info: removing previous version of component rustc
+info: removing previous version of component rustfmt
+info: downloading 8 components
+
+  nightly-x86_64-unknown-linux-gnu updated - rustc 1.103.0-nightly (47a8f579a 2026-12-20) (from rustc 1.103.0-nightly (1e69bab43 2026-12-19))
+
+info: checking for self-update (current version: 1.29.4)
+/w/cargo/bin/wasm-tools
++ command -v wasm-tools
+++ sed -n 's/^EMSCRIPTEN_VERSION *:= *//p' toolchain/pins
++ ver=6.0.1
++ '[' -d /w/emsdk/.git ']'
++ cd /w/emsdk
++ ./emsdk install 6.0.1
++ ./emsdk activate 6.0.1
++ python3 -m venv /w/py
++ . /w/py/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ '[' -n /usr/bin/bash -o -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ VIRTUAL_ENV=/w/py
+++ export VIRTUAL_ENV
+++ _OLD_VIRTUAL_PATH=/w/cargo/bin:/usr/lib/llvm-22/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/w/py/bin:/w/cargo/bin:/usr/lib/llvm-22/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(py) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(py) '
+++ export VIRTUAL_ENV_PROMPT
+++ '[' -n /usr/bin/bash -o -n '' ']'
+++ hash -r
+++ sed -n 's/^MESON_VERSION *:= *//p' wine/libs.pins
++ meson=1.5.2
++ pip install -q meson==1.5.2 mako pyyaml packaging
++ git config --global --add safe.directory '*'
++ mkdir -p /w/cache/seed
++ for name in aarch64-linux-musl-cross.tgz x86_64-linux-musl-cross.tgz busybox-1.37.0.tar.bz2
++ '[' -s /w/cache/seed/aarch64-linux-musl-cross.tgz ']'
++ continue
++ for name in aarch64-linux-musl-cross.tgz x86_64-linux-musl-cross.tgz busybox-1.37.0.tar.bz2
++ '[' -s /w/cache/seed/x86_64-linux-musl-cross.tgz ']'
++ continue
++ for name in aarch64-linux-musl-cross.tgz x86_64-linux-musl-cross.tgz busybox-1.37.0.tar.bz2
++ '[' -s /w/cache/seed/busybox-1.37.0.tar.bz2 ']'
++ continue
++ export WINE32_DL_SEED=/w/cache/seed
++ WINE32_DL_SEED=/w/cache/seed
++ export TMPDIR=/w/cache/tmp
++ TMPDIR=/w/cache/tmp
++ mkdir -p /w/cache/tmp
+++ nproc
++ export CACHE=/w/cache EMSDK=/w/emsdk JOBS=4
++ CACHE=/w/cache
++ EMSDK=/w/emsdk
++ JOBS=4
++ case "$PART" in
++ sed -i 's|"$ROOT/hosts/browser/build.sh" >/dev/null|"$ROOT/hosts/browser/build.sh"|' runtime/files/build-assets.sh
++ make page
+git -C /w/gex submodule update --init third_party/mesa third_party/opengl-registry
+Submodule 'third_party/opengl-registry' (https://github.com/KhronosGroup/OpenGL-Registry.git) registered for path 'third_party/opengl-registry'
+Cloning into '/w/gex/third_party/opengl-registry'...
+Submodule path 'third_party/opengl-registry': checked out 'e8f7cd0e35ac8d6f5667a021ff83d04b1fec41ef'
+[ /w/gex/runtime/node_modules/.package-lock.json -nt /w/gex/runtime/package-lock.json ] || (cd /w/gex/runtime && npm ci --no-audit --no-fund)
+
+added 21 packages in 934ms
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   bufferutil@4.1.0 (install: node-gyp-build)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+GEX_NO_REFRESH_DIST=1 PATH=/w/emsdk/upstream/emscripten:/w/emsdk/upstream/bin:$PATH /w/gex/runtime/files/build.sh --mp 
+
+== runtime and assets
+building the shim...
+   Compiling gex-abi v0.0.1 (/w/gex/crates/gex-abi)
+   Compiling gex-f80 v0.0.1 (/w/gex/crates/gex-f80)
+   Compiling gex-cgen v0.0.1 (/w/gex/crates/gex-cgen)
+   Compiling gex-atomic v0.0.1 (/w/gex/crates/gex-atomic)
+   Compiling gex-ld v0.0.1 (/w/gex/crates/gex-ld)
+   Compiling gex-ir v0.0.1 (/w/gex/crates/gex-ir)
+warning: unused import: `Reloc`
+  --> crates/gex-ld/src/link.rs:18:50
+   |
+18 | use crate::elf::{load, DynSym, Image, LoadError, Reloc};
+   |                                                  ^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling gex-isa v0.0.1 (/w/gex/crates/gex-isa)
+   Compiling gex-store v0.0.1 (/w/gex/crates/gex-store)
+warning: field `e_phoff` is never read
+   --> crates/gex-ld/src/elf.rs:502:5
+    |
+497 | struct Headers {
+    |        ------- field in this struct
+...
+502 |     e_phoff: usize,
+    |     ^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `ifunc` is never read
+  --> crates/gex-ld/src/link.rs:77:5
+   |
+71 | struct Def {
+   |        --- field in this struct
+...
+77 |     ifunc: bool,
+   |     ^^^^^
+   |
+   = note: `Def` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
+
+   Compiling gex-emit v0.0.1 (/w/gex/crates/gex-emit)
+   Compiling gex-key v0.0.1 (/w/gex/crates/gex-key)
+   Compiling gex-lift v0.0.1 (/w/gex/crates/gex-lift)
+warning: associated function `addr_ty` is never used
+    --> crates/gex-emit/src/tier1.rs:1753:8
+     |
+ 832 | impl<'a> Emitter<'a> {
+     | -------------------- associated function in this implementation
+...
+1753 |     fn addr_ty() -> ValType {
+     |        ^^^^^^^
+     |
+     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `gex-ld` (lib) generated 3 warnings (run `cargo fix --lib -p gex-ld` to apply 1 suggestion)
+   Compiling gex-fjit v0.0.1 (/w/gex/crates/gex-fjit)
+   Compiling gex-kernel v0.0.1 (/w/gex/crates/gex-kernel)
+   Compiling gex-wayland v0.0.1 (/w/gex/crates/gex-wayland)
+warning: variable does not need to be mutable
+   --> crates/gex-kernel/src/vfs/oss.rs:569:13
+    |
+569 |         let mut int = |m: &mut crate::GuestMem<'_>, f: &mut dyn FnMut(i32) -> i32| -> SysResult {
+    |             ----^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `host_file` is never read
+  --> crates/gex-kernel/src/stdio.rs:40:5
+   |
+30 | pub struct StdStream {
+   |            --------- field in this struct
+...
+40 |     host_file: bool,
+   |     ^^^^^^^^^
+   |
+   = note: `StdStream` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: methods `at_dir_path` and `sys_fcntl` are never used
+     --> crates/gex-kernel/src/syscalls.rs:11879:8
+      |
+10060 | impl Kernel {
+      | ----------- methods in this implementation
+...
+11879 |     fn at_dir_path(&self, dirfd: i32, p: &str) -> Result<String, Errno> {
+      |        ^^^^^^^^^^^
+...
+11996 |     fn sys_fcntl(&mut self, fd: i32, cmd: u64, arg: u64) -> SysResult {
+      |        ^^^^^^^^^
+
+warning: methods `epoll_of` and `guest_now_nanos` are never used
+     --> crates/gex-kernel/src/syscalls.rs:13068:8
+      |
+12861 | impl Kernel {
+      | ----------- methods in this implementation
+...
+13068 |     fn epoll_of(&self, fd: i32) -> Result<Arc<unix::EpollSet>, Errno> {
+      |        ^^^^^^^^
+...
+13208 |     fn guest_now_nanos(&mut self) -> u128 {
+      |        ^^^^^^^^^^^^^^^
+
+warning: `gex-emit` (lib) generated 1 warning
+   Compiling gex-xlate v0.0.1 (/w/gex/crates/gex-xlate)
+warning: variable does not need to be mutable
+    --> crates/gex-xlate/src/lib.rs:1115:9
+     |
+1115 |     let mut flush = |chunk: &mut Vec<Block>, pages: &mut PageTable, modules: &mut Vec<_>| {
+     |         ----^^^^^
+     |         |
+     |         help: remove this `mut`
+     |
+     = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `compat`
+    --> crates/gex-xlate/src/lib.rs:1648:21
+     |
+1648 | pub fn compat_scope(compat: bool) -> CompatScope {
+     |                     ^^^^^^ help: if this is intentional, prefix it with an underscore: `_compat`
+     |
+     = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `analyze_fn` is never used
+    --> crates/gex-xlate/src/summary.rs:1332:4
+     |
+1332 | fn analyze_fn(f: &Function, ctx: &Ctx) -> Summary {
+     |    ^^^^^^^^^^
+     |
+     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling gex-xwm v0.0.1 (/w/gex/crates/gex-xwm)
+warning: constant `X_SOCKETS` is never used
+  --> crates/gex-xwm/src/lib.rs:52:7
+   |
+52 | const X_SOCKETS: &[&str] = &["\0/tmp/.X11-unix/X0", "/tmp/.X11-unix/X0"];
+   |       ^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `gex-xwm` (lib) generated 1 warning
+   Compiling gex-dylink v0.0.1 (/w/gex/crates/gex-dylink)
+warning: `gex-xlate` (lib) generated 3 warnings (run `cargo fix --lib -p gex-xlate` to apply 2 suggestions)
+warning: `gex-kernel` (lib) generated 4 warnings (run `cargo fix --lib -p gex-kernel` to apply 1 suggestion)
+   Compiling gex-browser v0.0.1 (/w/gex/hosts/browser)
+warning: unused doc comment
+    --> hosts/browser/src/lib.rs:3388:1
+     |
+3388 | / /// nfds, readfds and writefds of the select in flight; nfds 0 means none.
+3389 | | /// Where `clock_gettime` was told to write, so the trace can read it back.
+     | |_--------------------------------------------------------------------------^
+     |   |
+     |   rustdoc does not generate documentation for macro invocations
+     |
+     = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+     = note: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused doc comment
+    --> hosts/browser/src/lib.rs:7996:1
+     |
+7996 | / /// A dispatch slot the host is being asked to write, or -1. A module's element
+7997 | | /// segments are passive, so its blocks reach the table only via `gexfillat`;
+7998 | | /// when a branch misses on a page this process already has a base for, the code
+7999 | | /// exists but is unwritten, so ask for the slot rather than re-lift the block.
+     | |_------------------------------------------------------------------------------^
+     |   |
+     |   rustdoc does not generate documentation for macro invocations
+     |
+     = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+    --> hosts/browser/src/lib.rs:8058:1
+     |
+8058 | /// The page the host is being asked about, so the answer can be attributed.
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ rustdoc does not generate documentation for macro invocations
+     |
+     = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+    --> hosts/browser/src/lib.rs:8087:1
+     |
+8087 | / /// How far into the page the fill should start, in slots.
+8088 | | ///
+8089 | | /// A fill writes `FILL_SPAN` slots from here rather than the whole page. See
+8090 | | /// `gex_abi::FILL_SPAN` for why.
+     | |_--------------------------------^
+     |   |
+     |   rustdoc does not generate documentation for macro invocations
+     |
+     = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+    --> hosts/browser/src/lib.rs:8097:1
+     |
+8097 | / /// The address that missed, for the fill the host is about to run. `FILL_FROM`
+8098 | | /// is it rounded to a span, which the module needs; this exact pc is how to see
+8099 | | /// whether the one slot the guest dispatches through came back written.
+     | |_-----------------------------------------------------------------------^
+     |   |
+     |   rustdoc does not generate documentation for macro invocations
+     |
+     = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:10144:1
+      |
+10144 | / /// A thread or a fork a wasm32 program's syscall staged without trapping
+10145 | | /// (`gex_wasmprog_staged`).
+10146 | | ///
+10147 | | /// Per Worker: the Worker whose syscall staged it is the one that must start
+10148 | | /// it (a fork's child is a copy of memory as the call left it; see
+10149 | | /// `gex_fork_pending`). Shared, a sibling thread's syscall took the flag and
+10150 | | /// the forking Worker never drained its child.
+      | |_----------------------------------------------^
+      |   |
+      |   rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:11314:1
+      |
+11314 | /// The four words that go with a claimed pid, plus the break.
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:11351:1
+      |
+11351 | / /// Where this Worker re-enters the guest, and why it stopped. Per Worker: on
+11352 | | /// the shared `Host` one thread's resume address overwrote another's, and a
+11353 | | /// Worker resumed at zero with a good pc in its own context.
+      | |_------------------------------------------------------------^
+      |   |
+      |   rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:11473:1
+      |
+11473 | / /// Which thread of this process *this Worker* is running.
+11474 | | ///
+11475 | | /// Per Worker rather than per process, and that is the whole of what makes a
+11476 | | /// thread a Worker: the thread table is shared -- it is in the memory, next
+...     |
+11481 | | /// Worker per process and this is exactly the field it replaces; against a
+11482 | | /// shared one there are several and a field would have been the bug.
+      | |_--------------------------------------------------------------------^
+      |   |
+      |   rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:11903:1
+      |
+11903 | / /// What this Worker claimed, so the three words it asks for afterwards are
+11904 | | /// the ones it took rather than whatever is staged by then.
+      | |_-----------------------------------------------------------^
+      |   |
+      |   rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:12554:1
+      |
+12554 | / /// `execve`: replace this process's image with another program's. Everything
+12555 | | /// not the image survives -- pid, parent, non-cloexec descriptors, cwd -- which
+12556 | | /// is what makes fork-then-exec work. Returns the entry point, or zero if the
+12557 | | /// program could not be loaded (the caller already has an errno).
+      | |_-----------------------------------------------------------------^
+      |   |
+      |   rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:16073:1
+      |
+16073 | / /// The syscall number the guest is inside, or the last one it was inside.
+16074 | | ///
+16075 | | /// A plain cell, deliberately: it is read after a crash, when the kernel
+16076 | | /// may still be borrowed by whatever crashed, and anything that took the
+16077 | | /// kernel to answer would panic instead of answering. This Worker's own:
+16078 | | /// what its reports and its JS ask is its own thread's call (one word every
+16079 | | /// Worker wrote at every call named another thread's in a report).
+      | |_------------------------------------------------------------------^
+      |   |
+      |   rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:16130:1
+      |
+16130 | / /// Set by [`trap`], cleared by [`gex_handoff`]. Per Worker: a shared static let
+16131 | | /// one Worker's trap flag be consumed by another's run loop.
+      | |_------------------------------------------------------------^
+      |   |
+      |   rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:17042:1
+      |
+17042 | / /// For a block at `start` that failed its page check: its page and the next
+17043 | | /// (an instruction across the boundary), wherever the page table numbers the
+17044 | | /// page and the directory does not name that base, get the directory entry
+17045 | | /// the page table says. Every heal outside a unit's install window is said:
+17046 | | /// since units are published once (`cgen::CLAIMED`) and list every page they
+17047 | | /// cover (`cgen::bridges`), none should happen, so a heal line is a bug
+17048 | | /// report (something numbered a page and left its entry unwritten).
+      | |_-------------------------------------------------------------------^
+      |   |
+      |   rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:17695:1
+      |
+17695 | / /// A dispatch miss: translate the block at `pc`, and everything reachable
+17696 | | /// from it, into a module for JS to instantiate.
+17697 | | ///
+17698 | | /// Lets a page ship a small module: only what the entry point reaches is
+...     |
+17704 | | /// its publish came back without its directory entry): say what dispatch
+17705 | | /// sees there, once per pc, the 64th time.
+      | |_------------------------------------------^
+      |   |
+      |   rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:17912:1
+      |
+17912 | /// The pc of the most recent dispatch miss, for the host's install check.
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+     --> hosts/browser/src/lib.rs:21751:1
+      |
+21751 | / /// The head of the pending queue, as three plain words read by JS between
+21752 | | /// handing the wasm stack back and taking it again, without touching the kernel
+21753 | | /// (which the reads cannot safely borrow).
+21754 | | ///
+...     |
+21758 | | /// overwrite each other's `(ptr, len, slots)` between the JS length check and
+21759 | | /// the pointer read, reaching `WebAssembly.compile` as an empty buffer.
+      | |_-----------------------------------------------------------------------^
+      |   |
+      |   rustdoc does not generate documentation for macro invocations
+      |
+      = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused import: `SurfaceInfo`
+  --> hosts/browser/src/wl.rs:20:36
+   |
+20 | use gex_wayland::{Buffers, Client, SurfaceInfo};
+   |                                    ^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Relaxed`
+  --> hosts/browser/src/vfork.rs:54:44
+   |
+54 | use std::sync::atomic::Ordering::{Acquire, Relaxed};
+   |                                            ^^^^^^^
+
+warning: variable does not need to be mutable
+   --> hosts/browser/src/waitq.rs:136:9
+    |
+136 |     let mut handle = |h: &Arc<dyn gex_kernel::vfs::FileHandle>, qs: &mut Vec<u32>| {
+    |         ----^^^^^^
+    |         |
+    |         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+    --> hosts/browser/src/lib.rs:6260:9
+     |
+6260 |     let mut u32at = |p: &mut usize| -> u32 {
+     |         ----^^^^^
+     |         |
+     |         help: remove this `mut`
+
+warning: variable does not need to be mutable
+    --> hosts/browser/src/lib.rs:8890:9
+     |
+8890 |     let mut out = [0u8; 256];
+     |         ----^^^
+     |         |
+     |         help: remove this `mut`
+
+warning: unreachable pattern
+    --> hosts/browser/src/lib.rs:9700:13
+     |
+9700 |             _ => {
+     |             ^ no value can reach this
+     |
+note: multiple earlier patterns match some of the same values
+    --> hosts/browser/src/lib.rs:9700:13
+     |
+9405 |             SyscallOutcome::Continue => 0,
+     |             ------------------------ matches some of the same values
+9406 |             SyscallOutcome::Resume(target) => {
+     |             ------------------------------ matches some of the same values
+...
+9440 |             SyscallOutcome::Exit(code) => exit_process(code),
+     |             -------------------------- matches some of the same values
+...
+9447 |             SyscallOutcome::Killed { signal, .. } => {
+     |             ------------------------------------- matches some of the same values
+...
+9700 |             _ => {
+     |             ^ ...and 5 other patterns collectively make this unreachable
+     = note: `#[warn(unreachable_patterns)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `canonical`
+    --> hosts/browser/src/lib.rs:9274:13
+     |
+9274 |         let canonical = if h.kernel.compat {
+     |             ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_canonical`
+     |
+     = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `nap`
+     --> hosts/browser/src/lib.rs:11661:9
+      |
+11661 |     let nap = std::sync::atomic::AtomicI32::new(0);
+      |         ^^^ help: if this is intentional, prefix it with an underscore: `_nap`
+
+warning: unused variable: `nap`
+     --> hosts/browser/src/lib.rs:11736:9
+      |
+11736 |     let nap = std::sync::atomic::AtomicI32::new(0);
+      |         ^^^ help: if this is intentional, prefix it with an underscore: `_nap`
+
+warning: unreachable pattern
+     --> hosts/browser/src/lib.rs:15281:9
+      |
+15281 |         _ => unreachable!("a class call parks only on a stream, a poll, a futex, a sleep, a socket, a signal or a child"),
+      |         ^ no value can reach this
+      |
+note: multiple earlier patterns match some of the same values
+     --> hosts/browser/src/lib.rs:15281:9
+      |
+15219 |         gex_kernel::BlockOp::ReadStream { handle, .. } => {
+      |         ---------------------------------------------- matches some of the same values
+...
+15225 |         gex_kernel::BlockOp::WriteStream { handle, .. } => Waiting::Write(Arc::clone(handle)),
+      |         ----------------------------------------------- matches some of the same values
+...
+15228 |         gex_kernel::BlockOp::Poll { deadline, .. } => Waiting::Net(deadline.map(|d| turn_now() + d.as_nanos() as u64)),
+      |         ------------------------------------------ matches some of the same values
+...
+15232 |         gex_kernel::BlockOp::FutexWait { table, uaddr, deadline, parked, val, shared_gen } => Waiting::Futex {
+      |         ---------------------------------------------------------------------------------- matches some of the same values
+...
+15281 |         _ => unreachable!("a class call parks only on a stream, a poll, a futex, a sleep, a socket, a signal or a child"),
+      |         ^ ...and 8 other patterns collectively make this unreachable
+
+warning: field `1` is never read
+    --> hosts/browser/src/lib.rs:2556:30
+     |
+2556 | struct Counting(Heap<false>, std::sync::atomic::AtomicUsize, Heap<true>);
+     |        --------              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |        |
+     |        field in this struct
+     |
+     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+help: consider changing the field to be of unit type to suppress this warning while preserving the field numbering, or remove the field
+     |
+2556 - struct Counting(Heap<false>, std::sync::atomic::AtomicUsize, Heap<true>);
+2556 + struct Counting(Heap<false>, (), Heap<true>);
+     |
+
+warning: function `size_class` is never used
+    --> hosts/browser/src/lib.rs:2567:4
+     |
+2567 | fn size_class(n: usize) -> usize {
+     |    ^^^^^^^^^^
+
+warning: fields `wayland` and `root` are never read
+    --> hosts/browser/src/lib.rs:4555:5
+     |
+4545 | struct Host {
+     |        ---- fields in this struct
+...
+4555 |     wayland: Option<crate::wl::WaylandDevice>,
+     |     ^^^^^^^
+4556 |     /// The root filesystem, kept so files can be added before the guest runs.
+4557 |     root: Arc<gex_kernel::vfs::TmpFs>,
+     |     ^^^^
+
+warning: function `image_pages_are_ours` is never used
+    --> hosts/browser/src/lib.rs:7538:4
+     |
+7538 | fn image_pages_are_ours(h: &Host) -> bool {
+     |    ^^^^^^^^^^^^^^^^^^^^
+
+warning: constant `LOW_END` is never used
+    --> hosts/browser/src/lib.rs:9904:7
+     |
+9904 | const LOW_END: u64 = gex_abi::DISPATCH_DIR_END;
+     |       ^^^^^^^
+
+warning: field `sp` is never read
+     --> hosts/browser/src/lib.rs:13444:5
+      |
+13435 | struct LinkedImage {
+      |        ----------- field in this struct
+...
+13444 |     sp: u64,
+      |     ^^
+
+warning: function `shared_module_at` is never used
+     --> hosts/browser/src/lib.rs:14058:4
+      |
+14058 | fn shared_module_at(
+      |    ^^^^^^^^^^^^^^^^
+
+warning: variant `Again` is never constructed
+     --> hosts/browser/src/lib.rs:14353:5
+      |
+14342 | enum Pick {
+      |      ---- variant in this enum
+...
+14353 |     Again,
+      |     ^^^^^
+
+warning: function `retire_code` is never used
+     --> hosts/browser/src/lib.rs:19817:15
+      |
+19817 | pub(crate) fn retire_code(j: &mut Jit, ranges: &[(u64, u64)]) {
+      |               ^^^^^^^^^^^
+
+warning: function `now` is never used
+  --> hosts/browser/src/lib.rs:83:8
+   |
+83 |     fn now() -> i64;
+   |        ^^^
+
+warning: function `k_fs_open` is never used
+   --> hosts/browser/src/lib.rs:523:8
+    |
+523 |     fn k_fs_open(path: gex_kernel::PAddr, path_len: u32, flags: u64, mode: u32) -> i32;
+    |        ^^^^^^^^^
+
+warning: function `k_fs_unlink` is never used
+   --> hosts/browser/src/lib.rs:548:8
+    |
+548 |     fn k_fs_unlink(path: gex_kernel::PAddr, path_len: u32) -> i32;
+    |        ^^^^^^^^^^^
+
+warning: function `k_fs_rmdir` is never used
+   --> hosts/browser/src/lib.rs:552:8
+    |
+552 |     fn k_fs_rmdir(path: gex_kernel::PAddr, path_len: u32) -> i32;
+    |        ^^^^^^^^^^
+
+warning: function `k_fs_rename` is never used
+   --> hosts/browser/src/lib.rs:554:8
+    |
+554 |     fn k_fs_rename(from: gex_kernel::PAddr, from_len: u32, to: gex_kernel::PAddr, to_len: u32, noreplace: u32) -> i32;
+    |        ^^^^^^^^^^^
+
+warning: function `k_fs_mksocket` is never used
+   --> hosts/browser/src/lib.rs:569:8
+    |
+569 |     fn k_fs_mksocket(path: gex_kernel::PAddr, path_len: u32) -> i32;
+    |        ^^^^^^^^^^^^^
+
+warning: function `k_stdin_write` is never used
+   --> hosts/browser/src/lib.rs:583:8
+    |
+583 |     fn k_stdin_write(at: gex_kernel::PAddr, len: u32) -> i32;
+    |        ^^^^^^^^^^^^^
+
+warning: function `k_stdin_eof` is never used
+   --> hosts/browser/src/lib.rs:586:8
+    |
+586 |     fn k_stdin_eof();
+    |        ^^^^^^^^^^^
+
+warning: function `k_slot_alloc` is never used
+   --> hosts/browser/src/lib.rs:609:8
+    |
+609 |     fn k_slot_alloc(count: u64) -> u64;
+    |        ^^^^^^^^^^^^
+
+warning: function `k_mod_for` is never used
+   --> hosts/browser/src/lib.rs:624:8
+    |
+624 |     fn k_mod_for(page: u64, key: u64, n: u32) -> u32;
+    |        ^^^^^^^^^
+
+warning: function `k_mod_for_object` is never used
+   --> hosts/browser/src/lib.rs:637:8
+    |
+637 |     fn k_mod_for_object(obj: u64, n: u32) -> u32;
+    |        ^^^^^^^^^^^^^^^^
+
+warning: function `k_last_kill_seq` is never used
+   --> hosts/browser/src/lib.rs:709:8
+    |
+709 |     fn k_last_kill_seq() -> u32;
+    |        ^^^^^^^^^^^^^^^
+
+warning: static `FIXED` is never used
+   --> hosts/browser/src/memmap.rs:256:8
+    |
+256 | static FIXED: AtomicU32 = AtomicU32::new(0);
+    |        ^^^^^
+
+warning: function `claim_fixed` is never used
+   --> hosts/browser/src/memmap.rs:259:8
+    |
+259 | pub fn claim_fixed(heap_base: u64) {
+    |        ^^^^^^^^^^^
+
+warning: function `leaves` is never used
+    --> hosts/browser/src/cgen.rs:3447:15
+     |
+3447 | pub(crate) fn leaves() -> u64 {
+     |               ^^^^^^
+
+warning: field `map` is never read
+  --> hosts/browser/src/sigs.rs:40:5
+   |
+26 | pub(crate) struct Home {
+   |                   ---- field in this struct
+...
+40 |     map: Arc<MapView>,
+   |     ^^^
+
+warning: creating a shared reference to mutable static
+    --> hosts/browser/src/lib.rs:8665:28
+     |
+8665 |         if (nr as usize) < COUNTS.len() {
+     |                            ^^^^^^^^^^^^ shared reference to mutable static
+     |
+     = note: shared references to mutable statics are dangerous; it's undefined behavior if the static is mutated or if a mutable reference is created for it while the shared reference lives
+     = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/static-mut-references.html>
+     = note: `#[warn(static_mut_refs)]` (part of `#[warn(rust_2024_compatibility)]`) on by default
+
+warning: creating a shared reference to mutable static
+    --> hosts/browser/src/lib.rs:8681:9
+     |
+8681 | /         COUNTS
+8682 | |             .iter()
+     | |___________________^ shared reference to mutable static
+     |
+     = note: shared references to mutable statics are dangerous; it's undefined behavior if the static is mutated or if a mutable reference is created for it while the shared reference lives
+     = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/static-mut-references.html>
+
+warning: creating a shared reference to mutable static
+    --> hosts/browser/src/lib.rs:8704:9
+     |
+8704 | /         SYS_NS
+8705 | |             .iter()
+     | |___________________^ shared reference to mutable static
+     |
+     = note: shared references to mutable statics are dangerous; it's undefined behavior if the static is mutated or if a mutable reference is created for it while the shared reference lives
+     = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/static-mut-references.html>
+
+warning: creating a shared reference to mutable static
+     --> hosts/browser/src/lib.rs:17566:17
+      |
+17566 | /                 HOT_N
+17567 | |                     .iter()
+      | |___________________________^ shared reference to mutable static
+      |
+      = note: shared references to mutable statics are dangerous; it's undefined behavior if the static is mutated or if a mutable reference is created for it while the shared reference lives
+      = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/static-mut-references.html>
+
+warning: creating a shared reference to mutable static
+     --> hosts/browser/src/lib.rs:22135:9
+      |
+22135 |         HOT_N.iter()
+      |         ^^^^^^^^^^^^ shared reference to mutable static
+      |
+      = note: shared references to mutable statics are dangerous; it's undefined behavior if the static is mutated or if a mutable reference is created for it while the shared reference lives
+      = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/static-mut-references.html>
+
+warning: `gex-browser` (lib) generated 57 warnings (run `cargo fix --lib -p gex-browser` to apply 8 suggestions)
+    Finished `release` profile [optimized + debuginfo] target(s) in 55.16s
+hosts/browser: 55938808 bytes
+  glue matches the shim: 41 imports supplied, 296 exports present
+  kernel: rebuilt alongside the shim
+  kernel supplies all 247 functions the shim imports, with matching types
+hosts/browser: 64255933 bytes (shared memory)
+error: failed to run custom build command for `gex-gl v0.0.1 (/w/gex/crates/gex-gl)`
+make: *** [Makefile:151: page] Error 1

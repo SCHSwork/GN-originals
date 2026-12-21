@@ -1,0 +1,136 @@
++ cd /w/gex
++ mkdir -p runtime/files/out/gex
++ GEX_ARCH=
++ hosts/kernel/build.sh
+warning: unused field `rust-version` in `workspace.package`
+  --> Cargo.toml:42:1
+   |
+42 | rust-version = "1.96"
+   | ^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.rust-version`
+warning: unused field `repository` in `workspace.package`
+  --> Cargo.toml:44:1
+   |
+44 | repository = "https://github.com/HeyPuter/gex"
+   | ^^^^^^^^^^
+   |
+help: consider removing the field `workspace.package.repository`
+warning: workspace (manifest) generated 2 warnings
+   Compiling compiler_builtins v0.1.160 (/w/cargo/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/compiler-builtins/compiler-builtins)
+   Compiling core v0.0.0 (/w/cargo/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core)
+   Compiling libc v0.2.191
+   Compiling object v0.39.1
+   Compiling std v0.0.0 (/w/cargo/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std)
+   Compiling rustc-std-workspace-core v1.99.0 (/w/cargo/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/rustc-std-workspace-core)
+   Compiling alloc v0.0.0 (/w/cargo/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc)
+   Compiling cfg-if v1.0.4
+   Compiling unwind v0.0.0 (/w/cargo/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/unwind)
+   Compiling memchr v2.8.3
+   Compiling adler2 v2.0.1
+   Compiling dlmalloc v0.2.14
+   Compiling rustc-demangle v0.1.28
+   Compiling rustc-literal-escaper v0.0.8
+   Compiling rustc-std-workspace-alloc v1.99.0 (/w/cargo/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/rustc-std-workspace-alloc)
+   Compiling panic_unwind v0.0.0 (/w/cargo/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/panic_unwind)
+   Compiling panic_abort v0.0.0 (/w/cargo/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/panic_abort)
+   Compiling gimli v0.34.0
+   Compiling std_detect v0.1.5 (/w/cargo/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std_detect)
+   Compiling miniz_oxide v0.9.1
+   Compiling hashbrown v0.17.1
+   Compiling addr2line v0.27.1
+   Compiling proc_macro v0.0.0 (/w/cargo/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/proc_macro)
+   Compiling gex-abi v0.0.1 (/w/gex/crates/gex-abi)
+   Compiling gex-ld v0.0.1 (/w/gex/crates/gex-ld)
+   Compiling gex-store v0.0.1 (/w/gex/crates/gex-store)
+warning: unused import: `Reloc`
+  --> crates/gex-ld/src/link.rs:18:50
+   |
+18 | use crate::elf::{load, DynSym, Image, LoadError, Reloc};
+   |                                                  ^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling gex-f80 v0.0.1 (/w/gex/crates/gex-f80)
+warning: field `e_phoff` is never read
+   --> crates/gex-ld/src/elf.rs:502:5
+    |
+497 | struct Headers {
+    |        ------- field in this struct
+...
+502 |     e_phoff: usize,
+    |     ^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `ifunc` is never read
+  --> crates/gex-ld/src/link.rs:77:5
+   |
+71 | struct Def {
+   |        --- field in this struct
+...
+77 |     ifunc: bool,
+   |     ^^^^^
+
+   Compiling gex-atomic v0.0.1 (/w/gex/crates/gex-atomic)
+   Compiling gex-kmem v0.0.1 (/w/gex/crates/gex-kmem)
+   Compiling gex-kernel v0.0.1 (/w/gex/crates/gex-kernel)
+warning: `gex-ld` (lib) generated 3 warnings (run `cargo fix --lib -p gex-ld` to apply 1 suggestion)
+warning: variable does not need to be mutable
+   --> crates/gex-kernel/src/vfs/oss.rs:569:17
+    |
+569 |         let mut int = |m: &mut crate::GuestMem<'_>, f: &mut dyn FnMut(i32) -> i32| -> SysResult {
+    |             ----^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `host_file` is never read
+  --> crates/gex-kernel/src/stdio.rs:40:5
+   |
+30 | pub struct StdStream {
+   |            --------- field in this struct
+...
+40 |     host_file: bool,
+   |     ^^^^^^^^^
+   |
+note: `host_file` is used in the expansion of the derive macro `Debug`, but this is intentionally ignored during dead code analysis
+  --> crates/gex-kernel/src/stdio.rs:29:10
+   |
+29 | #[derive(Debug)]
+   |          ^^^^^
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: methods `at_dir_path` and `sys_fcntl` are never used
+     --> crates/gex-kernel/src/syscalls.rs:11879:8
+      |
+10060 | impl Kernel {
+      | ----------- methods in this implementation
+...
+11879 |     fn at_dir_path(&self, dirfd: i32, p: &str) -> Result<String, Errno> {
+      |        ^^^^^^^^^^^
+...
+11996 |     fn sys_fcntl(&mut self, fd: i32, cmd: u64, arg: u64) -> SysResult {
+      |        ^^^^^^^^^
+
+warning: methods `epoll_of` and `guest_now_nanos` are never used
+     --> crates/gex-kernel/src/syscalls.rs:13068:8
+      |
+12861 | impl Kernel {
+      | ----------- methods in this implementation
+...
+13068 |     fn epoll_of(&self, fd: i32) -> Result<Arc<unix::EpollSet>, Errno> {
+      |        ^^^^^^^^
+...
+13208 |     fn guest_now_nanos(&mut self) -> u128 {
+      |        ^^^^^^^^^^^^^^^
+
+warning: `gex-kernel` (lib) generated 4 warnings (run `cargo fix --lib -p gex-kernel` to apply 1 suggestion)
+   Compiling gex-kernel-wasm v0.0.1 (/w/gex/hosts/kernel)
+    Finished `release` profile [optimized + partial debuginfo] target(s) in 37.07s
+  target/shared-kernel/wasm32-unknown-unknown/release/gex_kernel_wasm.wasm.p32: 20060495 bytes, imports env.process as its last memory
+  runtime/files/out/gex/gex_kernel.wasm: 20060515 bytes, imports env.process64 as its last memory
+  target/shared-kernel/wasm32-unknown-unknown/release/gex_kernel_wasm.wasm.p32: 20060495 bytes, imports env.process as its last memory
+  runtime/files/out/gex/gex_kernel.plain.wasm: 20060515 bytes, imports env.process64 as its last memory
