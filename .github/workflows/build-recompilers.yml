@@ -26,7 +26,7 @@ on:
         description: 'Which parts: ["page"], ["wine"] or ["page","wine"]'
         default: '["page"]'
 permissions:
-  contents: read
+  contents: write   # only to push build logs to the recompilers-logs branch
 env:
   GEX_REF: ${{ inputs.ref || 'fff7a25eaa3b14ff87ae235fd1d678f161da8985' }}
 concurrency:
@@ -143,6 +143,9 @@ jobs:
           export CACHE=/w/cache EMSDK=/w/emsdk JOBS=$(nproc)
           case "$PART" in
             page)
+              # The assets build throws away the shim script's output, which is
+              # where some of its failures are reported: keep it
+              sed -i 's|"$ROOT/hosts/browser/build.sh" >/dev/null|"$ROOT/hosts/browser/build.sh"|' runtime/files/build-assets.sh
               # The kernel first on its own, so its errors are kept whole (make page hides them)
               (cd /w/gex && mkdir -p runtime/files/out/gex && GEX_ARCH= hosts/kernel/build.sh) > /w/kernel.log 2>&1 || echo "kernel build failed, see kernel.log"
               make page ;;
@@ -162,10 +165,27 @@ jobs:
             done
           fi
           [ -f build.log ] || exit 0
-          { grep -v "^+" build.log | grep -E "^error|error\[|error:|FAILED|fatal|No such file|not found" | tail -n 6; grep -v "^+" build.log | tail -n 3; } | sed 's/%/%25/g; s/\r//g' | while IFS= read -r line; do
+          { grep -v "^+" build.log | grep -iE "^error|error\[|error:|fail|fatal|No such file|not found|NOT installed" | tail -n 6; grep -v "^+" build.log | tail -n 3; } | sed 's/%/%25/g; s/\r//g' | while IFS= read -r line; do
             echo "::error title=${{ matrix.part }} build::${line:0:900}"
           done
           { echo "### End of the ${{ matrix.part }} build log"; echo '```'; tail -n 80 build.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      # Build logs need a GitHub sign-in to read, so a failed build's logs go to
+      # the recompilers-logs branch, where anyone (and git) can read them
+      - name: Publish the logs
+        if: steps.build.outcome != 'success'
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" . || true
+          mkdir -p logs/${{ matrix.part }}
+          cp build.log kernel.log logs/${{ matrix.part }}/ 2>/dev/null || true
+          # the sub-builds' own logs (Mesa, Xwayland, Tint, Wine, assets)
+          find cache gex/target/web-build -maxdepth 3 -name '*.log' -size -20M -newer inside.sh 2>/dev/null |
+            while read -r f; do mkdir -p "logs/${{ matrix.part }}/$(dirname "$f")"; tail -c 2000000 "$f" > "logs/${{ matrix.part }}/$f"; done
+          cd logs
+          git init -q && git checkout -q -b recompilers-logs
+          echo "Run ${{ github.run_number }} (${{ github.sha }}), ${{ matrix.part }}: $(date -u)" > README.txt
+          git add -A
+          git -c user.name=SCHSwork -c user.email=stggnmath@gmail.com commit -qm "Logs of run ${{ github.run_number }} (${{ matrix.part }})"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" recompilers-logs
       # The build ran as root in its container
       - name: Own the build files
         if: always()
