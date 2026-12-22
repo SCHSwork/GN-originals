@@ -225,6 +225,19 @@ jobs:
           } | tee -a "$GITHUB_STEP_SUMMARY"
           tar -C result -cf - . | zstd -T0 -10 > ${{ matrix.part }}.tar.zst
           ls -la ${{ matrix.part }}.tar.zst
+      # The built page on its own branch, so it can be fetched with git, tested
+      # and served (artifacts need a GitHub sign-in to download)
+      - name: Publish the page to a branch
+        if: steps.build.outcome == 'success' && matrix.part == 'page'
+        run: |
+          cd result/page
+          find . -type f -printf '%s %p\n' | sort -rn > ../page-files.txt
+          git init -q && git checkout -q -b recompilers-page
+          cp ../page-files.txt FILES.txt
+          tail -n 60 ../../build.log > BUILD-TAIL.txt 2>/dev/null || true
+          git add -A
+          git -c user.name=SCHSwork -c user.email=stggnmath@gmail.com commit -qm "Recompilers page from run ${{ github.run_number }} (stellite-gex ${{ env.GEX_REF }})"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" recompilers-page
       - uses: actions/upload-artifact@v4
         if: steps.build.outcome == 'success'
         with:
