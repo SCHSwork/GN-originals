@@ -39,7 +39,7 @@ jobs:
       matrix:
         # A push builds only the page: Wine is already built (run 6's artifact),
         # and rebuilding it each time costs an hour and cache space
-        part: ${{ fromJSON(inputs.parts || '["page"]') }}
+        part: ${{ fromJSON(inputs.parts || '["page","wine"]') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     steps:
@@ -49,6 +49,10 @@ jobs:
           sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/local/share/boost
           sudo docker image prune --all --force >/dev/null || true
           df -h /
+      # This repo's own files (the Wine publishing script), at the workspace's top
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
       - name: Get stellite-gex
         run: |
           git init -q gex && cd gex
@@ -150,7 +154,17 @@ jobs:
               # The kernel first on its own, so its errors are kept whole (make page hides them)
               (cd /w/gex && mkdir -p runtime/files/out/gex && GEX_ARCH= hosts/kernel/build.sh) > /w/kernel.log 2>&1 || echo "kernel build failed, see kernel.log"
               make page ;;
-            wine) make wine WINE64_MONO=1 ;;
+            wine)
+              make wine WINE64_MONO=1
+              # Laid out for GN 2.0's page: stellite-gex's own page prefix and
+              # packer (as its tests make wine64.tar), then split for jsDelivr
+              set -a; . out/wine.env; set +a
+              rm -rf /w/wine-page /w/wine-pub && mkdir -p /w/wine-page
+              bash wine/page-prefix.sh "$WINE64_PREFIX" "$WINE64_DIST" /w/wine-page/pfx
+              python3 -I test/fixtures/wine/pack.py /w/wine-page/wine64.tar /w/wine-page/wine64-lazy.json ./wine64/ \
+                "$(realpath "$WINE64_DIST")=/wine64,dist,follow" "/w/wine-page/pfx=/pfx,pfx"
+              python3 -I /w/.github/recompilers/publish-wine.py /w/wine-page/wine64.tar /w/wine-page/wine64-lazy.json \
+                "$WINE64_DIST" /w/wine-page/pfx /w/wine-pub ;;
           esac
           EOF
           set -o pipefail
@@ -225,6 +239,18 @@ jobs:
           } | tee -a "$GITHUB_STEP_SUMMARY"
           tar -C result -cf - . | zstd -T0 -10 > ${{ matrix.part }}.tar.zst
           ls -la ${{ matrix.part }}.tar.zst
+      # Wine, laid out for the page, on its own branch: jsDelivr serves it by
+      # commit, the page's service worker joins any split files
+      - name: Publish Wine to a branch
+        if: steps.build.outcome == 'success' && matrix.part == 'wine'
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" wine-pub
+          cd wine-pub
+          git init -q && git checkout -q -b recompilers-wine
+          git add -A
+          git -c user.name=SCHSwork -c user.email=stggnmath@gmail.com commit -qm "64-bit Wine for the Recompilers page, run ${{ github.run_number }} (stellite-gex ${{ env.GEX_REF }})"
+          git -c http.postBuffer=1048576000 push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" recompilers-wine
+          du -sh . | tee -a "$GITHUB_STEP_SUMMARY"
       # The built page on its own branch, so it can be fetched with git, tested
       # and served (artifacts need a GitHub sign-in to download)
       - name: Publish the page to a branch
