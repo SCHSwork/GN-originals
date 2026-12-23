@@ -153,7 +153,13 @@ jobs:
               sed -i 's|"$ROOT/hosts/browser/build.sh" >/dev/null|"$ROOT/hosts/browser/build.sh"|' runtime/files/build-assets.sh
               # The kernel first on its own, so its errors are kept whole (make page hides them)
               (cd /w/gex && mkdir -p runtime/files/out/gex && GEX_ARCH= hosts/kernel/build.sh) > /w/kernel.log 2>&1 || echo "kernel build failed, see kernel.log"
-              make page ;;
+              make page
+              # The app library too: GN 2.0's own page starts programs with its
+              # start() (runtime/app/README.md), from relative URLs, so it works
+              # under /recompilers/ (gex's test pages ask for /assets/ and /gex/)
+              GEX_PAGE_MODE=mp runtime/app/build.sh --lib /w/gex/runtime/app/dist/lib
+              mkdir -p runtime/app/dist/vendor
+              cp runtime/vendor/zstddec/zstddec-stream.mjs runtime/app/dist/vendor/ ;;
             wine)
               make wine WINE64_MONO=1
               # Laid out for GN 2.0's page: stellite-gex's own page prefix and
