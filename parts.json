@@ -1,0 +1,34 @@
+{
+"wine64.tar": [
+92784640,
+5
+],
+"dist/lib/wine/x86_64-unix/wine.64.wasm": [
+24730555,
+2
+],
+"pfx/drive_c/windows/system32/icu.dll": [
+66196115,
+4
+],
+"pfx/drive_c/windows/system32/mshtml.dll": [
+30040648,
+2
+],
+"pfx/drive_c/windows/system32/wined3d.dll": [
+30902700,
+2
+],
+"pfx/drive_c/windows/syswow64/icu.dll": [
+54746660,
+3
+],
+"pfx/drive_c/windows/syswow64/mshtml.dll": [
+25749439,
+2
+],
+"pfx/drive_c/windows/syswow64/wined3d.dll": [
+26472690,
+2
+]
+}
