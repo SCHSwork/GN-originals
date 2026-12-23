@@ -1,0 +1,60 @@
+ 1478 |             const size_t from = bs > start ? bs : start, to = be < end ? be : end;
+      |                                                          ^~
+At top level:
+/w/gex/guest/gl/gexgl.c:1042:50: warning: ‘unmap_whole_bytes’ defined but not used [-Wunused-variable]
+ 1042 | static unsigned long long unmap_n, unmap_mirror, unmap_whole_bytes, unmap_map_bytes;
+      |                                                  ^~~~~~~~~~~~~~~~~
+done
+
+== Mesa (mt)
+  published /w/gex/runtime/files/out/gex/gex-wgpu-replay.js
+  published /w/gex/runtime/files/out/gex/gex-wgpu-replay.wasm
+  published /w/gex/runtime/files/out/gex/gex-wgpu-replay.deferred.wasm
+
+== Xwayland (mt)
+xwayland host tools: cached in /w/gex/target/web-build/xwl-host
+published into /w/gex/runtime/files/out/gex/xwayland
+built into /w/gex/target/web-build/xwl-mt
+/w/gex/runtime/app/build.sh --mp 
+
+== runtime/app/dist (mp)
+  runtime/app/dist: 53M
+/w/gex/runtime/app/dist
++ GEX_PAGE_MODE=mp
++ runtime/app/build.sh --lib /w/gex/runtime/app/dist/lib
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/runtime/vendor/zstddec/zstddec-stream.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+
+new URL('.', import.meta.url) doesn't exist at build time, it will remain unchanged to be resolved at runtime. If this is intended, you can use the /* @vite-ignore */ comment to suppress this warning.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/runtime/src/internal.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/zstd-late.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/runtime/vendor/zstddec/zstddec-stream.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/runtime/vendor/zstddec/zstddec-stream.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/zstd-late.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/runtime/vendor/zstddec/zstddec-stream.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:worker_threads" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/worker.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/worker.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/zstd-late.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/net-node.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/net-node.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:dgram" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/net-node.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:stream" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/net-node.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:url" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/net-node.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:net" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/net-node.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/runtime/vendor/zstddec/zstddec-stream.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:worker_threads" has been externalized for browser compatibility, imported by "/w/gex/runtime/src/kernel-worker.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/zstd-late.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/runtime/vendor/zstddec/zstddec-stream.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/xcache.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:worker_threads" has been externalized for browser compatibility, imported by "/w/gex/runtime/src/kernel.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/runtime/src/host/hostx.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:url" has been externalized for browser compatibility, imported by "/w/gex/runtime/src/host/hostx.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/runtime/vendor/zstddec/zstddec-stream.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/zstd-late.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:worker_threads" has been externalized for browser compatibility, imported by "/w/gex/runtime/src/host/runtime.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/xcache.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/runtime/src/host/hostx.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:url" has been externalized for browser compatibility, imported by "/w/gex/runtime/src/host/hostx.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin rolldown:vite-resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "/w/gex/hosts/browser/js/zstd-late.mjs". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+/w/gex/runtime/app/dist/lib/app.mjs
++ mkdir -p runtime/app/dist/vendor
++ cp runtime/vendor/zstddec/zstddec-stream.mjs runtime/app/dist/vendor/
