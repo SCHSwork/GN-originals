@@ -10,5 +10,8 @@
  "https://cdn.openttd.org/opengfx-releases/7.1/opengfx-7.1-all.zip": "928fcf34efd0719a3560cbab6821d71ce686b6315e8825360fba87a7a94d7846",
  "https://github.com/TheAssemblyArmada/Vanilla-Conquer/releases/download/latest/vanilla-conquer-release-win-msvc-x86_64-9103a8e.zip": "52365683e7a14732d838487a26ff6ed5c2c1bb4a59000fc40c611b6d574b9479",
  "https://raw.githubusercontent.com/TheAssemblyArmada/Vanilla-Conquer/9103a8e5aa9189ac222b74b5e439d0ae2c4fc39a/License.txt": "69162534e6d1bd22f953883d24d7763b73db81f726b03993b655db39ce28086c",
- "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles.zip": "8230c73f8c1b57ea59d954d423f29e174cccc9ecc010e36ba3222ae198fb12ca"
+ "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles.zip": "8230c73f8c1b57ea59d954d423f29e174cccc9ecc010e36ba3222ae198fb12ca",
+ "https://downloads.sourceforge.net/project/quakespasm/Windows/quakespasm-0.96.3_win64.zip": "ea041cb535cd38fba0bc0b5668da6c8a605b187067606c4da1d9644a13b19b5d",
+ "https://github.com/lavenderdotpet/LibreQuake/releases/download/v0.09-beta/full.zip": "623e463b35811216244f9ba15e0c45abc1765288650b5e3d36a899b35e4bcf3d",
+ "https://github.com/SuperTux/supertux/releases/download/v0.6.3/SuperTux-v0.6.3-win64.msi": "97502d37e9525a5aa184adf44f9da7cf3a89a96755b61a0de4ea6002c8c1e232"
 }
