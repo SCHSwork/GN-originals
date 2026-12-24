@@ -1,0 +1,12 @@
+{
+ "https://github.com/chocolate-doom/chocolate-doom/releases/download/chocolate-doom-3.1.0/chocolate-doom-3.1.0-win64.zip": "7de2fc8cc891773df4c67698174ad16167ad3d0cead793f7d7e9438abb2e2fd2",
+ "https://github.com/freedoom/freedoom/releases/download/v0.13.0/freedoom-0.13.0.zip": "3f9b264f3e3ce503b4fb7f6bdcb1f419d93c7b546f4df3e874dd878db9688f59",
+ "https://powdertoy.co.uk/Download/powder-win64.zip": "c96094e9f5ebb416cf1f1385830fbfb77792f89354af00880f7ebfdd8daa0dc0",
+ "https://github.com/tmewett/BrogueCE/releases/download/v1.15.1/BrogueCE-1.15.1-windows-x86_64.zip": "29dcbae1791156a040c9125d0a28ae97d67a09b22a52266af1c65e2918bede5f",
+ "https://github.com/angband/angband/releases/download/4.2.5/angband-4.2.5-win.zip": "60a529272a0321d9994fbde0ea42e2ab16cbaf6f4ad0c8e06b0451e588cbb5d0",
+ "https://www.nethack.org/download/3.6.7/nethack-367-win-x86.zip": "eed14e4a8f2cdc5bed6d220602b1649bcf9f89c3916330b298ef947d2539cb69",
+ "https://github.com/cxong/cdogs-sdl/releases/download/2.1.0/C-Dogs.SDL-2.1.0-win32.zip": "5c8138a06a50370642c8e7312ecedf919d8cfc1c959fa7f9439f130262650a46",
+ "https://cdn.openttd.org/openttd-releases/14.1/openttd-14.1-windows-win64.zip": "3db67e93afbf6cb46db0c1f0ec364fb28abb12ee867202b2c86775cf6a9eebf0",
+ "https://cdn.openttd.org/opengfx-releases/7.1/opengfx-7.1-all.zip": "928fcf34efd0719a3560cbab6821d71ce686b6315e8825360fba87a7a94d7846",
+ "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles.zip": "8230c73f8c1b57ea59d954d423f29e174cccc9ecc010e36ba3222ae198fb12ca"
+}
