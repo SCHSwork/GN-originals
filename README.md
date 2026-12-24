@@ -13,4 +13,5 @@ unchanged Windows download with its license files; `SOURCES.json` lists where ea
 | Angband 4.2.5 | GPL-2.0 or the Angband licence | https://github.com/angband/angband |
 | NetHack 3.6.7 | NetHack General Public License | https://github.com/NetHack/NetHack |
 | Simon Tatham's Portable Puzzle Collection | MIT | https://git.tartarus.org/?p=simon/puzzles.git |
+| Vanilla Conquer (redalert, tiberiandawn): engine only, no game files | GPL-3.0 with EA's added terms; SDL2 zlib, OpenAL Soft LGPL-2.0 | https://github.com/TheAssemblyArmada/Vanilla-Conquer |
 | wine-loader, wine-lazy.json | LGPL-2.1 (Wine) | https://github.com/BrowserPorts/wine-stellite |
