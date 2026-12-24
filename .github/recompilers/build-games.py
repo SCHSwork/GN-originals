@@ -28,6 +28,11 @@ GAMES = {
     ("https://cdn.openttd.org/openttd-releases/14.1/openttd-14.1-windows-win64.zip", "openttd-14.1-windows-win64/", ""),
     ("https://cdn.openttd.org/opengfx-releases/7.1/opengfx-7.1-all.zip", "", "", "baseset/"),
   ]),
+  # Engines only: EA opened the code (GPL-3.0), not the game's own files, which
+  # players add from their copy (games.json "bring"). The "latest" release moves:
+  # when it's gone, take the newest build and its License.txt.
+  "redalert": ("Red Alert", [("https://github.com/TheAssemblyArmada/Vanilla-Conquer/releases/download/latest/vanilla-conquer-release-win-msvc-x86_64-9103a8e.zip", "", r"vanillatd"), ("https://raw.githubusercontent.com/TheAssemblyArmada/Vanilla-Conquer/9103a8e5aa9189ac222b74b5e439d0ae2c4fc39a/License.txt", None, "")]),
+  "tiberiandawn": ("Tiberian Dawn", [("https://github.com/TheAssemblyArmada/Vanilla-Conquer/releases/download/latest/vanilla-conquer-release-win-msvc-x86_64-9103a8e.zip", "", r"vanillara"), ("https://raw.githubusercontent.com/TheAssemblyArmada/Vanilla-Conquer/9103a8e5aa9189ac222b74b5e439d0ae2c4fc39a/License.txt", None, "")]),
   "puzzles": ("Puzzles", [("https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles.zip", "", r"\.(hlp|cnt)$")]),
 }
 SUMS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "games.sha256.json"))) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "games.sha256.json")) else {}
@@ -78,7 +83,7 @@ def entries(data, strip, skip):
 for gid, (folder, sources) in GAMES.items():
     files = {}
     for url, strip, skip, *sub in sources:
-        for rel, data in entries(download(url), strip, skip):
+        for rel, data in ([(url.rsplit("/", 1)[1], download(url))] if strip is None else entries(download(url), strip, skip)):
             base = f"pfx/drive_c/{folder}/" + (sub[0] if sub else "")
             if rel in ("COPYING.txt", "CREDITS.txt") and len(sources) > 1: rel = "Freedoom-" + rel
             files[base + rel] = (data, 0o644)
