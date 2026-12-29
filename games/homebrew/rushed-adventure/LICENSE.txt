@@ -1,0 +1,7 @@
+Rushed Adventure! by João Baptista
+https://joaobapt.itch.io/rushed-adventure
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry joaobapt_rushed-adventure.
+The game file is unchanged.
+
+This game has no formal license. João Baptista released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

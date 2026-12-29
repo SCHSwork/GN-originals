@@ -1,0 +1,7 @@
+587 Squadron Advance by PogeSoft
+https://pogesoft.itch.io/587-squadron-advance
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry 587-squadron-advance.
+The game file is unchanged.
+
+This game has no formal license. PogeSoft released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

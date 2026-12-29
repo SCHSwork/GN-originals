@@ -1,0 +1,7 @@
+MagicBoy Advance by krnlyng
+https://krnlyng.itch.io/magicboy-advance
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry krnlyng_magicboy-advance.
+The game file is unchanged.
+
+This game has no formal license. krnlyng released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

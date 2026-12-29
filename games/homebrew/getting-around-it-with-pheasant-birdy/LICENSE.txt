@@ -1,0 +1,7 @@
+Getting Around It with Pheasant Birdy by Multiple authors
+https://hell-labs.itch.io/pheasant-gbajam24
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry hell-labs_pheasant-gbajam24.
+The game file is unchanged.
+
+This game has no formal license. Multiple authors released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

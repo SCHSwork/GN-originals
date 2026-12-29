@@ -1,0 +1,7 @@
+Dog Discoverer 2 by e9
+https://e9-gba.itch.io/dog-discoverer-2
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry dog-discoverer-2.
+The game file is unchanged.
+
+This game has no formal license. e9 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Nave gba by the dharex
+https://the-dharex.itch.io/nave-gba2
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry the-dharex_nave-gba2.
+The game file is unchanged.
+
+This game has no formal license. the dharex released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

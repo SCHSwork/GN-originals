@@ -1,0 +1,7 @@
+Tiny Relic Quest - GBA Edition by Soin GameDev
+https://soingamedev.itch.io/tiny-relic-quest-gba-edition
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry soingamedev_tiny-relic-quest-gba-edition.
+The game file is unchanged.
+
+This game has no formal license. Soin GameDev released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

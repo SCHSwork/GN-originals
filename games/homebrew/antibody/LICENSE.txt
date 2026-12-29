@@ -1,0 +1,7 @@
+Antibody by Pyro_Pyro, exelotl, ReyOruga, Pixel _Jamp
+https://pyro-pyro.itch.io/antibody
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry pyro-pyro_antibody.
+The game file is unchanged.
+
+This game has no formal license. Pyro_Pyro, exelotl, ReyOruga, Pixel _Jamp released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

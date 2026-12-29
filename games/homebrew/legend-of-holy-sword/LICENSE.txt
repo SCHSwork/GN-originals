@@ -1,0 +1,7 @@
+Legend of holy sword by Liang Guangyu
+https://liang-guangyu.itch.io/legend-of-holy-sword
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry legend-of-holy-sword.
+The game file is unchanged.
+
+This game has no formal license. Liang Guangyu released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

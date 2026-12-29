@@ -1,0 +1,7 @@
+Star Fortress Dendron by ScottLininger
+https://hh.gbdev.io/game/star-fortress
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry star-fortress.
+The game file is unchanged.
+
+This game has no formal license. ScottLininger released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

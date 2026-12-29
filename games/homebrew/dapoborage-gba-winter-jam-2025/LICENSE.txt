@@ -1,0 +1,7 @@
+Dapoborage (GBA Winter Jam 2025) by cereal fiend
+https://cereal-fiend.itch.io/gba-jam-demo-dapoborage
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry cereal-fiend_gba-jam-demo-dapoborage.
+The game file is unchanged.
+
+This game has no formal license. cereal fiend released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

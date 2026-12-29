@@ -1,0 +1,7 @@
+Kankandara no Mori(Forest of the Kankandara) by brave_orakio
+https://brave-orakio.itch.io/kankandara-no-moriforest-of-the-kankandara
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry kankandara-no-moriforest-of-the-kankandara.
+The game file is unchanged.
+
+This game has no formal license. brave_orakio released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Wizard Battle by Tito888
+https://tito888.itch.io/wizard-battle
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry tito888_wizard-battle.
+The game file is unchanged.
+
+This game has no formal license. Tito888 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

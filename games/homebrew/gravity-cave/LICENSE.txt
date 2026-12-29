@@ -1,0 +1,7 @@
+Gravity Cave by Ian8tor
+https://ian8tor.itch.io/gravity-cave
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry ian8tor_gravity-cave.
+The game file is unchanged.
+
+This game has no formal license. Ian8tor released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

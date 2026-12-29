@@ -1,0 +1,7 @@
+Beru by Simon 'Saikou' Sibley
+https://hh.gbdev.io/game/beru
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry beru.
+The game file is unchanged.
+
+This game has no formal license. Simon 'Saikou' Sibley released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

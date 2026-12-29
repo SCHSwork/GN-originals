@@ -1,0 +1,7 @@
+Rolling Eggs by Bump Dev
+https://bump-dev.itch.io/rolling-eggs
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry bump-dev_rolling-eggs.
+The game file is unchanged.
+
+This game has no formal license. Bump Dev released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

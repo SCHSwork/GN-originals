@@ -1,0 +1,7 @@
+Work Life by jeffzzq
+https://jeffzzq.itch.io/work-life
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry jeffzzq_work-life.
+The game file is unchanged.
+
+This game has no formal license. jeffzzq released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

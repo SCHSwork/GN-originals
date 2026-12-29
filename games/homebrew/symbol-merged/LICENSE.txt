@@ -1,0 +1,7 @@
+Symbol ★ Merged by copyrat90
+https://copyrat90.itch.io/sym-merged
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry sym-merged.
+The game file is unchanged.
+
+This game has no formal license. copyrat90 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

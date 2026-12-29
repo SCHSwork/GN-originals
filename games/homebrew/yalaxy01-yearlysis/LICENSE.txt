@@ -1,0 +1,7 @@
+YALAXY01-Yearlysis by MysteryStrawberry
+https://mysterystrawberry.itch.io/yalaxy01-yearlysis
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry yalaxy01-yearlysis.
+The game file is unchanged.
+
+This game has no formal license. MysteryStrawberry released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Chessnovice by Johnybot
+https://johnybot.itch.io/chessnovice
+A homebrew NES game from Homebrew Hub (https://hh.gbdev.io), database nesdev-org/homebrew-db, entry johnybot_chessnovice.
+The game file is unchanged.
+
+This game has no formal license. Johnybot released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

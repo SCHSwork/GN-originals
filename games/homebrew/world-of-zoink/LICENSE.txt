@@ -1,0 +1,7 @@
+World of Zoink by Sondre Agledahl
+https://colonelsalt.itch.io/zoink
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry colonelsalt_zoink.
+The game file is unchanged.
+
+This game has no formal license. Sondre Agledahl released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

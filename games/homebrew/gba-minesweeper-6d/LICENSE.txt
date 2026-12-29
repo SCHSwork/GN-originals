@@ -1,0 +1,7 @@
+GBA MINESWEEPER 6D by codename_B
+https://codename-b.itch.io/gba-minesweeper-6d
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry codename-b_gba-minesweeper-6d.
+The game file is unchanged.
+
+This game has no formal license. codename_B released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

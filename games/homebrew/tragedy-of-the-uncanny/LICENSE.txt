@@ -1,0 +1,7 @@
+Tragedy of the Uncanny by Daniel "MontyOnTheRun" Monteiro
+https://montyontherun.itch.io/tragedy-of-the-uncanny
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry montyontherun_tragedy-of-the-uncanny.
+The game file is unchanged.
+
+This game has no formal license. Daniel "MontyOnTheRun" Monteiro released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

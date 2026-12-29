@@ -1,0 +1,7 @@
+Comboboy v0.5 GBA by Joeri_R
+https://joeri-r.itch.io/comboboy-v05-gba
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry comboboy-v05-gba.
+The game file is unchanged.
+
+This game has no formal license. Joeri_R released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

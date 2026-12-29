@@ -1,0 +1,7 @@
+La Crypte de Pictavie by Théo Carrasco - EyeCrown - 13th Prog
+https://eyecrown.itch.io/la-crypte-de-pictavie
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry eyecrown_la-crypte-de-pictavie.
+The game file is unchanged.
+
+This game has no formal license. Théo Carrasco - EyeCrown - 13th Prog released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

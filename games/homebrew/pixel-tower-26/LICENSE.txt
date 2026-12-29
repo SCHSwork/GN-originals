@@ -1,0 +1,7 @@
+Pixel Tower 26 by romw314
+https://romw314.itch.io/pixeltower26-gba
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry romw314_pixeltower26-gba.
+The game file is unchanged.
+
+This game has no formal license. romw314 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

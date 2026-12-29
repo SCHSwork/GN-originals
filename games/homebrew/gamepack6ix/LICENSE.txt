@@ -1,0 +1,7 @@
+GamePack6ix by klokpack6ix
+https://klokpack6ix.itch.io/gamepack6ix
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry klokpack6ix_gamepack6ix.
+The game file is unchanged.
+
+This game has no formal license. klokpack6ix released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Cyber Rush by Pyro_Pyro
+https://pyro-pyro.itch.io/cyber-rush
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry cyber-rush.
+The game file is unchanged.
+
+This game has no formal license. Pyro_Pyro released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Tactus by zeta0134
+https://hh.gbdev.io/game/tactus
+A homebrew NES game from Homebrew Hub (https://hh.gbdev.io), database nesdev-org/homebrew-db, entry tactus.
+The game file is unchanged.
+
+This game has no formal license. zeta0134 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

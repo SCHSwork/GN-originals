@@ -1,0 +1,7 @@
+Aereven Advance by Dreamnoid
+https://dreamnoid.itch.io/aereven-advance
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry aereven-advance.
+The game file is unchanged.
+
+This game has no formal license. Dreamnoid released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

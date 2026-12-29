@@ -1,0 +1,7 @@
+Aurora Mission GBA by Rodrigo Rocha
+https://rodrigocard.itch.io/aurora-mission
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry rodrigocard_aurora-mission.
+The game file is unchanged.
+
+This game has no formal license. Rodrigo Rocha released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

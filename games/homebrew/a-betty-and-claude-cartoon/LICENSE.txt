@@ -1,0 +1,7 @@
+A Betty and Claude Cartoon by OutOfSync
+https://drkylstein.itch.io/a-betty-and-claude-cartoon
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry drkylstein_a-betty-and-claude-cartoon.
+The game file is unchanged.
+
+This game has no formal license. OutOfSync released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

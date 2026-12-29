@@ -1,0 +1,7 @@
+Luma by pmprog, shallan50k, maze/dsr
+https://pmprog.itch.io/luma-gba
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry luma.
+The game file is unchanged.
+
+This game has no formal license. pmprog, shallan50k, maze/dsr released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

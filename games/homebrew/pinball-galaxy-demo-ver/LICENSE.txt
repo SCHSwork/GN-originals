@@ -1,0 +1,7 @@
+Pinball Galaxy Demo Ver by Sarai Takemoto
+https://saraitakemoto.itch.io/pinball-galaxy-demo-ver
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry saraitakemoto_pinball-galaxy-demo-ver.
+The game file is unchanged.
+
+This game has no formal license. Sarai Takemoto released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

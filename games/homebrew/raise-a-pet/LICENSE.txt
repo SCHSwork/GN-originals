@@ -1,0 +1,7 @@
+Raise A Pet by Pyrochrome@itch
+https://pyrochromeitch.itch.io/raiseapet
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry pyrochromeitch_raiseapet.
+The game file is unchanged.
+
+This game has no formal license. Pyrochrome@itch released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

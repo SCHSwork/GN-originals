@@ -1,0 +1,7 @@
+Knock Time by Stuck Pixel Studio, Negoro_Sama, Nabo Games, Luife
+https://stuck-pixel-studio.itch.io/knock-time
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry stuck-pixel-studio_knock-time.
+The game file is unchanged.
+
+This game has no formal license. Stuck Pixel Studio, Negoro_Sama, Nabo Games, Luife released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+AR3NA Circuit by Drunk Yeti Studio
+https://hh.gbdev.io/game/ar3na-circuit
+A homebrew NES game from Homebrew Hub (https://hh.gbdev.io), database nesdev-org/homebrew-db, entry ar3na-circuit.
+The game file is unchanged.
+
+This game has no formal license. Drunk Yeti Studio released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

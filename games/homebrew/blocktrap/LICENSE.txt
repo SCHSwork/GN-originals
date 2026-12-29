@@ -1,0 +1,7 @@
+Blocktrap by Didou
+https://hh.gbdev.io/game/blocktrap
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry blocktrap.
+The game file is unchanged.
+
+This game has no formal license. Didou released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+The Space Project Ship by INTJT2
+https://intjt2.itch.io/sps
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry intjt2_sps.
+The game file is unchanged.
+
+This game has no formal license. INTJT2 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

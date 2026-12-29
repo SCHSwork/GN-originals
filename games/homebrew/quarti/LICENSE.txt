@@ -1,0 +1,7 @@
+Quarti by Johnybot
+https://johnybot.itch.io/quarti
+A homebrew NES game from Homebrew Hub (https://hh.gbdev.io), database nesdev-org/homebrew-db, entry johnybot_quarti.
+The game file is unchanged.
+
+This game has no formal license. Johnybot released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Inky and the Alien Aquarium DEMO by Pocket Pulp LLC
+https://pocket-pulp.itch.io/inky-and-the-alien-aquarium
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry inky-and-the-alien-aquarium-demo.
+The game file is unchanged.
+
+This game has no formal license. Pocket Pulp LLC released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

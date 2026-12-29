@@ -25498,5 +25498,2581 @@
   "licenseFile": "games/chip8/wonky-pong/LICENSE.txt",
   "source": "https://github.com/JohnEarnest/chip8Archive/tree/master/src/wonkypong",
   "description": "Play two-player table tennis with paddles that bend the ball's path."
+ },
+ {
+  "id": 110000,
+  "name": "Star Fortress Dendron",
+  "author": "ScottLininger",
+  "authorLink": "https://hh.gbdev.io/game/star-fortress",
+  "path": "games/homebrew/star-fortress-dendron/index.html",
+  "cover": "covers/homebrew/star-fortress-dendron.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/star-fortress-dendron/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/star-fortress",
+  "description": "A fan-made Game Boy Advance game by ScottLininger."
+ },
+ {
+  "id": 110001,
+  "name": "(Game Boy Advance) Quokka Wokka",
+  "author": "voxel",
+  "authorLink": "https://voxel.itch.io/game-boy-advance-quokka-wokka",
+  "path": "games/homebrew/game-boy-advance-quokka-wokka/index.html",
+  "cover": "covers/homebrew/game-boy-advance-quokka-wokka.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/game-boy-advance-quokka-wokka/LICENSE.txt",
+  "source": "https://voxel.itch.io/game-boy-advance-quokka-wokka",
+  "description": "A fan-made Game Boy Advance platformer game by voxel."
+ },
+ {
+  "id": 110005,
+  "name": "3D SnowTank GBA",
+  "author": "3DSage",
+  "authorLink": "https://3dsage.itch.io/3d-snowtank-gba",
+  "path": "games/homebrew/3d-snowtank-gba/index.html",
+  "cover": "covers/homebrew/3d-snowtank-gba.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/3d-snowtank-gba/LICENSE.txt",
+  "source": "https://3dsage.itch.io/3d-snowtank-gba",
+  "description": "3rd person perspective 3D GBA game!"
+ },
+ {
+  "id": 110007,
+  "name": "587 Squadron Advance",
+  "author": "PogeSoft",
+  "authorLink": "https://pogesoft.itch.io/587-squadron-advance",
+  "path": "games/homebrew/587-squadron-advance/index.html",
+  "cover": "covers/homebrew/587-squadron-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/587-squadron-advance/LICENSE.txt",
+  "source": "https://pogesoft.itch.io/587-squadron-advance",
+  "description": "Fly in, hit hard and cover yourself in glory - on a GBA!"
+ },
+ {
+  "id": 110010,
+  "name": "A 4D Christmas",
+  "author": "NotImplementedLife",
+  "authorLink": "https://notimplementedlife.itch.io/a-4d-christmas",
+  "path": "games/homebrew/a-4d-christmas/index.html",
+  "cover": "covers/homebrew/a-4d-christmas.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/a-4d-christmas/LICENSE.txt",
+  "source": "https://notimplementedlife.itch.io/a-4d-christmas",
+  "description": "A fan-made Game Boy Advance shooter game by NotImplementedLife."
+ },
+ {
+  "id": 110011,
+  "name": "A Betty and Claude Cartoon",
+  "author": "OutOfSync",
+  "authorLink": "https://drkylstein.itch.io/a-betty-and-claude-cartoon",
+  "path": "games/homebrew/a-betty-and-claude-cartoon/index.html",
+  "cover": "covers/homebrew/a-betty-and-claude-cartoon.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/a-betty-and-claude-cartoon/LICENSE.txt",
+  "source": "https://drkylstein.itch.io/a-betty-and-claude-cartoon",
+  "description": "A fan-made Game Boy Advance game by OutOfSync."
+ },
+ {
+  "id": 110024,
+  "name": "Aereven Advance",
+  "author": "Dreamnoid",
+  "authorLink": "https://dreamnoid.itch.io/aereven-advance",
+  "path": "games/homebrew/aereven-advance/index.html",
+  "cover": "covers/homebrew/aereven-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/aereven-advance/LICENSE.txt",
+  "source": "https://dreamnoid.itch.io/aereven-advance",
+  "description": "Aereven Advance is a brand new action-adventure game for the Game Boy Advance!"
+ },
+ {
+  "id": 110027,
+  "name": "Alpha Wing",
+  "author": "Jon Wingrove",
+  "authorLink": "https://hh.gbdev.io/game/alpha-wing",
+  "path": "games/homebrew/alpha-wing/index.html",
+  "cover": "covers/homebrew/alpha-wing.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/alpha-wing/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/alpha-wing",
+  "description": "Alpha Wing is a top-down space shooter with 360 degree rotation, particle FX & zooming."
+ },
+ {
+  "id": 110028,
+  "name": "Ambushed",
+  "author": "Glitch Cauldron",
+  "authorLink": "https://glitchcauldron.itch.io/ambushed",
+  "path": "games/homebrew/ambushed/index.html",
+  "cover": "covers/homebrew/ambushed.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/ambushed/LICENSE.txt",
+  "source": "https://glitchcauldron.itch.io/ambushed",
+  "description": "A fan-made Game Boy Advance game by Glitch Cauldron."
+ },
+ {
+  "id": 110033,
+  "name": "Antibody",
+  "author": "Pyro_Pyro, exelotl, ReyOruga, Pixel _Jamp",
+  "authorLink": "https://pyro-pyro.itch.io/antibody",
+  "path": "games/homebrew/antibody/index.html",
+  "cover": "covers/homebrew/antibody.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/antibody/LICENSE.txt",
+  "source": "https://pyro-pyro.itch.io/antibody",
+  "description": "A fan-made Game Boy Advance game by Pyro_Pyro, exelotl, ReyOruga, Pixel _Jamp."
+ },
+ {
+  "id": 110035,
+  "name": "AR3NA Circuit",
+  "author": "Drunk Yeti Studio",
+  "authorLink": "https://hh.gbdev.io/game/ar3na-circuit",
+  "path": "games/homebrew/ar3na-circuit/index.html",
+  "cover": "covers/homebrew/ar3na-circuit.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/ar3na-circuit/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/ar3na-circuit",
+  "description": "An arena shooter with 16 rings across four colour zones."
+ },
+ {
+  "id": 110044,
+  "name": "Aunt Flora's Mansion (GBA Port)",
+  "author": "Pocket Pulp LLC",
+  "authorLink": "https://hh.gbdev.io/game/auntflora",
+  "path": "games/homebrew/aunt-flora-s-mansion-gba-port/index.html",
+  "cover": "covers/homebrew/aunt-flora-s-mansion-gba-port.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/aunt-flora-s-mansion-gba-port/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/auntflora",
+  "description": "Aunt Flora has invited you to tea, but getting to her is going to be a challenge!"
+ },
+ {
+  "id": 110045,
+  "name": "Aurora Mission GBA",
+  "author": "Rodrigo Rocha",
+  "authorLink": "https://rodrigocard.itch.io/aurora-mission",
+  "path": "games/homebrew/aurora-mission-gba/index.html",
+  "cover": "covers/homebrew/aurora-mission-gba.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/aurora-mission-gba/LICENSE.txt",
+  "source": "https://rodrigocard.itch.io/aurora-mission",
+  "description": "A fan-made Game Boy Advance game by Rodrigo Rocha."
+ },
+ {
+  "id": 110052,
+  "name": "Banan's Peel Out Mini for GBA",
+  "author": "plourples",
+  "authorLink": "https://plourples.itch.io/banans-gba",
+  "path": "games/homebrew/banan-s-peel-out-mini-for-gba/index.html",
+  "cover": "covers/homebrew/banan-s-peel-out-mini-for-gba.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/banan-s-peel-out-mini-for-gba/LICENSE.txt",
+  "source": "https://plourples.itch.io/banans-gba",
+  "description": "A fan-made Game Boy Advance game by plourples."
+ },
+ {
+  "id": 110054,
+  "name": "Bata Dubnos",
+  "author": "Fralacticus",
+  "authorLink": "https://fralacticus.itch.io/bata-dubnos",
+  "path": "games/homebrew/bata-dubnos/index.html",
+  "cover": "covers/homebrew/bata-dubnos.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/bata-dubnos/LICENSE.txt",
+  "source": "https://fralacticus.itch.io/bata-dubnos",
+  "description": "A fan-made Game Boy Advance game by Fralacticus."
+ },
+ {
+  "id": 110057,
+  "name": "Beru",
+  "author": "Simon 'Saikou' Sibley",
+  "authorLink": "https://hh.gbdev.io/game/beru",
+  "path": "games/homebrew/beru/index.html",
+  "cover": "covers/homebrew/beru.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/beru/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/beru",
+  "description": "A fan-made Game Boy Advance game by Simon 'Saikou' Sibley."
+ },
+ {
+  "id": 110063,
+  "name": "Blocktrap",
+  "author": "Didou",
+  "authorLink": "https://hh.gbdev.io/game/blocktrap",
+  "path": "games/homebrew/blocktrap/index.html",
+  "cover": "covers/homebrew/blocktrap.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/blocktrap/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/blocktrap",
+  "description": "A fan-made Game Boy Advance game by Didou."
+ },
+ {
+  "id": 110070,
+  "name": "Booster_Bot",
+  "author": "TheTomasPat",
+  "authorLink": "https://thetomaspat.itch.io/booster-bot",
+  "path": "games/homebrew/booster-bot/index.html",
+  "cover": "covers/homebrew/booster-bot.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/booster-bot/LICENSE.txt",
+  "source": "https://thetomaspat.itch.io/booster-bot",
+  "description": "A fan-made Game Boy Advance action game by TheTomasPat."
+ },
+ {
+  "id": 110078,
+  "name": "Breakoid",
+  "author": "CeL",
+  "authorLink": "https://xcelfr.itch.io/breakoid",
+  "path": "games/homebrew/breakoid/index.html",
+  "cover": "covers/homebrew/breakoid.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/breakoid/LICENSE.txt",
+  "source": "https://xcelfr.itch.io/breakoid",
+  "description": "A fan-made Game Boy Advance game by CeL."
+ },
+ {
+  "id": 110079,
+  "name": "Bridge quest",
+  "author": "fixxiefixx",
+  "authorLink": "https://fixxiefixx.itch.io/bridge-quest",
+  "path": "games/homebrew/bridge-quest/index.html",
+  "cover": "covers/homebrew/bridge-quest.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/bridge-quest/LICENSE.txt",
+  "source": "https://fixxiefixx.itch.io/bridge-quest",
+  "description": "A fan-made Game Boy Advance adventure game by fixxiefixx."
+ },
+ {
+  "id": 110080,
+  "name": "Brother Jauffre's Untitled Puzzle Game with Two Characters and Three Levels, the Last of Which is Fairly Difficult",
+  "author": "brotherjauffre",
+  "authorLink": "https://brotherjauffre.itch.io/brother-jauffres-untitled-puzzle-game",
+  "path": "games/homebrew/brother-jauffre-s-untitled-puzzle-game-with-two-ch/index.html",
+  "cover": "covers/homebrew/brother-jauffre-s-untitled-puzzle-game-with-two-ch.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/brother-jauffre-s-untitled-puzzle-game-with-two-ch/LICENSE.txt",
+  "source": "https://brotherjauffre.itch.io/brother-jauffres-untitled-puzzle-game",
+  "description": "A fan-made Game Boy Advance game by brotherjauffre."
+ },
+ {
+  "id": 110081,
+  "name": "Brush Rush",
+  "author": "Doug T",
+  "authorLink": "https://juzek.itch.io/brush-rush",
+  "path": "games/homebrew/brush-rush/index.html",
+  "cover": "covers/homebrew/brush-rush.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/brush-rush/LICENSE.txt",
+  "source": "https://juzek.itch.io/brush-rush",
+  "description": "Card-based Territory Control Tactics Game for GBA."
+ },
+ {
+  "id": 110085,
+  "name": "Bumper Neko Arena",
+  "author": "SonGoku2000",
+  "authorLink": "https://songoku2000.itch.io/bumper-neko-arena",
+  "path": "games/homebrew/bumper-neko-arena/index.html",
+  "cover": "covers/homebrew/bumper-neko-arena.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/bumper-neko-arena/LICENSE.txt",
+  "source": "https://songoku2000.itch.io/bumper-neko-arena",
+  "description": "A fan-made Game Boy Advance racing game by SonGoku2000."
+ },
+ {
+  "id": 110092,
+  "name": "Carbie",
+  "author": "Pharg",
+  "authorLink": "https://hh.gbdev.io/game/carbie",
+  "path": "games/homebrew/carbie/index.html",
+  "cover": "covers/homebrew/carbie.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/carbie/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/carbie",
+  "description": "A fan-made Game Boy Advance game by Pharg."
+ },
+ {
+  "id": 110098,
+  "name": "Cat Fish",
+  "author": "goldcube",
+  "authorLink": "https://goldcube.itch.io/cat-fish",
+  "path": "games/homebrew/cat-fish/index.html",
+  "cover": "covers/homebrew/cat-fish.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/cat-fish/LICENSE.txt",
+  "source": "https://goldcube.itch.io/cat-fish",
+  "description": "A fan-made Game Boy Advance game by goldcube."
+ },
+ {
+  "id": 110099,
+  "name": "Cat-venture",
+  "author": "YuSe",
+  "authorLink": "https://yusegames.itch.io/cat-venture",
+  "path": "games/homebrew/cat-venture/index.html",
+  "cover": "covers/homebrew/cat-venture.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/cat-venture/LICENSE.txt",
+  "source": "https://yusegames.itch.io/cat-venture",
+  "description": "A fan-made Game Boy Advance adventure game by YuSe."
+ },
+ {
+  "id": 110103,
+  "name": "CHEESYchords",
+  "author": "Multiple authors",
+  "authorLink": "https://cubellia.itch.io/cheesychords",
+  "path": "games/homebrew/cheesychords/index.html",
+  "cover": "covers/homebrew/cheesychords.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/cheesychords/LICENSE.txt",
+  "source": "https://cubellia.itch.io/cheesychords",
+  "description": "A fan-made Game Boy Advance game by Multiple authors."
+ },
+ {
+  "id": 110104,
+  "name": "Chessnovice",
+  "author": "Johnybot",
+  "authorLink": "https://johnybot.itch.io/chessnovice",
+  "path": "games/homebrew/chessnovice/index.html",
+  "cover": "covers/homebrew/chessnovice.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/chessnovice/LICENSE.txt",
+  "source": "https://johnybot.itch.io/chessnovice",
+  "description": "A fan-made NES strategy game by Johnybot."
+ },
+ {
+  "id": 110105,
+  "name": "Chocolate Hunter Runa",
+  "author": "Lsh0426",
+  "authorLink": "https://lsh0426.itch.io/chocolate-hunter-runa",
+  "path": "games/homebrew/chocolate-hunter-runa/index.html",
+  "cover": "covers/homebrew/chocolate-hunter-runa.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/chocolate-hunter-runa/LICENSE.txt",
+  "source": "https://lsh0426.itch.io/chocolate-hunter-runa",
+  "description": "A fan-made Game Boy Advance adventure game by Lsh0426."
+ },
+ {
+  "id": 110107,
+  "name": "Chopper",
+  "author": "Christian Auby",
+  "authorLink": "https://hh.gbdev.io/game/chopper",
+  "path": "games/homebrew/chopper/index.html",
+  "cover": "covers/homebrew/chopper.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/chopper/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/chopper",
+  "description": "A fan-made Game Boy Advance game by Christian Auby."
+ },
+ {
+  "id": 110115,
+  "name": "Coin Fall (GBA Jam 2022)",
+  "author": "3DSage",
+  "authorLink": "https://3dsage.itch.io/coin-fall",
+  "path": "games/homebrew/coin-fall-gba-jam-2022/index.html",
+  "cover": "covers/homebrew/coin-fall-gba-jam-2022.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/coin-fall-gba-jam-2022/LICENSE.txt",
+  "source": "https://3dsage.itch.io/coin-fall",
+  "description": "A Fall Guys inspired 3D platformer obstacle course for the GBA."
+ },
+ {
+  "id": 110116,
+  "name": "Coin Quest",
+  "author": "Scott M.",
+  "authorLink": "https://hh.gbdev.io/game/coin-quest",
+  "path": "games/homebrew/coin-quest/index.html",
+  "cover": "covers/homebrew/coin-quest.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/coin-quest/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/coin-quest",
+  "description": "A fan-made Game Boy Advance game by Scott M.."
+ },
+ {
+  "id": 110117,
+  "name": "Collie Defence",
+  "author": "vayan",
+  "authorLink": "https://xvayan.itch.io/collie-defence",
+  "path": "games/homebrew/collie-defence/index.html",
+  "cover": "covers/homebrew/collie-defence.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/collie-defence/LICENSE.txt",
+  "source": "https://xvayan.itch.io/collie-defence",
+  "description": "New tower defence game for the Game Boy Advance!"
+ },
+ {
+  "id": 110119,
+  "name": "Color Match Combat",
+  "author": "Johnybot",
+  "authorLink": "https://johnybot.itch.io/color-match-combat",
+  "path": "games/homebrew/color-match-combat/index.html",
+  "cover": "covers/homebrew/color-match-combat.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/color-match-combat/LICENSE.txt",
+  "source": "https://johnybot.itch.io/color-match-combat",
+  "description": "A fan-made NES puzzle game by Johnybot."
+ },
+ {
+  "id": 110121,
+  "name": "Comboboy v0.5 GBA",
+  "author": "Joeri_R",
+  "authorLink": "https://joeri-r.itch.io/comboboy-v05-gba",
+  "path": "games/homebrew/comboboy-v0-5-gba/index.html",
+  "cover": "covers/homebrew/comboboy-v0-5-gba.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/comboboy-v0-5-gba/LICENSE.txt",
+  "source": "https://joeri-r.itch.io/comboboy-v05-gba",
+  "description": "A singleplayer combo game."
+ },
+ {
+  "id": 110122,
+  "name": "Commando Advance",
+  "author": "Seagal",
+  "authorLink": "https://hh.gbdev.io/game/commando-advance",
+  "path": "games/homebrew/commando-advance/index.html",
+  "cover": "covers/homebrew/commando-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/commando-advance/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/commando-advance",
+  "description": "A fan-made Game Boy Advance game by Seagal."
+ },
+ {
+  "id": 110132,
+  "name": "Cozy Arcade Redemption Game [GBA]",
+  "author": "tarsi",
+  "authorLink": "https://tarsi.itch.io/cozy-arcade-redemption-game-gba",
+  "path": "games/homebrew/cozy-arcade-redemption-game-gba/index.html",
+  "cover": "covers/homebrew/cozy-arcade-redemption-game-gba.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/cozy-arcade-redemption-game-gba/LICENSE.txt",
+  "source": "https://tarsi.itch.io/cozy-arcade-redemption-game-gba",
+  "description": "A fan-made Game Boy Advance game by tarsi."
+ },
+ {
+  "id": 110137,
+  "name": "Cyber Rush",
+  "author": "Pyro_Pyro",
+  "authorLink": "https://pyro-pyro.itch.io/cyber-rush",
+  "path": "games/homebrew/cyber-rush/index.html",
+  "cover": "covers/homebrew/cyber-rush.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/cyber-rush/LICENSE.txt",
+  "source": "https://pyro-pyro.itch.io/cyber-rush",
+  "description": "A fan-made Game Boy Advance game by Pyro_Pyro."
+ },
+ {
+  "id": 110143,
+  "name": "Dangerous Xmas",
+  "author": "The spoutnick team",
+  "authorLink": "https://hh.gbdev.io/game/dangerous-xmas",
+  "path": "games/homebrew/dangerous-xmas/index.html",
+  "cover": "covers/homebrew/dangerous-xmas.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/dangerous-xmas/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/dangerous-xmas",
+  "description": "A fan-made Game Boy Advance platformer game by The spoutnick team."
+ },
+ {
+  "id": 110145,
+  "name": "Dapoborage (GBA Winter Jam 2025)",
+  "author": "cereal fiend",
+  "authorLink": "https://cereal-fiend.itch.io/gba-jam-demo-dapoborage",
+  "path": "games/homebrew/dapoborage-gba-winter-jam-2025/index.html",
+  "cover": "covers/homebrew/dapoborage-gba-winter-jam-2025.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/dapoborage-gba-winter-jam-2025/LICENSE.txt",
+  "source": "https://cereal-fiend.itch.io/gba-jam-demo-dapoborage",
+  "description": "A fan-made Game Boy Advance platformer game by cereal fiend."
+ },
+ {
+  "id": 110146,
+  "name": "Dare To Doku",
+  "author": "Homebrew Twins",
+  "authorLink": "https://homebrewtwins.com/games/dare-to-doku",
+  "path": "games/homebrew/dare-to-doku/index.html",
+  "cover": "covers/homebrew/dare-to-doku.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/dare-to-doku/LICENSE.txt",
+  "source": "https://homebrewtwins.com/games/dare-to-doku",
+  "description": "This game was made for the GBA Jam 2026 (https://itch.io/jam/gbajam26)."
+ },
+ {
+  "id": 110147,
+  "name": "Dare To Square (demo)",
+  "author": "Homebrew Twins",
+  "authorLink": "https://dare-to-square.com/",
+  "path": "games/homebrew/dare-to-square-demo/index.html",
+  "cover": "covers/homebrew/dare-to-square-demo.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/dare-to-square-demo/LICENSE.txt",
+  "source": "https://dare-to-square.com/",
+  "description": "(DEMO only) Your ship crashed in an unknown galaxy."
+ },
+ {
+  "id": 110157,
+  "name": "Detective Monroe: Murder at Sea",
+  "author": "Multiple authors",
+  "authorLink": "https://eragnarok.itch.io/detective-monroe-murder-at-sea",
+  "path": "games/homebrew/detective-monroe-murder-at-sea/index.html",
+  "cover": "covers/homebrew/detective-monroe-murder-at-sea.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/detective-monroe-murder-at-sea/LICENSE.txt",
+  "source": "https://eragnarok.itch.io/detective-monroe-murder-at-sea",
+  "description": "A fan-made Game Boy Advance adventure game by Multiple authors."
+ },
+ {
+  "id": 110160,
+  "name": "DICEBITS",
+  "author": "Sim Graveline",
+  "authorLink": "https://simgraveline.itch.io/dicebits",
+  "path": "games/homebrew/dicebits/index.html",
+  "cover": "covers/homebrew/dicebits.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/dicebits/LICENSE.txt",
+  "source": "https://simgraveline.itch.io/dicebits",
+  "description": "A falling-block puzzle game with dice."
+ },
+ {
+  "id": 110161,
+  "name": "DIG",
+  "author": "Johnybot",
+  "authorLink": "https://johnybot.itch.io/dig",
+  "path": "games/homebrew/dig/index.html",
+  "cover": "covers/homebrew/dig.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/dig/LICENSE.txt",
+  "source": "https://johnybot.itch.io/dig",
+  "description": "A fan-made NES game by Johnybot."
+ },
+ {
+  "id": 110163,
+  "name": "Discrete Orange",
+  "author": "Tardigrade",
+  "authorLink": "https://tardigrade-nx.itch.io/discrete-orange",
+  "path": "games/homebrew/discrete-orange/index.html",
+  "cover": "covers/homebrew/discrete-orange.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/discrete-orange/LICENSE.txt",
+  "source": "https://tardigrade-nx.itch.io/discrete-orange",
+  "description": "A fan-made Game Boy Advance platformer game by Tardigrade."
+ },
+ {
+  "id": 110166,
+  "name": "Dog Discoverer 2",
+  "author": "e9",
+  "authorLink": "https://e9-gba.itch.io/dog-discoverer-2",
+  "path": "games/homebrew/dog-discoverer-2/index.html",
+  "cover": "covers/homebrew/dog-discoverer-2.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/dog-discoverer-2/LICENSE.txt",
+  "source": "https://e9-gba.itch.io/dog-discoverer-2",
+  "description": "Find your furry friend and get outta there!"
+ },
+ {
+  "id": 110168,
+  "name": "Dogs Game",
+  "author": "OpenSourceArt",
+  "authorLink": "https://opensourceart.itch.io/dogs-game",
+  "path": "games/homebrew/dogs-game/index.html",
+  "cover": "covers/homebrew/dogs-game.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/dogs-game/LICENSE.txt",
+  "source": "https://opensourceart.itch.io/dogs-game",
+  "description": "Dogs Game."
+ },
+ {
+  "id": 110182,
+  "name": "Dungeon Advance",
+  "author": "phi1997",
+  "authorLink": "https://phi1997.itch.io/dungeon-advance",
+  "path": "games/homebrew/dungeon-advance/index.html",
+  "cover": "covers/homebrew/dungeon-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/dungeon-advance/LICENSE.txt",
+  "source": "https://phi1997.itch.io/dungeon-advance",
+  "description": "A 2D platform built for GBA using gbsenpai."
+ },
+ {
+  "id": 110184,
+  "name": "Dungeon Tactics Advance",
+  "author": "Multiple authors",
+  "authorLink": "https://setsquare.itch.io/dungeon-tactics-advance",
+  "path": "games/homebrew/dungeon-tactics-advance/index.html",
+  "cover": "covers/homebrew/dungeon-tactics-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/dungeon-tactics-advance/LICENSE.txt",
+  "source": "https://setsquare.itch.io/dungeon-tactics-advance",
+  "description": "A fan-made Game Boy Advance strategy game by Multiple authors."
+ },
+ {
+  "id": 110190,
+  "name": "Elementary",
+  "author": "veebs",
+  "authorLink": "https://viidev.itch.io/elementary",
+  "path": "games/homebrew/elementary/index.html",
+  "cover": "covers/homebrew/elementary.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/elementary/LICENSE.txt",
+  "source": "https://viidev.itch.io/elementary",
+  "description": "A fan-made Game Boy Advance game by veebs."
+ },
+ {
+  "id": 110192,
+  "name": "English Tea Racing GBA",
+  "author": "camo_swan",
+  "authorLink": "https://camo-swan.itch.io/english-tea-racing",
+  "path": "games/homebrew/english-tea-racing-gba/index.html",
+  "cover": "covers/homebrew/english-tea-racing-gba.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/english-tea-racing-gba/LICENSE.txt",
+  "source": "https://camo-swan.itch.io/english-tea-racing",
+  "description": "A fan-made Game Boy Advance racing game by camo_swan."
+ },
+ {
+  "id": 110194,
+  "name": "Escape D'Hotel",
+  "author": "E-Vinyl",
+  "authorLink": "https://e-vinyl.itch.io/escape-dhotel",
+  "path": "games/homebrew/escape-d-hotel/index.html",
+  "cover": "covers/homebrew/escape-d-hotel.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/escape-d-hotel/LICENSE.txt",
+  "source": "https://e-vinyl.itch.io/escape-dhotel",
+  "description": "A fan-made Game Boy Advance adventure game by E-Vinyl."
+ },
+ {
+  "id": 110212,
+  "name": "Firemania",
+  "author": "ipatix",
+  "authorLink": "https://ipatix.itch.io/firemania",
+  "path": "games/homebrew/firemania/index.html",
+  "cover": "covers/homebrew/firemania.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/firemania/LICENSE.txt",
+  "source": "https://ipatix.itch.io/firemania",
+  "description": "A fan-made Game Boy Advance game by ipatix."
+ },
+ {
+  "id": 110219,
+  "name": "Forever RPG",
+  "author": "Matt Carr",
+  "authorLink": "https://wanderinghobo.itch.io/forever-rpg",
+  "path": "games/homebrew/forever-rpg/index.html",
+  "cover": "covers/homebrew/forever-rpg.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/forever-rpg/LICENSE.txt",
+  "source": "https://wanderinghobo.itch.io/forever-rpg",
+  "description": "A fan-made Game Boy Advance adventure game by Matt Carr."
+ },
+ {
+  "id": 110220,
+  "name": "Forever Witch Fighter GBA",
+  "author": "origamiscienceguy",
+  "authorLink": "https://origamiscienceguy.itch.io/forever-witch-fighter-gba",
+  "path": "games/homebrew/forever-witch-fighter-gba/index.html",
+  "cover": "covers/homebrew/forever-witch-fighter-gba.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/forever-witch-fighter-gba/LICENSE.txt",
+  "source": "https://origamiscienceguy.itch.io/forever-witch-fighter-gba",
+  "description": "A fan-made Game Boy Advance game by origamiscienceguy."
+ },
+ {
+  "id": 110233,
+  "name": "frog",
+  "author": "DelphanPAN",
+  "authorLink": "https://delphanpan.itch.io/frog",
+  "path": "games/homebrew/frog/index.html",
+  "cover": "covers/homebrew/frog.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/frog/LICENSE.txt",
+  "source": "https://delphanpan.itch.io/frog",
+  "description": "A fan-made Game Boy Advance game by DelphanPAN."
+ },
+ {
+  "id": 110237,
+  "name": "Frost Princess (GBA Winter Jam 2021)",
+  "author": "squishyfrogs",
+  "authorLink": "https://squishyfrogs.itch.io/frost-princess",
+  "path": "games/homebrew/frost-princess-gba-winter-jam-2021/index.html",
+  "cover": "covers/homebrew/frost-princess-gba-winter-jam-2021.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/frost-princess-gba-winter-jam-2021/LICENSE.txt",
+  "source": "https://squishyfrogs.itch.io/frost-princess",
+  "description": "A GBA puzzle card game?"
+ },
+ {
+  "id": 110248,
+  "name": "Galacard Advance",
+  "author": "Bipedal Studios",
+  "authorLink": "https://bipedal-studios.itch.io/galacard-advance",
+  "path": "games/homebrew/galacard-advance/index.html",
+  "cover": "covers/homebrew/galacard-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/galacard-advance/LICENSE.txt",
+  "source": "https://bipedal-studios.itch.io/galacard-advance",
+  "description": "A fan-made Game Boy Advance strategy game by Bipedal Studios."
+ },
+ {
+  "id": 110254,
+  "name": "GamePack6ix",
+  "author": "klokpack6ix",
+  "authorLink": "https://klokpack6ix.itch.io/gamepack6ix",
+  "path": "games/homebrew/gamepack6ix/index.html",
+  "cover": "covers/homebrew/gamepack6ix.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/gamepack6ix/LICENSE.txt",
+  "source": "https://klokpack6ix.itch.io/gamepack6ix",
+  "description": "A fan-made Game Boy Advance action game by klokpack6ix."
+ },
+ {
+  "id": 110255,
+  "name": "Gamepak Joyride",
+  "author": "warplogic",
+  "authorLink": "https://warplogic.itch.io/gamepak-joyride",
+  "path": "games/homebrew/gamepak-joyride/index.html",
+  "cover": "covers/homebrew/gamepak-joyride.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/gamepak-joyride/LICENSE.txt",
+  "source": "https://warplogic.itch.io/gamepak-joyride",
+  "description": "A fan-made Game Boy Advance action game by warplogic."
+ },
+ {
+  "id": 110264,
+  "name": "GBA Cnake++",
+  "author": "XeroKimo",
+  "authorLink": "https://xerokimo.itch.io/gba-cnake",
+  "path": "games/homebrew/gba-cnake/index.html",
+  "cover": "covers/homebrew/gba-cnake.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/gba-cnake/LICENSE.txt",
+  "source": "https://xerokimo.itch.io/gba-cnake",
+  "description": "A fan-made Game Boy Advance game by XeroKimo."
+ },
+ {
+  "id": 110265,
+  "name": "GBA Football League",
+  "author": "Fliing",
+  "authorLink": "https://fliing.itch.io/gba-football-league",
+  "path": "games/homebrew/gba-football-league/index.html",
+  "cover": "covers/homebrew/gba-football-league.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/gba-football-league/LICENSE.txt",
+  "source": "https://fliing.itch.io/gba-football-league",
+  "description": "A fan-made Game Boy Advance game by Fliing."
+ },
+ {
+  "id": 110266,
+  "name": "GBA Game Jam: Bounce Dungeon",
+  "author": "TJLB",
+  "authorLink": "https://tjlb.itch.io/gba-bounce-dungeon",
+  "path": "games/homebrew/gba-game-jam-bounce-dungeon/index.html",
+  "cover": "covers/homebrew/gba-game-jam-bounce-dungeon.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/gba-game-jam-bounce-dungeon/LICENSE.txt",
+  "source": "https://tjlb.itch.io/gba-bounce-dungeon",
+  "description": "A fan-made Game Boy Advance action game by TJLB."
+ },
+ {
+  "id": 110267,
+  "name": "GBA Grand Prix",
+  "author": "Dippy0615",
+  "authorLink": "https://dippy0615.itch.io/gba-grand-prix",
+  "path": "games/homebrew/gba-grand-prix/index.html",
+  "cover": "covers/homebrew/gba-grand-prix.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/gba-grand-prix/LICENSE.txt",
+  "source": "https://dippy0615.itch.io/gba-grand-prix",
+  "description": "A fan-made Game Boy Advance racing game by Dippy0615."
+ },
+ {
+  "id": 110268,
+  "name": "GBA MINESWEEPER 6D",
+  "author": "codename_B",
+  "authorLink": "https://codename-b.itch.io/gba-minesweeper-6d",
+  "path": "games/homebrew/gba-minesweeper-6d/index.html",
+  "cover": "covers/homebrew/gba-minesweeper-6d.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/gba-minesweeper-6d/LICENSE.txt",
+  "source": "https://codename-b.itch.io/gba-minesweeper-6d",
+  "description": "A fan-made Game Boy Advance game by codename_B."
+ },
+ {
+  "id": 110269,
+  "name": "GBA Survivors",
+  "author": "Menaced",
+  "authorLink": "https://menaced.itch.io/gba-survivors",
+  "path": "games/homebrew/gba-survivors/index.html",
+  "cover": "covers/homebrew/gba-survivors.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/gba-survivors/LICENSE.txt",
+  "source": "https://menaced.itch.io/gba-survivors",
+  "description": "A fan-made Game Boy Advance action game by Menaced."
+ },
+ {
+  "id": 110279,
+  "name": "Getting Around It with Pheasant Birdy",
+  "author": "Multiple authors",
+  "authorLink": "https://hell-labs.itch.io/pheasant-gbajam24",
+  "path": "games/homebrew/getting-around-it-with-pheasant-birdy/index.html",
+  "cover": "covers/homebrew/getting-around-it-with-pheasant-birdy.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/getting-around-it-with-pheasant-birdy/LICENSE.txt",
+  "source": "https://hell-labs.itch.io/pheasant-gbajam24",
+  "description": "A fan-made Game Boy Advance platformer game by Multiple authors."
+ },
+ {
+  "id": 110285,
+  "name": "Globlins!",
+  "author": "Jeremy Elkayam",
+  "authorLink": "https://jeremyelkayam.itch.io/globlins",
+  "path": "games/homebrew/globlins/index.html",
+  "cover": "covers/homebrew/globlins.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/globlins/LICENSE.txt",
+  "source": "https://jeremyelkayam.itch.io/globlins",
+  "description": "A fan-made Game Boy Advance platformer game by Jeremy Elkayam."
+ },
+ {
+  "id": 110287,
+  "name": "gnoq",
+  "author": "Bergasms",
+  "authorLink": "https://bergasms.itch.io/gnoq",
+  "path": "games/homebrew/gnoq/index.html",
+  "cover": "covers/homebrew/gnoq.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/gnoq/LICENSE.txt",
+  "source": "https://bergasms.itch.io/gnoq",
+  "description": "GBA Ponglike Game."
+ },
+ {
+  "id": 110295,
+  "name": "Gravity Cave",
+  "author": "Ian8tor",
+  "authorLink": "https://ian8tor.itch.io/gravity-cave",
+  "path": "games/homebrew/gravity-cave/index.html",
+  "cover": "covers/homebrew/gravity-cave.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/gravity-cave/LICENSE.txt",
+  "source": "https://ian8tor.itch.io/gravity-cave",
+  "description": "A fan-made Game Boy Advance game by Ian8tor."
+ },
+ {
+  "id": 110297,
+  "name": "Green Memories",
+  "author": "Tengukaze Studio",
+  "authorLink": "https://tengukaze.itch.io/green-memories-gba",
+  "path": "games/homebrew/green-memories/index.html",
+  "cover": "covers/homebrew/green-memories.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/green-memories/LICENSE.txt",
+  "source": "https://tengukaze.itch.io/green-memories-gba",
+  "description": "GBA Survival RPG."
+ },
+ {
+  "id": 110302,
+  "name": "Guild Quest",
+  "author": "Johnybot",
+  "authorLink": "https://johnybot.itch.io/guild-quest",
+  "path": "games/homebrew/guild-quest/index.html",
+  "cover": "covers/homebrew/guild-quest.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/guild-quest/LICENSE.txt",
+  "source": "https://johnybot.itch.io/guild-quest",
+  "description": "A fan-made NES adventure game by Johnybot."
+ },
+ {
+  "id": 110307,
+  "name": "Hammer Smasher",
+  "author": "Bump Dev",
+  "authorLink": "https://bump-dev.itch.io/hammer-smasher",
+  "path": "games/homebrew/hammer-smasher/index.html",
+  "cover": "covers/homebrew/hammer-smasher.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/hammer-smasher/LICENSE.txt",
+  "source": "https://bump-dev.itch.io/hammer-smasher",
+  "description": "A fan-made Game Boy Advance game by Bump Dev."
+ },
+ {
+  "id": 110310,
+  "name": "Healz_gba_jam",
+  "author": "GalacticInsight",
+  "authorLink": "https://galacticinsight.itch.io/healz-gba-jam",
+  "path": "games/homebrew/healz-gba-jam/index.html",
+  "cover": "covers/homebrew/healz-gba-jam.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/healz-gba-jam/LICENSE.txt",
+  "source": "https://galacticinsight.itch.io/healz-gba-jam",
+  "description": "A fan-made Game Boy Advance adventure game by GalacticInsight."
+ },
+ {
+  "id": 110312,
+  "name": "Heist",
+  "author": "Johnybot",
+  "authorLink": "https://johnybot.itch.io/heist",
+  "path": "games/homebrew/heist/index.html",
+  "cover": "covers/homebrew/heist.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/heist/LICENSE.txt",
+  "source": "https://johnybot.itch.io/heist",
+  "description": "A fan-made NES action game by Johnybot."
+ },
+ {
+  "id": 110315,
+  "name": "Hex Advance",
+  "author": "Ax",
+  "authorLink": "https://axxxxe.itch.io/hex-advance",
+  "path": "games/homebrew/hex-advance/index.html",
+  "cover": "covers/homebrew/hex-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/hex-advance/LICENSE.txt",
+  "source": "https://axxxxe.itch.io/hex-advance",
+  "description": "A fan-made Game Boy Advance puzzle game by Ax."
+ },
+ {
+  "id": 110320,
+  "name": "Hive Keepers Advance",
+  "author": "6TELOIV, Akisako",
+  "authorLink": "https://6teloiv.itch.io/hive-keepers-advance",
+  "path": "games/homebrew/hive-keepers-advance/index.html",
+  "cover": "covers/homebrew/hive-keepers-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/hive-keepers-advance/LICENSE.txt",
+  "source": "https://6teloiv.itch.io/hive-keepers-advance",
+  "description": "A fan-made Game Boy Advance game by 6TELOIV, Akisako."
+ },
+ {
+  "id": 110327,
+  "name": "Ice Skater GBA",
+  "author": "Now Games",
+  "authorLink": "https://jloppnowgames.itch.io/ice-skater",
+  "path": "games/homebrew/ice-skater-gba/index.html",
+  "cover": "covers/homebrew/ice-skater-gba.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/ice-skater-gba/LICENSE.txt",
+  "source": "https://jloppnowgames.itch.io/ice-skater",
+  "description": "Gameboy Advanced game for the GBA Winter Jam 2021."
+ },
+ {
+  "id": 110332,
+  "name": "Inky and the Alien Aquarium DEMO",
+  "author": "Pocket Pulp LLC",
+  "authorLink": "https://pocket-pulp.itch.io/inky-and-the-alien-aquarium",
+  "path": "games/homebrew/inky-and-the-alien-aquarium-demo/index.html",
+  "cover": "covers/homebrew/inky-and-the-alien-aquarium-demo.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/inky-and-the-alien-aquarium-demo/LICENSE.txt",
+  "source": "https://pocket-pulp.itch.io/inky-and-the-alien-aquarium",
+  "description": "Help Inky escape captivity by solving block pushing puzzles."
+ },
+ {
+  "id": 110336,
+  "name": "Irritating Ship",
+  "author": "Fiskbit",
+  "authorLink": "https://fiskbit.itch.io/irritating-ship",
+  "path": "games/homebrew/irritating-ship/index.html",
+  "cover": "covers/homebrew/irritating-ship.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/irritating-ship/LICENSE.txt",
+  "source": "https://fiskbit.itch.io/irritating-ship",
+  "description": "Navigate a winding corridor filled with obstacles in this new precision-movement game for the NES, rotating your ship and accelerating forward in the frictionle."
+ },
+ {
+  "id": 110340,
+  "name": "It Matters",
+  "author": "gordonshamway23, WTBasil",
+  "authorLink": "https://gordonshamway23.itch.io/it-matters",
+  "path": "games/homebrew/it-matters/index.html",
+  "cover": "covers/homebrew/it-matters.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/it-matters/LICENSE.txt",
+  "source": "https://gordonshamway23.itch.io/it-matters",
+  "description": "A fan-made Game Boy Advance game by gordonshamway23, WTBasil."
+ },
+ {
+  "id": 110348,
+  "name": "Kankandara no Mori(Forest of the Kankandara)",
+  "author": "brave_orakio",
+  "authorLink": "https://brave-orakio.itch.io/kankandara-no-moriforest-of-the-kankandara",
+  "path": "games/homebrew/kankandara-no-mori-forest-of-the-kankandara/index.html",
+  "cover": "covers/homebrew/kankandara-no-mori-forest-of-the-kankandara.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/kankandara-no-mori-forest-of-the-kankandara/LICENSE.txt",
+  "source": "https://brave-orakio.itch.io/kankandara-no-moriforest-of-the-kankandara",
+  "description": "A short horror game."
+ },
+ {
+  "id": 110349,
+  "name": "Kart Racer",
+  "author": "Johnybot",
+  "authorLink": "https://johnybot.itch.io/kart-racer",
+  "path": "games/homebrew/kart-racer/index.html",
+  "cover": "covers/homebrew/kart-racer.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/kart-racer/LICENSE.txt",
+  "source": "https://johnybot.itch.io/kart-racer",
+  "description": "A fan-made NES racing game by Johnybot."
+ },
+ {
+  "id": 110357,
+  "name": "Knight Owls",
+  "author": "blaise-rascal",
+  "authorLink": "https://blaise-rascal.itch.io/knight-owls",
+  "path": "games/homebrew/knight-owls/index.html",
+  "cover": "covers/homebrew/knight-owls.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/knight-owls/LICENSE.txt",
+  "source": "https://blaise-rascal.itch.io/knight-owls",
+  "description": "Roguelike strategy game for GBA with a push-your-luck mechanic."
+ },
+ {
+  "id": 110358,
+  "name": "Knock Time",
+  "author": "Stuck Pixel Studio, Negoro_Sama, Nabo Games, Luife",
+  "authorLink": "https://stuck-pixel-studio.itch.io/knock-time",
+  "path": "games/homebrew/knock-time/index.html",
+  "cover": "covers/homebrew/knock-time.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/knock-time/LICENSE.txt",
+  "source": "https://stuck-pixel-studio.itch.io/knock-time",
+  "description": "A fan-made Game Boy Advance game by Stuck Pixel Studio, Negoro_Sama, Nabo Games, Luife."
+ },
+ {
+  "id": 110362,
+  "name": "La Crypte de Pictavie",
+  "author": "Théo Carrasco - EyeCrown - 13th Prog",
+  "authorLink": "https://eyecrown.itch.io/la-crypte-de-pictavie",
+  "path": "games/homebrew/la-crypte-de-pictavie/index.html",
+  "cover": "covers/homebrew/la-crypte-de-pictavie.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/la-crypte-de-pictavie/LICENSE.txt",
+  "source": "https://eyecrown.itch.io/la-crypte-de-pictavie",
+  "description": "A fan-made Game Boy Advance game by Théo Carrasco - EyeCrown - 13th Prog."
+ },
+ {
+  "id": 110367,
+  "name": "Lander Advance",
+  "author": "edefelice",
+  "authorLink": "https://edefelice.itch.io/lander-advance",
+  "path": "games/homebrew/lander-advance/index.html",
+  "cover": "covers/homebrew/lander-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/lander-advance/LICENSE.txt",
+  "source": "https://edefelice.itch.io/lander-advance",
+  "description": "A fan-made Game Boy Advance game by edefelice."
+ },
+ {
+  "id": 110368,
+  "name": "Lane",
+  "author": "setsquare",
+  "authorLink": "https://setsquare.itch.io/lane",
+  "path": "games/homebrew/lane/index.html",
+  "cover": "covers/homebrew/lane.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/lane/LICENSE.txt",
+  "source": "https://setsquare.itch.io/lane",
+  "description": "​A card game about pushing lanes."
+ },
+ {
+  "id": 110370,
+  "name": "Last Leaves of Hilserre",
+  "author": "chickendude, bmalumphy",
+  "authorLink": "https://chickendude.itch.io/last-leaves-of-hilserre",
+  "path": "games/homebrew/last-leaves-of-hilserre/index.html",
+  "cover": "covers/homebrew/last-leaves-of-hilserre.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/last-leaves-of-hilserre/LICENSE.txt",
+  "source": "https://chickendude.itch.io/last-leaves-of-hilserre",
+  "description": "A fan-made Game Boy Advance adventure game by chickendude, bmalumphy."
+ },
+ {
+  "id": 110371,
+  "name": "Lau Gurpil",
+  "author": "chickendude",
+  "authorLink": "https://chickendude.itch.io/lau-gurpil",
+  "path": "games/homebrew/lau-gurpil/index.html",
+  "cover": "covers/homebrew/lau-gurpil.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/lau-gurpil/LICENSE.txt",
+  "source": "https://chickendude.itch.io/lau-gurpil",
+  "description": "Racing is better with four wheels!"
+ },
+ {
+  "id": 110377,
+  "name": "Legend of holy sword",
+  "author": "Liang Guangyu",
+  "authorLink": "https://liang-guangyu.itch.io/legend-of-holy-sword",
+  "path": "games/homebrew/legend-of-holy-sword/index.html",
+  "cover": "covers/homebrew/legend-of-holy-sword.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/legend-of-holy-sword/LICENSE.txt",
+  "source": "https://liang-guangyu.itch.io/legend-of-holy-sword",
+  "description": "a gba game."
+ },
+ {
+  "id": 110378,
+  "name": "Let It Recoil!",
+  "author": "Bump Dev",
+  "authorLink": "https://bump-dev.itch.io/let-it-recoil",
+  "path": "games/homebrew/let-it-recoil/index.html",
+  "cover": "covers/homebrew/let-it-recoil.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/let-it-recoil/LICENSE.txt",
+  "source": "https://bump-dev.itch.io/let-it-recoil",
+  "description": "A fan-made Game Boy Advance game by Bump Dev."
+ },
+ {
+  "id": 110380,
+  "name": "Life and Adventures of Buscón de Tormes",
+  "author": "Multiple authors",
+  "authorLink": "https://albafg.itch.io/life-and-adventures-of-buscon-de-tormes",
+  "path": "games/homebrew/life-and-adventures-of-busc-n-de-tormes/index.html",
+  "cover": "covers/homebrew/life-and-adventures-of-busc-n-de-tormes.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/life-and-adventures-of-busc-n-de-tormes/LICENSE.txt",
+  "source": "https://albafg.itch.io/life-and-adventures-of-buscon-de-tormes",
+  "description": "A fan-made Game Boy Advance platformer game by Multiple authors."
+ },
+ {
+  "id": 110393,
+  "name": "LRO - Luggage Retrieval Officer",
+  "author": "Jono Shields, tempest",
+  "authorLink": "https://foopod.itch.io/lro",
+  "path": "games/homebrew/lro-luggage-retrieval-officer/index.html",
+  "cover": "covers/homebrew/lro-luggage-retrieval-officer.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/lro-luggage-retrieval-officer/LICENSE.txt",
+  "source": "https://foopod.itch.io/lro",
+  "description": "Expertly retrieve important luggage that has found it's way onto the wrong flight."
+ },
+ {
+  "id": 110394,
+  "name": "Luma",
+  "author": "pmprog, shallan50k, maze/dsr",
+  "authorLink": "https://pmprog.itch.io/luma-gba",
+  "path": "games/homebrew/luma/index.html",
+  "cover": "covers/homebrew/luma.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/luma/LICENSE.txt",
+  "source": "https://pmprog.itch.io/luma-gba",
+  "description": "Luma is a laser based sliding puzzle game for the GBA."
+ },
+ {
+  "id": 110399,
+  "name": "MagicBoy Advance",
+  "author": "krnlyng",
+  "authorLink": "https://krnlyng.itch.io/magicboy-advance",
+  "path": "games/homebrew/magicboy-advance/index.html",
+  "cover": "covers/homebrew/magicboy-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/magicboy-advance/LICENSE.txt",
+  "source": "https://krnlyng.itch.io/magicboy-advance",
+  "description": "A fan-made Game Boy Advance game by krnlyng."
+ },
+ {
+  "id": 110416,
+  "name": "mimiclime",
+  "author": "copyrat90",
+  "authorLink": "https://copyrat90.itch.io/mimiclime",
+  "path": "games/homebrew/mimiclime/index.html",
+  "cover": "covers/homebrew/mimiclime.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/mimiclime/LICENSE.txt",
+  "source": "https://copyrat90.itch.io/mimiclime",
+  "description": "A fan-made Game Boy Advance game by copyrat90."
+ },
+ {
+  "id": 110420,
+  "name": "Minesweeper Battle",
+  "author": "Dewbone3",
+  "authorLink": "https://dewbone3.itch.io/minesweeper-battle",
+  "path": "games/homebrew/minesweeper-battle/index.html",
+  "cover": "covers/homebrew/minesweeper-battle.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/minesweeper-battle/LICENSE.txt",
+  "source": "https://dewbone3.itch.io/minesweeper-battle",
+  "description": "A fan-made Game Boy Advance game by Dewbone3."
+ },
+ {
+  "id": 110435,
+  "name": "Nave gba",
+  "author": "the dharex",
+  "authorLink": "https://the-dharex.itch.io/nave-gba2",
+  "path": "games/homebrew/nave-gba/index.html",
+  "cover": "covers/homebrew/nave-gba.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/nave-gba/LICENSE.txt",
+  "source": "https://the-dharex.itch.io/nave-gba2",
+  "description": "A fan-made Game Boy Advance game by the dharex."
+ },
+ {
+  "id": 110436,
+  "name": "Necropolis",
+  "author": "jehoz",
+  "authorLink": "https://jehoz.itch.io/necropolis",
+  "path": "games/homebrew/necropolis/index.html",
+  "cover": "covers/homebrew/necropolis.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/necropolis/LICENSE.txt",
+  "source": "https://jehoz.itch.io/necropolis",
+  "description": "an undead roguelike for the GBA."
+ },
+ {
+  "id": 110441,
+  "name": "Ninja Tower (Gameboy Advance)",
+  "author": "Fighter19",
+  "authorLink": "https://fighter19.itch.io/ninja-tower",
+  "path": "games/homebrew/ninja-tower-gameboy-advance/index.html",
+  "cover": "covers/homebrew/ninja-tower-gameboy-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/ninja-tower-gameboy-advance/LICENSE.txt",
+  "source": "https://fighter19.itch.io/ninja-tower",
+  "description": "A fan-made Game Boy Advance platformer game by Fighter19."
+ },
+ {
+  "id": 110444,
+  "name": "Noonlight Paradox",
+  "author": "zegalur",
+  "authorLink": "https://zegalur.itch.io/noonlight-paradox",
+  "path": "games/homebrew/noonlight-paradox/index.html",
+  "cover": "covers/homebrew/noonlight-paradox.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/noonlight-paradox/LICENSE.txt",
+  "source": "https://zegalur.itch.io/noonlight-paradox",
+  "description": "A fan-made Game Boy Advance game by zegalur."
+ },
+ {
+  "id": 110445,
+  "name": "notenogram",
+  "author": "kva64",
+  "authorLink": "https://kva64.itch.io/notenogram",
+  "path": "games/homebrew/notenogram/index.html",
+  "cover": "covers/homebrew/notenogram.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/notenogram/LICENSE.txt",
+  "source": "https://kva64.itch.io/notenogram",
+  "description": "chill analog-styled agb picross."
+ },
+ {
+  "id": 110451,
+  "name": "Oggo Boggo",
+  "author": "Pogosaur",
+  "authorLink": "https://pogosaur.itch.io/oggo-boggo",
+  "path": "games/homebrew/oggo-boggo/index.html",
+  "cover": "covers/homebrew/oggo-boggo.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/oggo-boggo/LICENSE.txt",
+  "source": "https://pogosaur.itch.io/oggo-boggo",
+  "description": "A fan-made Game Boy Advance action game by Pogosaur."
+ },
+ {
+  "id": 110452,
+  "name": "One Coin Arcade",
+  "author": "kva64",
+  "authorLink": "https://kva64.itch.io/one-coin-arcade",
+  "path": "games/homebrew/one-coin-arcade/index.html",
+  "cover": "covers/homebrew/one-coin-arcade.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/one-coin-arcade/LICENSE.txt",
+  "source": "https://kva64.itch.io/one-coin-arcade",
+  "description": "retro arcade collectathon prototype."
+ },
+ {
+  "id": 110455,
+  "name": "One line draw",
+  "author": "Liang Guangyu",
+  "authorLink": "https://liang-guangyu.itch.io/one-line-draw",
+  "path": "games/homebrew/one-line-draw/index.html",
+  "cover": "covers/homebrew/one-line-draw.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/one-line-draw/LICENSE.txt",
+  "source": "https://liang-guangyu.itch.io/one-line-draw",
+  "description": "a gba game."
+ },
+ {
+  "id": 110460,
+  "name": "Paladado Demo",
+  "author": "ChristopherThompsonUT",
+  "authorLink": "https://christopherthompsonut.itch.io/paladado-demo",
+  "path": "games/homebrew/paladado-demo/index.html",
+  "cover": "covers/homebrew/paladado-demo.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/paladado-demo/LICENSE.txt",
+  "source": "https://christopherthompsonut.itch.io/paladado-demo",
+  "description": "A fan-made Game Boy Advance game by ChristopherThompsonUT."
+ },
+ {
+  "id": 110461,
+  "name": "Pathfinder Demo",
+  "author": "pyroceper",
+  "authorLink": "https://pyroceper.itch.io/pathfinder-demo",
+  "path": "games/homebrew/pathfinder-demo/index.html",
+  "cover": "covers/homebrew/pathfinder-demo.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/pathfinder-demo/LICENSE.txt",
+  "source": "https://pyroceper.itch.io/pathfinder-demo",
+  "description": "A WiP tactics game for the GBA."
+ },
+ {
+  "id": 110473,
+  "name": "Pinball Galaxy Demo Ver",
+  "author": "Sarai Takemoto",
+  "authorLink": "https://saraitakemoto.itch.io/pinball-galaxy-demo-ver",
+  "path": "games/homebrew/pinball-galaxy-demo-ver/index.html",
+  "cover": "covers/homebrew/pinball-galaxy-demo-ver.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/pinball-galaxy-demo-ver/LICENSE.txt",
+  "source": "https://saraitakemoto.itch.io/pinball-galaxy-demo-ver",
+  "description": "A fan-made Game Boy Advance game by Sarai Takemoto."
+ },
+ {
+  "id": 110474,
+  "name": "Pinball Simulator 2026 Advanced",
+  "author": "fixxiefixx",
+  "authorLink": "https://fixxiefixx.itch.io/pinball-simulator-2026-advanced",
+  "path": "games/homebrew/pinball-simulator-2026-advanced/index.html",
+  "cover": "covers/homebrew/pinball-simulator-2026-advanced.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/pinball-simulator-2026-advanced/LICENSE.txt",
+  "source": "https://fixxiefixx.itch.io/pinball-simulator-2026-advanced",
+  "description": "A fan-made Game Boy Advance game by fixxiefixx."
+ },
+ {
+  "id": 110477,
+  "name": "PipeSpin",
+  "author": "hippydave",
+  "authorLink": "https://hippydave.itch.io/pipespin",
+  "path": "games/homebrew/pipespin/index.html",
+  "cover": "covers/homebrew/pipespin.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/pipespin/LICENSE.txt",
+  "source": "https://hippydave.itch.io/pipespin",
+  "description": "Puzzle game for Game Boy Advance, developed for GBA Jam 2021."
+ },
+ {
+  "id": 110480,
+  "name": "Pixel Tower 26",
+  "author": "romw314",
+  "authorLink": "https://romw314.itch.io/pixeltower26-gba",
+  "path": "games/homebrew/pixel-tower-26/index.html",
+  "cover": "covers/homebrew/pixel-tower-26.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/pixel-tower-26/LICENSE.txt",
+  "source": "https://romw314.itch.io/pixeltower26-gba",
+  "description": "A fan-made Game Boy Advance game by romw314."
+ },
+ {
+  "id": 110507,
+  "name": "Quantum Survival",
+  "author": "LarkSkwared",
+  "authorLink": "https://larkskwared.itch.io/quantum-sruvival",
+  "path": "games/homebrew/quantum-survival/index.html",
+  "cover": "covers/homebrew/quantum-survival.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/quantum-survival/LICENSE.txt",
+  "source": "https://larkskwared.itch.io/quantum-sruvival",
+  "description": "Try to evade the quantum rocks."
+ },
+ {
+  "id": 110508,
+  "name": "Quarti",
+  "author": "Johnybot",
+  "authorLink": "https://johnybot.itch.io/quarti",
+  "path": "games/homebrew/quarti/index.html",
+  "cover": "covers/homebrew/quarti.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/quarti/LICENSE.txt",
+  "source": "https://johnybot.itch.io/quarti",
+  "description": "A fan-made NES music game by Johnybot."
+ },
+ {
+  "id": 110511,
+  "name": "Raise A Pet",
+  "author": "Pyrochrome@itch",
+  "authorLink": "https://pyrochromeitch.itch.io/raiseapet",
+  "path": "games/homebrew/raise-a-pet/index.html",
+  "cover": "covers/homebrew/raise-a-pet.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/raise-a-pet/LICENSE.txt",
+  "source": "https://pyrochromeitch.itch.io/raiseapet",
+  "description": "A fan-made Game Boy Advance game by Pyrochrome@itch."
+ },
+ {
+  "id": 110531,
+  "name": "Rolling Eggs",
+  "author": "Bump Dev",
+  "authorLink": "https://bump-dev.itch.io/rolling-eggs",
+  "path": "games/homebrew/rolling-eggs/index.html",
+  "cover": "covers/homebrew/rolling-eggs.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/rolling-eggs/LICENSE.txt",
+  "source": "https://bump-dev.itch.io/rolling-eggs",
+  "description": "A fan-made Game Boy Advance game by Bump Dev."
+ },
+ {
+  "id": 110539,
+  "name": "Rushed Adventure!",
+  "author": "João Baptista",
+  "authorLink": "https://joaobapt.itch.io/rushed-adventure",
+  "path": "games/homebrew/rushed-adventure/index.html",
+  "cover": "covers/homebrew/rushed-adventure.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/rushed-adventure/LICENSE.txt",
+  "source": "https://joaobapt.itch.io/rushed-adventure",
+  "description": "A fan-made Game Boy Advance adventure game by João Baptista."
+ },
+ {
+  "id": 110545,
+  "name": "SASSAFRAS THE GAME",
+  "author": "screv69",
+  "authorLink": "https://screv69.itch.io/sassafras-the-game",
+  "path": "games/homebrew/sassafras-the-game/index.html",
+  "cover": "covers/homebrew/sassafras-the-game.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/sassafras-the-game/LICENSE.txt",
+  "source": "https://screv69.itch.io/sassafras-the-game",
+  "description": "A platformer, where you make a song."
+ },
+ {
+  "id": 110547,
+  "name": "Save The Princess RPG",
+  "author": "chickendude",
+  "authorLink": "https://chickendude.itch.io/save-the-princess-rpg",
+  "path": "games/homebrew/save-the-princess-rpg/index.html",
+  "cover": "covers/homebrew/save-the-princess-rpg.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/save-the-princess-rpg/LICENSE.txt",
+  "source": "https://chickendude.itch.io/save-the-princess-rpg",
+  "description": "A fan-made Game Boy Advance game by chickendude."
+ },
+ {
+  "id": 110549,
+  "name": "Scrolls of Fire",
+  "author": "akouzoukos, tempest",
+  "authorLink": "https://akouzoukos.itch.io/scrollsoffire",
+  "path": "games/homebrew/scrolls-of-fire/index.html",
+  "cover": "covers/homebrew/scrolls-of-fire.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/scrolls-of-fire/LICENSE.txt",
+  "source": "https://akouzoukos.itch.io/scrollsoffire",
+  "description": "An original roguelike for the Gameboy Advance (GBA)."
+ },
+ {
+  "id": 110551,
+  "name": "Sekhmet's Playground",
+  "author": "Multiple authors",
+  "authorLink": "https://pyro-pyro.itch.io/sekhmets-playground",
+  "path": "games/homebrew/sekhmet-s-playground/index.html",
+  "cover": "covers/homebrew/sekhmet-s-playground.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/sekhmet-s-playground/LICENSE.txt",
+  "source": "https://pyro-pyro.itch.io/sekhmets-playground",
+  "description": "A fan-made Game Boy Advance action game by Multiple authors."
+ },
+ {
+  "id": 110565,
+  "name": "Sips",
+  "author": "Jono Shields",
+  "authorLink": "https://foopod.itch.io/sips",
+  "path": "games/homebrew/sips/index.html",
+  "cover": "covers/homebrew/sips.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/sips/LICENSE.txt",
+  "source": "https://foopod.itch.io/sips",
+  "description": "A short cafe idle game for the GBA."
+ },
+ {
+  "id": 110570,
+  "name": "Sleep Paradox",
+  "author": "Multiple authors",
+  "authorLink": "https://staticlinkage.itch.io/sleep-paradox",
+  "path": "games/homebrew/sleep-paradox/index.html",
+  "cover": "covers/homebrew/sleep-paradox.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/sleep-paradox/LICENSE.txt",
+  "source": "https://staticlinkage.itch.io/sleep-paradox",
+  "description": "A fan-made Game Boy Advance adventure game by Multiple authors."
+ },
+ {
+  "id": 110571,
+  "name": "Sleepyheads",
+  "author": "VHaugan",
+  "authorLink": "https://vhaugan.itch.io/sleepyheads",
+  "path": "games/homebrew/sleepyheads/index.html",
+  "cover": "covers/homebrew/sleepyheads.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/sleepyheads/LICENSE.txt",
+  "source": "https://vhaugan.itch.io/sleepyheads",
+  "description": "A fan-made Game Boy Advance game by VHaugan."
+ },
+ {
+  "id": 110585,
+  "name": "Sook",
+  "author": "nicolejorn",
+  "authorLink": "https://nicolejorn.itch.io/sook",
+  "path": "games/homebrew/sook/index.html",
+  "cover": "covers/homebrew/sook.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/sook/LICENSE.txt",
+  "source": "https://nicolejorn.itch.io/sook",
+  "description": "A fan-made Game Boy Advance game by nicolejorn."
+ },
+ {
+  "id": 110600,
+  "name": "Spindown",
+  "author": "sfiera",
+  "authorLink": "https://sfiera.itch.io/spindown",
+  "path": "games/homebrew/spindown/index.html",
+  "cover": "covers/homebrew/spindown.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/spindown/LICENSE.txt",
+  "source": "https://sfiera.itch.io/spindown",
+  "description": "A fan-made Game Boy Advance game by sfiera."
+ },
+ {
+  "id": 110608,
+  "name": "Starfall Advance",
+  "author": "Dreamnoid",
+  "authorLink": "https://dreamnoid.itch.io/starfall-advance",
+  "path": "games/homebrew/starfall-advance/index.html",
+  "cover": "covers/homebrew/starfall-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/starfall-advance/LICENSE.txt",
+  "source": "https://dreamnoid.itch.io/starfall-advance",
+  "description": "A fan-made Game Boy Advance game by Dreamnoid."
+ },
+ {
+  "id": 110614,
+  "name": "Stick Kicker",
+  "author": "samfromcadott",
+  "authorLink": "https://samfromcadott.itch.io/stick-kicker",
+  "path": "games/homebrew/stick-kicker/index.html",
+  "cover": "covers/homebrew/stick-kicker.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/stick-kicker/LICENSE.txt",
+  "source": "https://samfromcadott.itch.io/stick-kicker",
+  "description": "Unfinished Gameboy Advance fighting game."
+ },
+ {
+  "id": 110618,
+  "name": "SubQuest - The Search for the Virtual Pet",
+  "author": "RGamesOfficial",
+  "authorLink": "https://rgamesofficial.itch.io/subquest",
+  "path": "games/homebrew/subquest-the-search-for-the-virtual-pet/index.html",
+  "cover": "covers/homebrew/subquest-the-search-for-the-virtual-pet.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/subquest-the-search-for-the-virtual-pet/LICENSE.txt",
+  "source": "https://rgamesofficial.itch.io/subquest",
+  "description": "SubQuest - The Search for the Virtual Pet is an RPG game for the Game Boy Advance."
+ },
+ {
+  "id": 110619,
+  "name": "SUDOKU 23",
+  "author": "Johnybot",
+  "authorLink": "https://johnybot.itch.io/sudoku-23",
+  "path": "games/homebrew/sudoku-23/index.html",
+  "cover": "covers/homebrew/sudoku-23.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/sudoku-23/LICENSE.txt",
+  "source": "https://johnybot.itch.io/sudoku-23",
+  "description": "A fan-made NES puzzle game by Johnybot."
+ },
+ {
+  "id": 110620,
+  "name": "Sun Rise",
+  "author": "mtthgn, EF_Kyron, etarrh",
+  "authorLink": "https://mtthgn.itch.io/sun-rise",
+  "path": "games/homebrew/sun-rise/index.html",
+  "cover": "covers/homebrew/sun-rise.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/sun-rise/LICENSE.txt",
+  "source": "https://mtthgn.itch.io/sun-rise",
+  "description": "A fan-made Game Boy Advance game by mtthgn, EF_Kyron, etarrh."
+ },
+ {
+  "id": 110628,
+  "name": "Super Snake Off",
+  "author": "Johnybot",
+  "authorLink": "https://johnybot.itch.io/super-snake-off",
+  "path": "games/homebrew/super-snake-off/index.html",
+  "cover": "covers/homebrew/super-snake-off.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/super-snake-off/LICENSE.txt",
+  "source": "https://johnybot.itch.io/super-snake-off",
+  "description": "A fan-made NES strategy game by Johnybot."
+ },
+ {
+  "id": 110631,
+  "name": "Symbol ★ Merged",
+  "author": "copyrat90",
+  "authorLink": "https://copyrat90.itch.io/sym-merged",
+  "path": "games/homebrew/symbol-merged/index.html",
+  "cover": "covers/homebrew/symbol-merged.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/symbol-merged/LICENSE.txt",
+  "source": "https://copyrat90.itch.io/sym-merged",
+  "description": "[Demo] A puzzle platformer game for GBA where you can merge items in hands, and use its superpower."
+ },
+ {
+  "id": 110632,
+  "name": "Sys*Crusher",
+  "author": "OutOfSync",
+  "authorLink": "https://drkylstein.itch.io/syscrusher",
+  "path": "games/homebrew/sys-crusher/index.html",
+  "cover": "covers/homebrew/sys-crusher.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/sys-crusher/LICENSE.txt",
+  "source": "https://drkylstein.itch.io/syscrusher",
+  "description": "A fan-made Game Boy Advance shooter game by OutOfSync."
+ },
+ {
+  "id": 110634,
+  "name": "Tactus",
+  "author": "zeta0134",
+  "authorLink": "https://hh.gbdev.io/game/tactus",
+  "path": "games/homebrew/tactus/index.html",
+  "cover": "covers/homebrew/tactus.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/tactus/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/tactus",
+  "description": "A fan-made NES game by zeta0134."
+ },
+ {
+  "id": 110637,
+  "name": "The Artifact",
+  "author": "eragnarok",
+  "authorLink": "https://eragnarok.itch.io/the-artifact",
+  "path": "games/homebrew/the-artifact/index.html",
+  "cover": "covers/homebrew/the-artifact.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/the-artifact/LICENSE.txt",
+  "source": "https://eragnarok.itch.io/the-artifact",
+  "description": "A fan-made Game Boy Advance game by eragnarok."
+ },
+ {
+  "id": 110638,
+  "name": "The Axe",
+  "author": "Maximilian II",
+  "authorLink": "https://maximilian-ii.itch.io/the-axe",
+  "path": "games/homebrew/the-axe/index.html",
+  "cover": "covers/homebrew/the-axe.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/the-axe/LICENSE.txt",
+  "source": "https://maximilian-ii.itch.io/the-axe",
+  "description": "A homebrew minigame for the Game Boy Advance!"
+ },
+ {
+  "id": 110644,
+  "name": "The Enchanted Place",
+  "author": "VideoGameStoryTime",
+  "authorLink": "https://videogamestorytime.itch.io/the-enchanted-place",
+  "path": "games/homebrew/the-enchanted-place/index.html",
+  "cover": "covers/homebrew/the-enchanted-place.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/the-enchanted-place/LICENSE.txt",
+  "source": "https://videogamestorytime.itch.io/the-enchanted-place",
+  "description": "A visual novel about saying goodbye."
+ },
+ {
+  "id": 110663,
+  "name": "The Space Project Ship",
+  "author": "INTJT2",
+  "authorLink": "https://intjt2.itch.io/sps",
+  "path": "games/homebrew/the-space-project-ship/index.html",
+  "cover": "covers/homebrew/the-space-project-ship.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/the-space-project-ship/LICENSE.txt",
+  "source": "https://intjt2.itch.io/sps",
+  "description": "A fan-made Game Boy Advance game by INTJT2."
+ },
+ {
+  "id": 110676,
+  "name": "Tigermoth",
+  "author": "pmprog",
+  "authorLink": "https://pmprog.itch.io/tigermoth",
+  "path": "games/homebrew/tigermoth/index.html",
+  "cover": "covers/homebrew/tigermoth.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/tigermoth/LICENSE.txt",
+  "source": "https://pmprog.itch.io/tigermoth",
+  "description": "Bullet hell on the GBA."
+ },
+ {
+  "id": 110681,
+  "name": "Tiny Golf",
+  "author": "Johnybot",
+  "authorLink": "https://johnybot.itch.io/tiny-golf",
+  "path": "games/homebrew/tiny-golf/index.html",
+  "cover": "covers/homebrew/tiny-golf.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/tiny-golf/LICENSE.txt",
+  "source": "https://johnybot.itch.io/tiny-golf",
+  "description": "A fan-made NES game by Johnybot."
+ },
+ {
+  "id": 110683,
+  "name": "Tiny Relic Quest - GBA Edition",
+  "author": "Soin GameDev",
+  "authorLink": "https://soingamedev.itch.io/tiny-relic-quest-gba-edition",
+  "path": "games/homebrew/tiny-relic-quest-gba-edition/index.html",
+  "cover": "covers/homebrew/tiny-relic-quest-gba-edition.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/tiny-relic-quest-gba-edition/LICENSE.txt",
+  "source": "https://soingamedev.itch.io/tiny-relic-quest-gba-edition",
+  "description": "A fan-made Game Boy Advance game by Soin GameDev."
+ },
+ {
+  "id": 110684,
+  "name": "Toadally Awesome Game",
+  "author": "squishyfrogs",
+  "authorLink": "https://squishyfrogs.itch.io/toadally-awesome",
+  "path": "games/homebrew/toadally-awesome-game/index.html",
+  "cover": "covers/homebrew/toadally-awesome-game.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/toadally-awesome-game/LICENSE.txt",
+  "source": "https://squishyfrogs.itch.io/toadally-awesome",
+  "description": "A hoppy little puzzle adventure for the Game Boy Advance!"
+ },
+ {
+  "id": 110687,
+  "name": "Toll Runner",
+  "author": "Jenka Lab",
+  "authorLink": "https://jenkalab.itch.io/toll-runner",
+  "path": "games/homebrew/toll-runner/index.html",
+  "cover": "covers/homebrew/toll-runner.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/toll-runner/LICENSE.txt",
+  "source": "https://jenkalab.itch.io/toll-runner",
+  "description": "A fan-made Game Boy Advance action game by Jenka Lab."
+ },
+ {
+  "id": 110690,
+  "name": "Tower of Life",
+  "author": "Now Games",
+  "authorLink": "https://nowgames.itch.io/tower-of-life",
+  "path": "games/homebrew/tower-of-life/index.html",
+  "cover": "covers/homebrew/tower-of-life.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/tower-of-life/LICENSE.txt",
+  "source": "https://nowgames.itch.io/tower-of-life",
+  "description": "A fan-made Game Boy Advance game by Now Games."
+ },
+ {
+  "id": 110693,
+  "name": "Tragedy of the Uncanny",
+  "author": "Daniel \"MontyOnTheRun\" Monteiro",
+  "authorLink": "https://montyontherun.itch.io/tragedy-of-the-uncanny",
+  "path": "games/homebrew/tragedy-of-the-uncanny/index.html",
+  "cover": "covers/homebrew/tragedy-of-the-uncanny.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/tragedy-of-the-uncanny/LICENSE.txt",
+  "source": "https://montyontherun.itch.io/tragedy-of-the-uncanny",
+  "description": "A fan-made Game Boy Advance adventure game by Daniel \"MontyOnTheRun\" Monteiro."
+ },
+ {
+  "id": 110696,
+  "name": "Treasure Hunt (NES)",
+  "author": "Multiple authors",
+  "authorLink": "https://johnybot.itch.io/treasure-hunt",
+  "path": "games/homebrew/treasure-hunt-nes/index.html",
+  "cover": "covers/homebrew/treasure-hunt-nes.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/treasure-hunt-nes/LICENSE.txt",
+  "source": "https://johnybot.itch.io/treasure-hunt",
+  "description": "A fan-made NES puzzle game by Multiple authors."
+ },
+ {
+  "id": 110697,
+  "name": "Tremblay Island",
+  "author": "Cinemint",
+  "authorLink": "https://cinemint.itch.io/tremblay-island",
+  "path": "games/homebrew/tremblay-island/index.html",
+  "cover": "covers/homebrew/tremblay-island.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/tremblay-island/LICENSE.txt",
+  "source": "https://cinemint.itch.io/tremblay-island",
+  "description": "Three Tremblays start a country on an island, what could go wrong?"
+ },
+ {
+  "id": 110715,
+  "name": "Villager's Ambition",
+  "author": "AtsushiHdez",
+  "authorLink": "https://atsushihdez.itch.io/villagers-ambition",
+  "path": "games/homebrew/villager-s-ambition/index.html",
+  "cover": "covers/homebrew/villager-s-ambition.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/villager-s-ambition/LICENSE.txt",
+  "source": "https://atsushihdez.itch.io/villagers-ambition",
+  "description": "A game about gathering resources for the GBA!"
+ },
+ {
+  "id": 110722,
+  "name": "WFX",
+  "author": "Factor",
+  "authorLink": "https://factor64.itch.io/wfx",
+  "path": "games/homebrew/wfx/index.html",
+  "cover": "covers/homebrew/wfx.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/wfx/LICENSE.txt",
+  "source": "https://factor64.itch.io/wfx",
+  "description": "A fan-made Game Boy Advance game by Factor."
+ },
+ {
+  "id": 110731,
+  "name": "Witch×Bullet",
+  "author": "CoffeePasta",
+  "authorLink": "https://coffeepasta.itch.io/witchxbullet",
+  "path": "games/homebrew/witch-bullet/index.html",
+  "cover": "covers/homebrew/witch-bullet.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/witch-bullet/LICENSE.txt",
+  "source": "https://coffeepasta.itch.io/witchxbullet",
+  "description": "A fan-made Game Boy Advance game by CoffeePasta."
+ },
+ {
+  "id": 110732,
+  "name": "Wizard Battle",
+  "author": "Tito888",
+  "authorLink": "https://tito888.itch.io/wizard-battle",
+  "path": "games/homebrew/wizard-battle/index.html",
+  "cover": "covers/homebrew/wizard-battle.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/wizard-battle/LICENSE.txt",
+  "source": "https://tito888.itch.io/wizard-battle",
+  "description": "A fan-made Game Boy Advance game by Tito888."
+ },
+ {
+  "id": 110734,
+  "name": "Work Life",
+  "author": "jeffzzq",
+  "authorLink": "https://jeffzzq.itch.io/work-life",
+  "path": "games/homebrew/work-life/index.html",
+  "cover": "covers/homebrew/work-life.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/work-life/LICENSE.txt",
+  "source": "https://jeffzzq.itch.io/work-life",
+  "description": "A fan-made Game Boy Advance game by jeffzzq."
+ },
+ {
+  "id": 110735,
+  "name": "World of Zoink",
+  "author": "Sondre Agledahl",
+  "authorLink": "https://colonelsalt.itch.io/zoink",
+  "path": "games/homebrew/world-of-zoink/index.html",
+  "cover": "covers/homebrew/world-of-zoink.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/world-of-zoink/LICENSE.txt",
+  "source": "https://colonelsalt.itch.io/zoink",
+  "description": "A fan-made Game Boy Advance adventure game by Sondre Agledahl."
+ },
+ {
+  "id": 110736,
+  "name": "Wreckage",
+  "author": "90soft90",
+  "authorLink": "https://90soft90.itch.io/wreckage",
+  "path": "games/homebrew/wreckage/index.html",
+  "cover": "covers/homebrew/wreckage.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/wreckage/LICENSE.txt",
+  "source": "https://90soft90.itch.io/wreckage",
+  "description": "A fan-made Game Boy Advance adventure game by 90soft90."
+ },
+ {
+  "id": 110738,
+  "name": "Wrong Road GBA",
+  "author": "jenswa",
+  "authorLink": "https://jenswa.itch.io/wrong-road-gba",
+  "path": "games/homebrew/wrong-road-gba/index.html",
+  "cover": "covers/homebrew/wrong-road-gba.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/wrong-road-gba/LICENSE.txt",
+  "source": "https://jenswa.itch.io/wrong-road-gba",
+  "description": "Avoid opposing racers!"
+ },
+ {
+  "id": 110740,
+  "name": "xo89",
+  "author": "Nostabyte Interactive",
+  "authorLink": "https://nostabyte.itch.io/xo89",
+  "path": "games/homebrew/xo89/index.html",
+  "cover": "covers/homebrew/xo89.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/xo89/LICENSE.txt",
+  "source": "https://nostabyte.itch.io/xo89",
+  "description": "A fan-made Game Boy Advance game by Nostabyte Interactive."
+ },
+ {
+  "id": 110741,
+  "name": "YALAXY01-Yearlysis",
+  "author": "MysteryStrawberry",
+  "authorLink": "https://mysterystrawberry.itch.io/yalaxy01-yearlysis",
+  "path": "games/homebrew/yalaxy01-yearlysis/index.html",
+  "cover": "covers/homebrew/yalaxy01-yearlysis.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/yalaxy01-yearlysis/LICENSE.txt",
+  "source": "https://mysterystrawberry.itch.io/yalaxy01-yearlysis",
+  "description": "boss-rush WIP!"
+ },
+ {
+  "id": 110747,
+  "name": "ZenF",
+  "author": "Multiple authors",
+  "authorLink": "https://gordonshamway23.itch.io/zenf",
+  "path": "games/homebrew/zenf/index.html",
+  "cover": "covers/homebrew/zenf.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/zenf/LICENSE.txt",
+  "source": "https://gordonshamway23.itch.io/zenf",
+  "description": "A fan-made Game Boy Advance puzzle game by Multiple authors."
+ },
+ {
+  "id": 110748,
+  "name": "Zipline Zapper",
+  "author": "3DSage",
+  "authorLink": "https://3dsage.itch.io/zipline-zapper",
+  "path": "games/homebrew/zipline-zapper/index.html",
+  "cover": "covers/homebrew/zipline-zapper.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Free homebrew (no formal license)",
+  "licenseFile": "games/homebrew/zipline-zapper/LICENSE.txt",
+  "source": "https://3dsage.itch.io/zipline-zapper",
+  "description": "A fan-made Game Boy Advance shooter game by 3DSage."
  }
 ]

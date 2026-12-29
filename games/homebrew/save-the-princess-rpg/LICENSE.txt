@@ -1,0 +1,7 @@
+Save The Princess RPG by chickendude
+https://chickendude.itch.io/save-the-princess-rpg
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry chickendude_save-the-princess-rpg.
+The game file is unchanged.
+
+This game has no formal license. chickendude released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

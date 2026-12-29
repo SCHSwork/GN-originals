@@ -1,0 +1,7 @@
+Brother Jauffre's Untitled Puzzle Game with Two Characters and Three Levels, the Last of Which is Fairly Difficult by brotherjauffre
+https://brotherjauffre.itch.io/brother-jauffres-untitled-puzzle-game
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry brotherjauffre_brother-jauffres-untitled-puzzle-game.
+The game file is unchanged.
+
+This game has no formal license. brotherjauffre released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

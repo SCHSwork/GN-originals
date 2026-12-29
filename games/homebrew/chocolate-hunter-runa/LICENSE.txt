@@ -1,0 +1,7 @@
+Chocolate Hunter Runa by Lsh0426
+https://lsh0426.itch.io/chocolate-hunter-runa
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry chocolate-hunter-runa.
+The game file is unchanged.
+
+This game has no formal license. Lsh0426 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

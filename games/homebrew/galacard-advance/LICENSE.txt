@@ -1,0 +1,7 @@
+Galacard Advance by Bipedal Studios
+https://bipedal-studios.itch.io/galacard-advance
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry bipedal-studios_galacard-advance.
+The game file is unchanged.
+
+This game has no formal license. Bipedal Studios released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.
