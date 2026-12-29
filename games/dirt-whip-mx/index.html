@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Dirt Whip MX</title>
+<style>
+:root{--ink:#14110e;--chalk:#f5f0e6;--sun:#ffcf1f;--clay:#ff5a1f;--good:#4fd67a;--dim:#b9ae9c;--f:"Roboto Condensed","Arial Narrow","Liberation Sans Narrow",Arimo,Roboto,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--ink);color:var(--chalk);font-family:var(--f);-webkit-user-select:none;user-select:none}
+canvas#view{position:fixed;inset:0;width:100%;height:100%;display:block;outline:0}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus{outline:0}
+.hide{display:none!important}
+.layer{position:fixed;inset:0}
+/* menu */
+#menu{background:linear-gradient(90deg,rgba(15,12,9,.93) 0,rgba(15,12,9,.86) 36%,rgba(15,12,9,.3) 58%,rgba(15,12,9,0) 72%);display:flex;align-items:stretch}
+#menu .col{width:min(620px,56vw);padding:clamp(14px,3.2vh,34px) 0 14px clamp(20px,3.4vw,52px);display:flex;flex-direction:column;gap:clamp(8px,1.75vh,17px);height:100%}
+.logo{display:block;height:clamp(58px,12.5vh,112px);width:auto;align-self:flex-start;overflow:visible}
+.row{display:flex;gap:8px;align-items:stretch}
+.lab{font-size:13px;font-weight:700;color:var(--dim);margin-bottom:5px}
+.opt{flex:1;padding:9px 12px;background:rgba(245,240,230,.09);border:2px solid transparent;font-weight:800;font-size:clamp(15px,2.3vh,19px);transform:skewX(-8deg);transition:background .12s}
+.opt>*{transform:skewX(8deg);display:block}
+.opt small{font-weight:500;font-size:12.5px;color:var(--dim);margin-top:1px}
+.opt:hover,.trk:hover{background:rgba(245,240,230,.17)}
+.opt.on{background:var(--sun);color:var(--ink)}.opt.on small{color:#5b4a08}
+:focus-visible,.kf:focus{border-color:var(--chalk)!important;box-shadow:0 0 0 2px var(--clay)}
+.trk{flex:1;min-width:0;background:rgba(245,240,230,.09);border:2px solid transparent;padding:6px 6px 7px;text-align:left}
+.trk canvas{display:block;width:100%;height:clamp(54px,10vh,84px)}
+.trk b{display:block;font-size:14px;line-height:1.1;margin-top:3px}
+.trk span{font-size:12px;color:var(--dim);display:block;margin-top:2px;white-space:nowrap}
+.trk.on{background:var(--chalk);color:var(--ink)}.trk.on span{color:#6d6250}
+#tdesc{font-size:14px;color:var(--chalk);min-height:18px;margin-top:6px}
+.kit{width:40px;height:40px;flex:none;border:2px solid transparent;position:relative;overflow:hidden;background:#333}
+.kit i{position:absolute;inset:0;clip-path:polygon(0 0,62% 0,30% 100%,0 100%)}
+.kit u{position:absolute;inset:0;clip-path:polygon(62% 0,80% 0,48% 100%,30% 100%)}
+.kit.on{border-color:var(--chalk);box-shadow:0 0 0 2px var(--sun)}
+.kit.lock i,.kit.lock u{opacity:.28}
+.kit.lock:after{content:"";position:absolute;left:12px;top:17px;width:12px;height:10px;background:var(--chalk);box-shadow:0 0 0 1px #0006}
+.kit.lock:before{content:"";position:absolute;left:14px;top:9px;width:8px;height:10px;border:2px solid var(--chalk);border-bottom:0;border-radius:5px 5px 0 0;z-index:1}
+#kdesc{font-size:14px;color:var(--dim);margin-top:6px;min-height:18px}
+#go{align-self:flex-start;background:var(--clay);color:#fff;font-weight:900;font-style:italic;font-size:clamp(24px,4.4vh,36px);padding:7px 54px 8px 40px;clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%);border:0;transition:background .12s}
+#go:hover,#go:focus{background:var(--sun);color:var(--ink)}
+.foot{display:flex;gap:18px;font-size:14px;color:var(--dim);margin-top:auto;align-items:center;flex-wrap:wrap}
+.foot button{border-bottom:2px solid transparent;padding:3px 0;font-weight:700;color:var(--chalk)}.foot button:hover{border-color:var(--sun)}
+/* hud */
+#hud{pointer-events:none;text-shadow:0 2px 0 rgba(0,0,0,.45),0 0 10px rgba(0,0,0,.35);font-weight:800}
+#pos{position:absolute;left:24px;top:14px;font-size:66px;line-height:1;font-style:italic;font-weight:900}#pos sup{font-size:26px;vertical-align:28px}#pos small{font-size:24px;color:var(--chalk);opacity:.85}
+#lap{position:absolute;left:26px;top:82px;font-size:21px}
+#stand{position:absolute;left:26px;top:116px;font-size:14.5px;font-weight:700;line-height:1.42;opacity:.95}#stand b{color:var(--sun)}#stand span{display:inline-block;width:18px;opacity:.8}
+#clock{position:absolute;left:0;right:0;top:14px;text-align:center;font-size:34px;font-variant-numeric:tabular-nums}
+#sub{position:absolute;left:0;right:0;top:54px;text-align:center;font-size:18px;font-weight:700}
+#map{position:absolute;right:18px;top:14px;width:150px;height:150px}
+#spd{position:absolute;right:26px;bottom:18px;text-align:right;font-size:50px;font-style:italic;font-weight:900;line-height:.9;font-variant-numeric:tabular-nums}#spd small{display:block;font-size:15px;font-style:normal;margin-top:4px}
+#flow{position:absolute;left:26px;bottom:24px;width:210px}#flow p{font-size:15px;margin-bottom:5px}#flow div{height:11px;background:rgba(10,8,6,.55);transform:skewX(-14deg)}#flow i{display:block;height:100%;width:100%;transform-origin:0 0;background:linear-gradient(90deg,var(--clay),var(--sun))}
+#live{position:absolute;left:0;right:0;bottom:clamp(104px,19vh,152px);text-align:center;font-size:clamp(18px,3.3vh,25px);font-style:italic;font-weight:900;color:var(--sun);height:32px}
+#gauge{position:absolute;left:50%;bottom:14px;width:clamp(170px,31vh,240px);transform:translateX(-50%);transition:opacity .15s}
+#call{position:absolute;left:0;right:0;top:92px;text-align:center}
+#call .c{font-weight:900;font-style:italic;line-height:1.05;animation:pop .16s ease-out}
+#call .big{font-size:clamp(32px,6.6vh,56px);color:var(--sun)}#call .mid{font-size:clamp(20px,3.6vh,30px)}#call .bad{font-size:clamp(34px,7vh,58px);color:#ff5b45}#call .ok{color:var(--good)}
+@keyframes pop{from{transform:scale(1.35);opacity:0}to{transform:none;opacity:1}}
+#hint{position:absolute;left:0;right:0;bottom:23%;text-align:center;font-size:19px;font-weight:700}
+#warn{position:absolute;left:0;right:0;bottom:clamp(126px,23.6vh,190px);text-align:center;font-size:clamp(19px,3.5vh,27px);font-weight:900;color:#ff5b45}
+/* panels */
+.panel{background:rgba(12,10,8,.7);display:flex;align-items:center;justify-content:center}
+.card{background:#1d1914;border-top:6px solid var(--sun);padding:24px 30px;max-width:min(860px,94vw);max-height:96vh;overflow:auto}
+.card h2{font-size:34px;font-style:italic;font-weight:900;line-height:1.05;margin-bottom:12px}
+.btns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.btn{background:rgba(245,240,230,.12);border:2px solid transparent;padding:9px 22px;font-weight:800;font-size:18px}.btn:hover{background:rgba(245,240,230,.22)}.btn.pri{background:var(--clay)}.btn.pri:hover{background:var(--sun);color:var(--ink)}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:9px 34px;font-size:16.5px}
+.keys div{display:flex;align-items:center;gap:7px}.keys span{margin-left:auto;color:var(--chalk);text-align:right}
+kbd{font:800 14px var(--f);background:var(--chalk);color:var(--ink);border-radius:4px;padding:4px 8px;box-shadow:0 3px 0 #a79c86;min-width:26px;text-align:center;display:inline-block}
+.tip{margin-top:16px;padding-top:14px;border-top:1px solid #4a4236;font-size:16.5px;line-height:1.45;color:#e2d9c8;max-width:760px}.tip b{color:var(--sun)}
+table{border-collapse:collapse;font-size:17px;min-width:420px}td{padding:4px 14px 4px 0}td:last-child{text-align:right;padding-right:0;font-variant-numeric:tabular-nums}tr.me td{color:var(--sun);font-weight:800}
+.res{display:flex;gap:40px;flex-wrap:wrap}.stats{font-size:17px;line-height:1.7}.stats b{color:var(--sun);font-variant-numeric:tabular-nums}
+.new{margin-top:14px;font-weight:800;font-size:18px;color:var(--good)}
+#load{background:var(--ink);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;transition:opacity .3s}
+@media(max-height:640px){#stand{display:none}.lab{margin-bottom:2px}#tdesc,#kdesc{margin-top:3px}}
+</style>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="Dirt Whip MX"></canvas>
+<div id="hud" class="layer hide">
+  <div id="pos"></div><div id="lap"></div><div id="stand"></div>
+  <div id="clock"></div><div id="sub"></div><canvas id="map" width="300" height="300"></canvas>
+  <div id="call"></div><div id="warn"></div><div id="live"></div><canvas id="gauge" width="480" height="256"></canvas><div id="hint"></div>
+  <div id="flow"><p>Flow</p><div><i></i></div></div><div id="spd"></div>
+</div>
+<div id="menu" class="layer hide"><div class="col">
+  <svg class="logo" id="logo" viewBox="0 0 74 22" aria-label="Dirt Whip MX"></svg>
+  <div><div class="lab">Mode</div><div class="row" id="modes"></div></div>
+  <div><div class="lab">Track</div><div class="row" id="tracks"></div><div id="tdesc"></div></div>
+  <div id="clsrow"><div class="lab">Class</div><div class="row" id="classes"></div></div>
+  <div><div class="lab">Bike and kit</div><div class="row" id="kits"></div><div id="kdesc"></div></div>
+  <button id="go">Ride</button>
+  <div class="foot"><button id="bcontrols">Controls</button><button id="bsound"></button><button id="bgfx"></button><span>Arrow keys to choose, Enter to ride</span></div>
+</div></div>
+<div id="controls" class="layer panel hide"><div class="card">
+  <h2>How to ride</h2>
+  <div class="keys">
+    <div><kbd>W</kbd><kbd>&uarr;</kbd><span>Throttle</span></div><div><kbd>Space</kbd><span>Hold before a jump, let go at the lip: more height</span></div>
+    <div><kbd>S</kbd><kbd>&darr;</kbd><span>Brake</span></div><div><kbd>Shift</kbd><span>Hold off the lip: scrub, stay low</span></div>
+    <div><kbd>A</kbd><kbd>D</kbd><kbd>&larr;</kbd><kbd>&rarr;</kbd><span>Steer. In the air: whip</span></div><div><kbd>Q</kbd><kbd>E</kbd><span>In the air: backflip, frontflip</span></div>
+    <div><kbd>J</kbd><kbd>Z</kbd><span>Superman</span></div><div><kbd>K</kbd><kbd>X</kbd><span>No-hander</span></div>
+    <div><kbd>L</kbd><kbd>C</kbd><span>Nac-nac</span></div><div><kbd>I</kbd><kbd>V</kbd><span>Heel clicker</span></div>
+    <div><kbd>R</kbd><span>Restart</span></div><div><kbd>Esc</kbd><kbd>P</kbd><span>Pause</span></div>
+    <div><kbd>M</kbd><span>Mute</span></div><div><kbd>B</kbd><span>Camera distance</span></div>
+  </div>
+  <div class="tip"><b>Throwing a whip:</b> hold left or right once you leave the lip and the bike swings sideways. Let go about half a second before you land so it comes back straight. The gauge turns red when it is time.<br>
+  <b>Landing:</b> aim for the ramp on the far side. Come up short or land flat and you lose your speed, or your bike.</div>
+  <div class="btns"><button class="btn pri" id="cgo">Got it</button></div>
+</div></div>
+<div id="pause" class="layer panel hide"><div class="card"><h2>Paused</h2><div class="btns"><button class="btn pri" id="presume">Resume</button><button class="btn" id="prestart">Restart</button><button class="btn" id="pcontrols">Controls</button><button class="btn" id="psound"></button><button class="btn" id="pmenu">Menu</button></div></div></div>
+<div id="results" class="layer panel hide"><div class="card"><h2 id="rtitle"></h2><div class="res"><div id="rtable"></div><div class="stats" id="rstats"></div></div><div class="new" id="rnew"></div><div class="btns"><button class="btn pri" id="ragain">Ride again</button><button class="btn" id="rnext">Next track</button><button class="btn" id="rmenu">Menu</button></div></div></div>
+<div id="load" class="layer">Prepping the track</div>
+<script src="js/three.min.js"></script>
+<script src="js/track.js"></script>
+<script src="js/physics.js"></script>
+<script src="js/bike.js"></script>
+<script src="js/world.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

@@ -4,7 +4,7 @@ Open-source browser games for [GN 2.0](https://github.com/SCHSwork/math). Every 
 
 GN 2.0 reads `games.json` and shows these games in its **GN Originals** row. They load through jsDelivr, GitHub and githack, like the rest of the site.
 
-## Games (85 hand-picked + 667 js13k + 120 WASM-4)
+## Games (86 hand-picked + 667 js13k + 120 WASM-4)
 
 The hundreds of tiny js13k games are listed with their credits in [JS13K-CREDITS.md](JS13K-CREDITS.md). They're in `games/js13k/`, and GN 2.0 shows them under the **js13k (tiny games)** tag.
 
@@ -31,6 +31,7 @@ The WASM-4 games (tiny retro games for the WASM-4 fantasy console) are listed wi
 | Delta | [Jake Gordon](https://github.com/jakesgordon) | MIT | [jakesgordon/javascript-delta](https://github.com/jakesgordon/javascript-delta/tree/ef19b22f9afe7f6054dae3fbf7dc8a4510725c88) |
 | Dental Defender | [Cody Shepp](https://github.com/cshepp) | MIT | [cshepp/candyjam](https://github.com/cshepp/candyjam/tree/b1530e096c1bf2bf960e99aaf6bc938b37710b69) |
 | Disasteroids | [Pascal Rettig (Cykod)](https://github.com/cykod) | MIT | [cykod/Quintus](https://github.com/cykod/Quintus/tree/b6da4d0fcd786b162144ace7d7844541b4993808) |
+| Dirt Whip MX | [GN 2.0](https://github.com/SCHSwork) | MIT (includes three.js, MIT) | Made for GN 2.0; the source is `games/dirt-whip-mx/` |
 | Drakonas | [Fellicht.nl (Casmo)](https://github.com/Casmo) | MIT | [Casmo/Drakonas](https://github.com/Casmo/Drakonas/tree/a85a35bc027f8f62df8245864507df1e49ad77ff) |
 | Drunken Viking | [Cong Xu](https://github.com/cxong) | MIT | [cxong/DrunkenViking](https://github.com/cxong/DrunkenViking/tree/356d8e19f27060e3330de73fa1e0c68accfc5c79) |
 | EKG Runner | [Ryan Kahn and team (Myztiq)](https://github.com/Myztiq) | MIT | [Myztiq/ekgrunner](https://github.com/Myztiq/ekgrunner/tree/dcb6a9af3965cba23c79a869abb15f9e5b02a0e8) |

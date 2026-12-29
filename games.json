@@ -13598,5 +13598,22 @@
   "source": "https://github.com/aduros/wasm4",
   "description": "Type a join code to play in a friend's WASM-4 game online. The host gets the code from the WASM-4 menu (Enter) > Copy Netplay URL.",
   "multiplayer": true
+ },
+ {
+  "id": 101100,
+  "name": "Dirt Whip MX",
+  "author": "GN 2.0",
+  "authorLink": "https://github.com/SCHSwork",
+  "path": "games/dirt-whip-mx/index.html",
+  "cover": "covers/dirt-whip-mx.png",
+  "special": [
+   "racing",
+   "sports",
+   "3d"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/dirt-whip-mx/LICENSE",
+  "source": "https://github.com/SCHSwork/GN-originals",
+  "description": "Race dirt bikes on five motocross tracks: hit the jumps, throw whips and flips, and bring it back straight before you land."
  }
 ]
