@@ -1,0 +1,8 @@
+Logix by Filmote (Simon Holmes)
+https://github.com/eried/ArduboyCollection
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Puzzle/Logix"). The game file (game.hex) is unchanged.
+
+License: BSD-3-Clause, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/BSD-3-Clause.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

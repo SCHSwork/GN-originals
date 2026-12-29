@@ -1,0 +1,9 @@
+Super Soldiers by David Inwood
+https://community.arduboy.com/t/my-first-arduboy-game-super-soldiers/4855
+Source code: https://github.com/ArduboyCollection/SuperSoldiers
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Platformer/Super Soldiers"). The game file (game.hex) is unchanged.
+
+No formal license. Released free by its maker for anyone to play on an Arduboy; all rights stay with the maker.
+It is here with credit and a link, for free, and will be removed on request.
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

@@ -1,0 +1,9 @@
+IDOUDO by Rednuht, Comstedt, FManga
+https://github.com/eried/ArduboyCollection/tree/master/Puzzle/IDOUDO
+Maker's page: https://gist.github.com/felipemanga/293351ada35c0d8017d92f1a1610fc08/raw/d4e9a9a2aad6b4d29d5db8fc1e28f58f7e341649/Idoudo.ino
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Puzzle/IDOUDO"). The game file (game.hex) is unchanged.
+
+No formal license. Released free by its maker for anyone to play on an Arduboy; all rights stay with the maker.
+It is here with credit and a link, for free, and will be removed on request.
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

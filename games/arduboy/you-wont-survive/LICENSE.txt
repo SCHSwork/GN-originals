@@ -1,0 +1,9 @@
+You Won't Survive by Andre Hellwig (AstroAndre)
+https://community.arduboy.com/t/you-wont-survive-simple-arcade-game/2530
+Source code: https://github.com/ArduboyCollection/YouWontSurvive
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Arcade/YouWontSurvive"). The game file (game.hex) is unchanged.
+
+License: MIT, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/MIT.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

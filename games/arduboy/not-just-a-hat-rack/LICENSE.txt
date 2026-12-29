@@ -1,0 +1,9 @@
+Not Just a Hat Rack by Hundstrasse
+https://github.com/eried/ArduboyCollection/tree/master/Platformer/Not%20Just%20a%20Hat%20Rack
+Maker's page: https://hundstrasse.com/not-just-a-hat-rack/
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Platformer/Not Just a Hat Rack"). The game file (game.hex) is unchanged.
+
+No formal license. Released free by its maker for anyone to play on an Arduboy; all rights stay with the maker.
+It is here with credit and a link, for free, and will be removed on request.
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

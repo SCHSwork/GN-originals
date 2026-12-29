@@ -1,0 +1,9 @@
+Evade 2 by Modus Create
+https://github.com/ArduboyCollection/evade2
+Maker's page: http://moduscreate.com
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Arcade/Evade2"). The game file (game.hex) is unchanged.
+
+License: MIT, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/MIT.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

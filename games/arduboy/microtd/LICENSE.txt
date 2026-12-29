@@ -1,0 +1,8 @@
+MicroTD by drummyfish
+https://gitlab.com/drummyfish/Arduboy_TD
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Puzzle/MicroTD"). The game file (game.hex) is unchanged.
+
+License: CC0-1.0, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/CC0-1.0.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

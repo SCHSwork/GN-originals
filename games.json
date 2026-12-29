@@ -31888,5 +31888,2570 @@
   "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
   "sourceCommit": "0cc7c85",
   "description": "Drag the points around until no lines cross."
+ },
+ {
+  "id": 103000,
+  "name": "The Quest for Truth",
+  "author": "Timmy O'Toole",
+  "authorLink": "https://github.com/GuillaumeElias/TheQuestForTruth",
+  "path": "games/arduboy/the-quest-for-truth/index.html",
+  "cover": "covers/arduboy/the-quest-for-truth.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "LGPL-3.0",
+  "licenseFile": "games/arduboy/the-quest-for-truth/LICENSE.txt",
+  "source": "https://github.com/GuillaumeElias/TheQuestForTruth",
+  "description": "Run and jump through strange rooms, talk to people and look for the truth."
+ },
+ {
+  "id": 103001,
+  "name": "The Bounce",
+  "author": "Joshimuz",
+  "authorLink": "https://community.arduboy.com/t/the-bounce-a-ball-physics-platformer/2144",
+  "path": "games/arduboy/the-bounce/index.html",
+  "cover": "covers/arduboy/the-bounce.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/the-bounce/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/TheBounceArduboy",
+  "description": "Steer a ball that never stops bouncing past spikes to the exit of each level."
+ },
+ {
+  "id": 103002,
+  "name": "Super Soldiers",
+  "author": "David Inwood",
+  "authorLink": "https://community.arduboy.com/t/my-first-arduboy-game-super-soldiers/4855",
+  "path": "games/arduboy/super-soldiers/index.html",
+  "cover": "covers/arduboy/super-soldiers.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/super-soldiers/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/SuperSoldiers",
+  "description": "Fight through attacked cities as a team of soldiers powered by ancient gems."
+ },
+ {
+  "id": 103003,
+  "name": "Omega Horizon",
+  "author": "shdwwzrd",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Platformer/Omega%20Horizon",
+  "path": "games/arduboy/omega-horizon/index.html",
+  "cover": "covers/arduboy/omega-horizon.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/omega-horizon/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Platformer/Omega%20Horizon",
+  "description": "Explore an alien planet full of mines and fight the creatures attacking them."
+ },
+ {
+  "id": 103004,
+  "name": "Not Just a Hat Rack",
+  "author": "Hundstrasse",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Platformer/Not%20Just%20a%20Hat%20Rack",
+  "path": "games/arduboy/not-just-a-hat-rack/index.html",
+  "cover": "covers/arduboy/not-just-a-hat-rack.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/not-just-a-hat-rack/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Platformer/Not%20Just%20a%20Hat%20Rack",
+  "description": "Dash a runaway hat rack through tight rooms full of traps to find its hat."
+ },
+ {
+  "id": 103005,
+  "name": "BigBlackBox",
+  "author": "STUDIOCRAFTapps",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Platformer/BigBlackBox",
+  "path": "games/arduboy/bigblackbox/index.html",
+  "cover": "covers/arduboy/bigblackbox.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/bigblackbox/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Platformer/BigBlackBox",
+  "description": "Jump a small box through hard levels full of spikes, keys and switches."
+ },
+ {
+  "id": 103006,
+  "name": "Ninja Fuzzgrawth",
+  "author": "Hundstrasse",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Platformer/Ninja%20Fuzzgrawth",
+  "path": "games/arduboy/ninja-fuzzgrawth/index.html",
+  "cover": "covers/arduboy/ninja-fuzzgrawth.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/ninja-fuzzgrawth/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Platformer/Ninja%20Fuzzgrawth",
+  "description": "Jump and slash a fuzzy ninja to the top of three towers."
+ },
+ {
+  "id": 103007,
+  "name": "CastleBoy",
+  "author": "jlauener",
+  "authorLink": "https://github.com/ArduboyCollection/CastleBoy",
+  "path": "games/arduboy/castleboy/index.html",
+  "cover": "covers/arduboy/castleboy.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/castleboy/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/CastleBoy",
+  "description": "Fight through a haunted castle with a weapon and careful jumps."
+ },
+ {
+  "id": 103008,
+  "name": "Randocity",
+  "author": "pmwasson",
+  "authorLink": "https://github.com/pmwasson/Randocity",
+  "path": "games/arduboy/randocity/index.html",
+  "cover": "covers/arduboy/randocity.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/randocity/LICENSE.txt",
+  "source": "https://github.com/pmwasson/Randocity",
+  "description": "Ride a motorcycle around a huge random city, delivering and exploring."
+ },
+ {
+  "id": 103009,
+  "name": "UFO Race",
+  "author": "rodot",
+  "authorLink": "https://github.com/ArduboyCollection/UFO-Race",
+  "path": "games/arduboy/ufo-race/index.html",
+  "cover": "covers/arduboy/ufo-race.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/ufo-race/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/UFO-Race",
+  "description": "Race a flying saucer around a track as fast as you can without hitting things."
+ },
+ {
+  "id": 103010,
+  "name": "Ardu-Racer",
+  "author": "tonym128",
+  "authorLink": "https://github.com/tonym128/ArduRacer",
+  "path": "games/arduboy/ardu-racer/index.html",
+  "cover": "covers/arduboy/ardu-racer.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/ardu-racer/LICENSE.txt",
+  "source": "https://github.com/tonym128/ArduRacer",
+  "description": "Drive time trials on top-down tracks and try to beat the best times."
+ },
+ {
+  "id": 103011,
+  "name": "Krazy Kart",
+  "author": "Alberto S. Naranjo Galet (Veilkrand)",
+  "authorLink": "https://github.com/ArduboyCollection/Arduboy-CrazyKart",
+  "path": "games/arduboy/krazy-kart/index.html",
+  "cover": "covers/arduboy/krazy-kart.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "licenseFile": "games/arduboy/krazy-kart/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/Arduboy-CrazyKart",
+  "description": "Drive a kart up a road full of slower karts and don't crash."
+ },
+ {
+  "id": 103012,
+  "name": "Road Trip",
+  "author": "Press Play on Tape, Filmote and Vampirics",
+  "authorLink": "https://github.com/eried/ArduboyCollection",
+  "path": "games/arduboy/road-trip/index.html",
+  "cover": "covers/arduboy/road-trip.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/road-trip/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection",
+  "description": "Race a car through changing weather and pass enough cars every day."
+ },
+ {
+  "id": 103013,
+  "name": "Ardu-Whack",
+  "author": "zeduckmaster",
+  "authorLink": "https://framagit.org/zeduckmaster/ardu-whack",
+  "path": "games/arduboy/ardu-whack/index.html",
+  "cover": "covers/arduboy/ardu-whack.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/ardu-whack/LICENSE.txt",
+  "source": "https://framagit.org/zeduckmaster/ardu-whack",
+  "description": "Hit the critters popping out of holes before they hide again."
+ },
+ {
+  "id": 103014,
+  "name": "JumpBoy",
+  "author": "t-iwasaki",
+  "authorLink": "https://github.com/ArduboyCollection/arduboy-JumpBoy",
+  "path": "games/arduboy/jumpboy/index.html",
+  "cover": "covers/arduboy/jumpboy.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/jumpboy/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/arduboy-JumpBoy",
+  "description": "Grab twenty coins while the floor loses a board every time you jump."
+ },
+ {
+  "id": 103015,
+  "name": "Ardu Buggy",
+  "author": "NonoNano",
+  "authorLink": "https://community.arduboy.com/t/ardu-buggy-1-0/3224",
+  "path": "games/arduboy/ardu-buggy/index.html",
+  "cover": "covers/arduboy/ardu-buggy.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "Unlicense",
+  "licenseFile": "games/arduboy/ardu-buggy/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/ArduBuggy",
+  "description": "Drive a moon buggy, jump craters and shoot what gets in the way."
+ },
+ {
+  "id": 103016,
+  "name": "Boris Goes Skiing",
+  "author": "Tom Sparrow (sones857)",
+  "authorLink": "https://github.com/ArduboyCollection/boris-goes-skiing",
+  "path": "games/arduboy/boris-goes-skiing/index.html",
+  "cover": "covers/arduboy/boris-goes-skiing.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/boris-goes-skiing/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/boris-goes-skiing",
+  "description": "Cross a busy road to get skis, then race down a snowy hill through the flags."
+ },
+ {
+  "id": 103017,
+  "name": "Back to the Jungle",
+  "author": "eried",
+  "authorLink": "https://github.com/ArduboyCollection/ArduboyBackToTheJungle/",
+  "path": "games/arduboy/back-to-the-jungle/index.html",
+  "cover": "covers/arduboy/back-to-the-jungle.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/back-to-the-jungle/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/ArduboyBackToTheJungle/",
+  "description": "Help zoo animals run and jump all the way home to the jungle."
+ },
+ {
+  "id": 103018,
+  "name": "RoboDodge",
+  "author": "Gaveno (Gavin Atkin)",
+  "authorLink": "https://github.com/ArduboyCollection/RoboDodge-Arduboy",
+  "path": "games/arduboy/robododge/index.html",
+  "cover": "covers/arduboy/robododge.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/robododge/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/RoboDodge-Arduboy",
+  "description": "Dodge a rain of incoming robots for as long as you can."
+ },
+ {
+  "id": 103019,
+  "name": "Unicorn Dash",
+  "author": "Kirill Korolkov",
+  "authorLink": "https://github.com/KirillKorolkov/unicorn-dash",
+  "path": "games/arduboy/unicorn-dash/index.html",
+  "cover": "covers/arduboy/unicorn-dash.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/unicorn-dash/LICENSE.txt",
+  "source": "https://github.com/KirillKorolkov/unicorn-dash",
+  "description": "Run with a unicorn and jump over everything in the way."
+ },
+ {
+  "id": 103020,
+  "name": "Kung Fu Escape",
+  "author": "Anthony Clarke",
+  "authorLink": "https://github.com/MrSazazel/Kung_Fu_Escape",
+  "path": "games/arduboy/kung-fu-escape/index.html",
+  "cover": "covers/arduboy/kung-fu-escape.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/kung-fu-escape/LICENSE.txt",
+  "source": "https://github.com/MrSazazel/Kung_Fu_Escape",
+  "description": "Punch, kick and jump past guards and falling traps to get out of a dungeon."
+ },
+ {
+  "id": 103021,
+  "name": "ARtillery",
+  "author": "bergasms",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/ARtillery",
+  "path": "games/arduboy/artillery/index.html",
+  "cover": "covers/arduboy/artillery.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/artillery/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/ARtillery",
+  "description": "Set your angle and power and trade shots across a hill with the computer or a friend."
+ },
+ {
+  "id": 103022,
+  "name": "Ravine Despoiler",
+  "author": "Ben Combee (@unwiredben)",
+  "authorLink": "https://github.com/unwiredben/arduboy-ravine-despoiler",
+  "path": "games/arduboy/ravine-despoiler/index.html",
+  "cover": "covers/arduboy/ravine-despoiler.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "Apache-2.0",
+  "licenseFile": "games/arduboy/ravine-despoiler/LICENSE.txt",
+  "source": "https://github.com/unwiredben/arduboy-ravine-despoiler",
+  "description": "Drop bombs from a plane to clear all the rocks out of a canyon."
+ },
+ {
+  "id": 103023,
+  "name": "Armageddon",
+  "author": "wuuff",
+  "authorLink": "https://github.com/ArduboyCollection/armageddon",
+  "path": "games/arduboy/armageddon/index.html",
+  "cover": "covers/arduboy/armageddon.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/armageddon/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/armageddon",
+  "description": "Shoot down falling missiles to protect six cities."
+ },
+ {
+  "id": 103024,
+  "name": "Bang! Bang!",
+  "author": "RackhamLeNoir",
+  "authorLink": "https://github.com/ArduboyCollection/gamebuino-bangbang/",
+  "path": "games/arduboy/bang-bang/index.html",
+  "cover": "covers/arduboy/bang-bang.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/bang-bang/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/gamebuino-bangbang/",
+  "description": "Two cannons on a hill take turns trying to hit each other."
+ },
+ {
+  "id": 103025,
+  "name": "LoveRush",
+  "author": "Stephane Cote (Vampirics)",
+  "authorLink": "https://github.com/vampirics/LoveRush",
+  "path": "games/arduboy/loverush/index.html",
+  "cover": "covers/arduboy/loverush.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/loverush/LICENSE.txt",
+  "source": "https://github.com/vampirics/LoveRush",
+  "description": "Fly upward shooting angry foes and collecting hearts to build your shield."
+ },
+ {
+  "id": 103026,
+  "name": "snELk",
+  "author": "WojciechKo (Wojciech Korzeniowski)",
+  "authorLink": "https://github.com/ArduboyCollection/arduboy/tree/master/snELk",
+  "path": "games/arduboy/snelk/index.html",
+  "cover": "covers/arduboy/snelk.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/snelk/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/arduboy/tree/master/snELk",
+  "description": "Steer a snake around the screen, eat and grow."
+ },
+ {
+  "id": 103027,
+  "name": "Classic Snake",
+  "author": "CDR_Xavier",
+  "authorLink": "https://github.com/CDRXavier/SNAKE/tree/master",
+  "path": "games/arduboy/classic-snake/index.html",
+  "cover": "covers/arduboy/classic-snake.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-2.0",
+  "licenseFile": "games/arduboy/classic-snake/LICENSE.txt",
+  "source": "https://github.com/CDRXavier/SNAKE/tree/master",
+  "description": "Play the snake game from old phones."
+ },
+ {
+  "id": 103028,
+  "name": "APara",
+  "author": "leovt",
+  "authorLink": "https://github.com/ArduboyCollection/APara",
+  "path": "games/arduboy/apara/index.html",
+  "cover": "covers/arduboy/apara.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/apara/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/APara",
+  "description": "Move a boat to catch parachute jumpers before they land in the shark-filled sea."
+ },
+ {
+  "id": 103029,
+  "name": "Roo Run",
+  "author": "crait",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Roo%20Run",
+  "path": "games/arduboy/roo-run/index.html",
+  "cover": "covers/arduboy/roo-run.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/roo-run/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Roo%20Run",
+  "description": "Help a kangaroo run away by pressing two buttons back and forth."
+ },
+ {
+  "id": 103030,
+  "name": "DanceRow",
+  "author": "madya121",
+  "authorLink": "https://github.com/ArduboyCollection/DanceRow",
+  "path": "games/arduboy/dancerow/index.html",
+  "cover": "covers/arduboy/dancerow.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/dancerow/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/DanceRow",
+  "description": "Copy the arrows on the screen, then press on the beat to dance."
+ },
+ {
+  "id": 103031,
+  "name": "ArduBOYNG",
+  "author": "Troubadixx",
+  "authorLink": "https://community.arduboy.com/t/arduboyng-a-simple-pong-inspired-game-by-an-arduboy-noob/2290",
+  "path": "games/arduboy/arduboyng/index.html",
+  "cover": "covers/arduboy/arduboyng.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/arduboyng/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/ArduBOYNG",
+  "description": "Hit a ball back and forth with a paddle against the computer or a friend."
+ },
+ {
+  "id": 103032,
+  "name": "ArduBall",
+  "author": "2BarrelShotgun",
+  "authorLink": "https://community.arduboy.com/t/arduball-a-simple-but-difficult-basketball-game/4479",
+  "path": "games/arduboy/arduball/index.html",
+  "cover": "covers/arduboy/arduball.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/arduball/LICENSE.txt",
+  "source": "https://community.arduboy.com/t/arduball-a-simple-but-difficult-basketball-game/4479",
+  "description": "Play one-on-one basketball with a block against the computer."
+ },
+ {
+  "id": 103033,
+  "name": "Fanboat",
+  "author": "fanboat (Ritchie)",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Fanboat",
+  "path": "games/arduboy/fanboat/index.html",
+  "cover": "covers/arduboy/fanboat.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/fanboat/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Fanboat",
+  "description": "Skim a fan boat across a swamp and dodge everything in the water."
+ },
+ {
+  "id": 103034,
+  "name": "BiriBiriBeat",
+  "author": "shiyouganai",
+  "authorLink": "https://github.com/shiyouganai/biribiribeat/",
+  "path": "games/arduboy/biribiribeat/index.html",
+  "cover": "covers/arduboy/biribiribeat.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/biribiribeat/LICENSE.txt",
+  "source": "https://github.com/shiyouganai/biribiribeat/",
+  "description": "Tap along to beeping songs with a robot guide in a tiny rhythm game."
+ },
+ {
+  "id": 103035,
+  "name": "Evade 2",
+  "author": "Modus Create",
+  "authorLink": "https://github.com/ArduboyCollection/evade2",
+  "path": "games/arduboy/evade-2/index.html",
+  "cover": "covers/arduboy/evade-2.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/evade-2/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/evade2",
+  "description": "Fly a first-person spaceship and shoot down waves of enemies in 3D."
+ },
+ {
+  "id": 103036,
+  "name": "Crates 3D",
+  "author": "Badja (original) & Brian (port)",
+  "authorLink": "https://community.arduboy.com/t/crates-3d-a-port-of-the-ti-83-puzzle-game/1540",
+  "path": "games/arduboy/crates-3d/index.html",
+  "cover": "covers/arduboy/crates-3d.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/crates-3d/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/Crates3D",
+  "description": "Push crates into place in a puzzle you can turn in 3D."
+ },
+ {
+  "id": 103037,
+  "name": "DIGMAN",
+  "author": "Slugslinger",
+  "authorLink": "https://github.com/Slugslinger/digman",
+  "path": "games/arduboy/digman/index.html",
+  "cover": "covers/arduboy/digman.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/digman/LICENSE.txt",
+  "source": "https://github.com/Slugslinger/digman",
+  "description": "Dig for treasure and get rich before the time runs out."
+ },
+ {
+  "id": 103038,
+  "name": "Oh, You're Gunna Die",
+  "author": "pixelplatforms",
+  "authorLink": "https://community.arduboy.com/t/o-y-g-d-kinda-like-bomberman-i-guess/2462",
+  "path": "games/arduboy/oh-youre-gunna-die/index.html",
+  "cover": "covers/arduboy/oh-youre-gunna-die.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/oh-youre-gunna-die/LICENSE.txt",
+  "source": "https://community.arduboy.com/t/o-y-g-d-kinda-like-bomberman-i-guess/2462",
+  "description": "Reach the door in ten seconds without touching any of the bombs."
+ },
+ {
+  "id": 103039,
+  "name": "MicroCity",
+  "author": "James Howard",
+  "authorLink": "https://community.arduboy.com/t/microcity-city-simulation-in-your-pocket/4808",
+  "path": "games/arduboy/microcity/index.html",
+  "cover": "covers/arduboy/microcity.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/microcity/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/MicroCity",
+  "description": "Build a city with roads, houses, power and shops and keep it running."
+ },
+ {
+  "id": 103040,
+  "name": "Hollow Seeker",
+  "author": "OBONO",
+  "authorLink": "https://github.com/ArduboyCollection/ArduboyWorks",
+  "path": "games/arduboy/hollow-seeker/index.html",
+  "cover": "covers/arduboy/hollow-seeker.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/hollow-seeker/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/ArduboyWorks/tree/master/hollow",
+  "description": "Run to the right and hide in hollows before the ceiling crushes you."
+ },
+ {
+  "id": 103041,
+  "name": "KeyKat I.T.",
+  "author": "pngwen",
+  "authorLink": "https://community.arduboy.com/t/keykat-i-t-turn-the-computers-off-and-back-on-again/4606",
+  "path": "games/arduboy/keykat-i-t/index.html",
+  "cover": "covers/arduboy/keykat-i-t.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/keykat-i-t/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/keykat-it",
+  "description": "Run around an office and switch broken computers off and on again."
+ },
+ {
+  "id": 103042,
+  "name": "MicroTank",
+  "author": "hartmann1301",
+  "authorLink": "https://github.com/hartmann1301/MircoTank",
+  "path": "games/arduboy/microtank/index.html",
+  "cover": "covers/arduboy/microtank.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/microtank/LICENSE.txt",
+  "source": "https://github.com/hartmann1301/MircoTank",
+  "description": "Drive a small tank deep into enemy land and upgrade it between rounds."
+ },
+ {
+  "id": 103043,
+  "name": "Poop Panic!",
+  "author": "inajob",
+  "authorLink": "https://community.arduboy.com/t/poop-panic-for-1st-arduboy-game-jam/3543",
+  "path": "games/arduboy/poop-panic/index.html",
+  "cover": "covers/arduboy/poop-panic.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/poop-panic/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/poop-panic",
+  "description": "Keep the zoo clean while the animals keep making a mess."
+ },
+ {
+  "id": 103044,
+  "name": "Miss Snake",
+  "author": "Daniele Olmisani",
+  "authorLink": "https://github.com/mad4j/arduboy-misssnake",
+  "path": "games/arduboy/miss-snake/index.html",
+  "cover": "covers/arduboy/miss-snake.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/miss-snake/LICENSE.txt",
+  "source": "https://github.com/mad4j/arduboy-misssnake",
+  "description": "Guide a snake to food in a clean version of the classic."
+ },
+ {
+  "id": 103045,
+  "name": "The Social Distance Game",
+  "author": "msanatan",
+  "authorLink": "https://github.com/msanatan/TheSocialDistanceGame",
+  "path": "games/arduboy/the-social-distance-game/index.html",
+  "cover": "covers/arduboy/the-social-distance-game.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/the-social-distance-game/LICENSE.txt",
+  "source": "https://github.com/msanatan/TheSocialDistanceGame",
+  "description": "Keep away from everyone on the screen for as long as you can."
+ },
+ {
+  "id": 103046,
+  "name": "SameGame (Arduboy)",
+  "author": "obono",
+  "authorLink": "https://github.com/obono/ArduboyWorks/tree/master/samegame",
+  "path": "games/arduboy/samegame/index.html",
+  "cover": "covers/arduboy/samegame.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/samegame/LICENSE.txt",
+  "source": "https://github.com/obono/ArduboyWorks/tree/master/samegame",
+  "description": "Clear a board by removing groups of matching blocks."
+ },
+ {
+  "id": 103047,
+  "name": "Chicken Launcher",
+  "author": "crait",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Chicken%20Launcher",
+  "path": "games/arduboy/chicken-launcher/index.html",
+  "cover": "covers/arduboy/chicken-launcher.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/chicken-launcher/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Chicken%20Launcher",
+  "description": "Launch a chicken as far as you can using bounces and boosts."
+ },
+ {
+  "id": 103048,
+  "name": "Chri-Bocchi Cat",
+  "author": "obono",
+  "authorLink": "https://community.arduboy.com/t/chri-bocchi-cat-a-simple-action-game/4571?source_topic_id=4514",
+  "path": "games/arduboy/chri-bocchi-cat/index.html",
+  "cover": "covers/arduboy/chri-bocchi-cat.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/chri-bocchi-cat/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/ArduboyWorks/tree/master/chribocchi",
+  "description": "Move a cat to bounce gift boxes for two minutes on a lonely holiday."
+ },
+ {
+  "id": 103049,
+  "name": "Leanna the Lion",
+  "author": "shdwwzrd",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Leanna%20the%20Lion",
+  "path": "games/arduboy/leanna-the-lion/index.html",
+  "cover": "covers/arduboy/leanna-the-lion.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/leanna-the-lion/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Leanna%20the%20Lion",
+  "description": "Run through town as a hungry lion looking for a favorite restaurant."
+ },
+ {
+  "id": 103050,
+  "name": "Evade (Arduboy)",
+  "author": "Modus Create",
+  "authorLink": "https://github.com/ArduboyCollection/evade-arduboy-game",
+  "path": "games/arduboy/evade/index.html",
+  "cover": "covers/arduboy/evade.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/evade/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/evade-arduboy-game",
+  "description": "Shoot alien ships and dodge their fire to get away."
+ },
+ {
+  "id": 103051,
+  "name": "Snake by Stu",
+  "author": "Stu, Comstedt, FManga",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Snake",
+  "path": "games/arduboy/snake-by-stu/index.html",
+  "cover": "covers/arduboy/snake-by-stu.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/snake-by-stu/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Snake",
+  "description": "Eat, grow and don't hit the walls or yourself."
+ },
+ {
+  "id": 103052,
+  "name": "SFCave",
+  "author": "Slade1972",
+  "authorLink": "https://github.com/ArduboyCollection/SFCave",
+  "path": "games/arduboy/sfcave/index.html",
+  "cover": "covers/arduboy/sfcave.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/sfcave/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/SFCave",
+  "description": "Hold one button to fly a line through a winding cave."
+ },
+ {
+  "id": 103053,
+  "name": "Diamonds",
+  "author": "RedBug",
+  "authorLink": "https://github.com/ArduboyCollection/diamonds",
+  "path": "games/arduboy/diamonds/index.html",
+  "cover": "covers/arduboy/diamonds.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/diamonds/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/diamonds",
+  "description": "Bounce a ball to break colored blocks in the right order."
+ },
+ {
+  "id": 103054,
+  "name": "Crate Confusion",
+  "author": "Phoboslab",
+  "authorLink": "https://github.com/phoboslab/arduboy-games/tree/master/crate-confusion",
+  "path": "games/arduboy/crate-confusion/index.html",
+  "cover": "covers/arduboy/crate-confusion.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/crate-confusion/LICENSE.txt",
+  "source": "https://github.com/phoboslab/arduboy-games/tree/master/crate-confusion",
+  "description": "Fly up, collect fuel and don't hit the crates."
+ },
+ {
+  "id": 103055,
+  "name": "Techno Monkey",
+  "author": "RetrobitCoder",
+  "authorLink": "https://community.arduboy.com/t/techno-monkey-zoo-game-jam/3550",
+  "path": "games/arduboy/techno-monkey/index.html",
+  "cover": "covers/arduboy/techno-monkey.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/techno-monkey/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/TechnoMonkey",
+  "description": "Fight robot animals that took over the zoo as a monkey with a blaster."
+ },
+ {
+  "id": 103056,
+  "name": "Fatsche",
+  "author": "Michael Gollnick (veritazz)",
+  "authorLink": "https://github.com/ArduboyCollection/Fatsche",
+  "path": "games/arduboy/fatsche/index.html",
+  "cover": "covers/arduboy/fatsche.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-2.0",
+  "licenseFile": "games/arduboy/fatsche/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/Fatsche",
+  "description": "Defend your front door from waves of enemies."
+ },
+ {
+  "id": 103057,
+  "name": "Tackle Box",
+  "author": "Matt",
+  "authorLink": "https://github.com/city41/tacklebox",
+  "path": "games/arduboy/tackle-box/index.html",
+  "cover": "covers/arduboy/tackle-box.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/tackle-box/LICENSE.txt",
+  "source": "https://github.com/city41/tacklebox",
+  "description": "Walk along the lake, catch fish and buy better gear."
+ },
+ {
+  "id": 103058,
+  "name": "Umeroose",
+  "author": "cobinee",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Umeroose",
+  "path": "games/arduboy/umeroose/index.html",
+  "cover": "covers/arduboy/umeroose.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/umeroose/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Arcade/Umeroose",
+  "description": "Fill the holes in the floor and don't fall in."
+ },
+ {
+  "id": 103059,
+  "name": "You Won't Survive",
+  "author": "Andre Hellwig (AstroAndre)",
+  "authorLink": "https://community.arduboy.com/t/you-wont-survive-simple-arcade-game/2530",
+  "path": "games/arduboy/you-wont-survive/index.html",
+  "cover": "covers/arduboy/you-wont-survive.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/you-wont-survive/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/YouWontSurvive",
+  "description": "Dodge what flies at you in two modes that test your reflexes."
+ },
+ {
+  "id": 103060,
+  "name": "Biddy Watering",
+  "author": "MyNamesQi",
+  "authorLink": "https://github.com/MyNamesQi/biddy_watering_demo.git",
+  "path": "games/arduboy/biddy-watering/index.html",
+  "cover": "covers/arduboy/biddy-watering.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/biddy-watering/LICENSE.txt",
+  "source": "https://github.com/MyNamesQi/biddy_watering_demo.git",
+  "description": "Water the flowers and stay away from the pig."
+ },
+ {
+  "id": 103061,
+  "name": "Little Rook Chess",
+  "author": "olikraus",
+  "authorLink": "https://github.com/ArduboyCollection/u8glib/wiki/little_rook_chess",
+  "path": "games/arduboy/little-rook-chess/index.html",
+  "cover": "covers/arduboy/little-rook-chess.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-2-Clause",
+  "licenseFile": "games/arduboy/little-rook-chess/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/u8glib/wiki/little_rook_chess",
+  "description": "Play a full game of chess against a small computer player."
+ },
+ {
+  "id": 103062,
+  "name": "Ardusweeper",
+  "author": "Julien Bellue",
+  "authorLink": "https://community.arduboy.com/t/ardusweeper-tiny-minesweeper/1029/2",
+  "path": "games/arduboy/ardusweeper/index.html",
+  "cover": "covers/arduboy/ardusweeper.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/ardusweeper/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/minesweeper",
+  "description": "Uncover the board without hitting a mine."
+ },
+ {
+  "id": 103063,
+  "name": "IDOUDO",
+  "author": "Rednuht, Comstedt, FManga",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/IDOUDO",
+  "path": "games/arduboy/idoudo/index.html",
+  "cover": "covers/arduboy/idoudo.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/idoudo/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/IDOUDO",
+  "description": "Watch the lights and repeat the pattern as it gets longer."
+ },
+ {
+  "id": 103064,
+  "name": "Yatzy (Arduboy)",
+  "author": "shdwwzrd",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/Yatzy",
+  "path": "games/arduboy/yatzy/index.html",
+  "cover": "covers/arduboy/yatzy.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/yatzy/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/Yatzy",
+  "description": "Roll five dice and fill your score card, alone or with up to two friends."
+ },
+ {
+  "id": 103065,
+  "name": "Lite Out",
+  "author": "K. M. Kroski",
+  "authorLink": "https://community.arduboy.com/t/lite-out-a-turn-off-all-the-lights-style-game/2711",
+  "path": "games/arduboy/lite-out/index.html",
+  "cover": "covers/arduboy/lite-out.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "Unlicense",
+  "licenseFile": "games/arduboy/lite-out/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/ArduboyLiteOut",
+  "description": "Turn off all the lights when every press flips the ones around it."
+ },
+ {
+  "id": 103066,
+  "name": "Minesweeper (Arduboy)",
+  "author": "Pharap",
+  "authorLink": "https://github.com/Pharap/Minesweeper/tree/v2.0.0",
+  "path": "games/arduboy/minesweeper/index.html",
+  "cover": "covers/arduboy/minesweeper.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "Apache-2.0",
+  "licenseFile": "games/arduboy/minesweeper/LICENSE.txt",
+  "source": "https://github.com/Pharap/Minesweeper/tree/v2.0.0",
+  "description": "Uncover squares and use the numbers to find every mine."
+ },
+ {
+  "id": 103067,
+  "name": "Sensitive",
+  "author": "spinal",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/Sensitive",
+  "path": "games/arduboy/sensitive/index.html",
+  "cover": "covers/arduboy/sensitive.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/sensitive/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/Sensitive",
+  "description": "Walk over every tile once and reach the exit before running out of moves."
+ },
+ {
+  "id": 103068,
+  "name": "Pong Hau K'i",
+  "author": "databhor",
+  "authorLink": "https://github.com/databhor/PongHauKi",
+  "path": "games/arduboy/pong-hau-ki/index.html",
+  "cover": "covers/arduboy/pong-hau-ki.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/pong-hau-ki/LICENSE.txt",
+  "source": "https://github.com/databhor/PongHauKi",
+  "description": "Play an old Chinese board game where you win by blocking the other player's pieces."
+ },
+ {
+  "id": 103069,
+  "name": "Psi Colo",
+  "author": "obono",
+  "authorLink": "https://github.com/obono/ArduboyWorks/tree/master/psicolo",
+  "path": "games/arduboy/psi-colo/index.html",
+  "cover": "covers/arduboy/psi-colo.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/psi-colo/LICENSE.txt",
+  "source": "https://github.com/obono/ArduboyWorks/tree/master/psicolo",
+  "description": "Move dice so that groups with the same number disappear."
+ },
+ {
+  "id": 103070,
+  "name": "MazezaM (Arduboy)",
+  "author": "Aster Greenblatt, Aaron Williams",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/MazezaM",
+  "path": "games/arduboy/mazezam/index.html",
+  "cover": "covers/arduboy/mazezam.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-2.0",
+  "licenseFile": "games/arduboy/mazezam/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/MazezaM",
+  "description": "Push rows of blocks left and right to open a path to the exit."
+ },
+ {
+  "id": 103071,
+  "name": "Chie Magari Ita",
+  "author": "obono",
+  "authorLink": "https://github.com/obono/ArduboyWorks",
+  "path": "games/arduboy/chie-magari-ita/index.html",
+  "cover": "covers/arduboy/chie-magari-ita.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/chie-magari-ita/LICENSE.txt",
+  "source": "https://github.com/obono/ArduboyWorks",
+  "description": "Fit ten curved wooden pieces into the frame without overlapping."
+ },
+ {
+  "id": 103072,
+  "name": "Games'n Goblins",
+  "author": "Claudio Belato",
+  "authorLink": "https://github.com/ImMrShrike/gng-arduboy-game",
+  "path": "games/arduboy/gamesn-goblins/index.html",
+  "cover": "covers/arduboy/gamesn-goblins.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/gamesn-goblins/LICENSE.txt",
+  "source": "https://github.com/ImMrShrike/gng-arduboy-game",
+  "description": "Put monster faces together quickly from falling pieces."
+ },
+ {
+  "id": 103073,
+  "name": "The Curse of Astarok",
+  "author": "Press Play on Tape",
+  "authorLink": "https://github.com/eried/ArduboyCollection",
+  "path": "games/arduboy/the-curse-of-astarok/index.html",
+  "cover": "covers/arduboy/the-curse-of-astarok.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/the-curse-of-astarok/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection",
+  "description": "Explore a dungeon with dice and cards to free your town from a curse."
+ },
+ {
+  "id": 103074,
+  "name": "ArduLO",
+  "author": "Jon Thysell",
+  "authorLink": "https://github.com/jonthysell/ArduLO",
+  "path": "games/arduboy/ardulo/index.html",
+  "cover": "covers/arduboy/ardulo.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/ardulo/LICENSE.txt",
+  "source": "https://github.com/jonthysell/ArduLO",
+  "description": "Switch off a five by five grid of lights over many levels."
+ },
+ {
+  "id": 103075,
+  "name": "Atomic Puzzle Pack",
+  "author": "atomic-salamander",
+  "authorLink": "https://github.com/ArduboyCollection/puzzle_pack",
+  "path": "games/arduboy/atomic-puzzle-pack/index.html",
+  "cover": "covers/arduboy/atomic-puzzle-pack.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/atomic-puzzle-pack/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/puzzle_pack",
+  "description": "Play three small puzzle games in one."
+ },
+ {
+  "id": 103076,
+  "name": "MicroCheckers",
+  "author": "Jezzamon",
+  "authorLink": "https://community.arduboy.com/t/microcheckers-multiplayer-checkers/1763",
+  "path": "games/arduboy/microcheckers/index.html",
+  "cover": "covers/arduboy/microcheckers.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/microcheckers/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/MicroCheckers",
+  "description": "Play a game of checkers."
+ },
+ {
+  "id": 103077,
+  "name": "Stairs Sweep",
+  "author": "obono",
+  "authorLink": "https://github.com/obono/ArduboyWorks/tree/master/stairssweep",
+  "path": "games/arduboy/stairs-sweep/index.html",
+  "cover": "covers/arduboy/stairs-sweep.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/stairs-sweep/LICENSE.txt",
+  "source": "https://github.com/obono/ArduboyWorks/tree/master/stairssweep",
+  "description": "Drop blocks and clear staircase shapes from the board."
+ },
+ {
+  "id": 103078,
+  "name": "TicTacCurly",
+  "author": "curly",
+  "authorLink": "https://github.com/ArduboyCollection/TicTacCurly",
+  "path": "games/arduboy/tictaccurly/index.html",
+  "cover": "covers/arduboy/tictaccurly.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/tictaccurly/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/TicTacCurly",
+  "description": "Play tic-tac-toe against the computer or a friend."
+ },
+ {
+  "id": 103079,
+  "name": "Logix",
+  "author": "Filmote (Simon Holmes)",
+  "authorLink": "https://github.com/eried/ArduboyCollection",
+  "path": "games/arduboy/logix/index.html",
+  "cover": "covers/arduboy/logix.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/logix/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection",
+  "description": "Build small logic circuits from gates to get the right output."
+ },
+ {
+  "id": 103080,
+  "name": "Arduslide",
+  "author": "gooberdlx",
+  "authorLink": "https://community.arduboy.com/t/arduslide-simple-tile-slide-game/",
+  "path": "games/arduboy/arduslide/index.html",
+  "cover": "covers/arduboy/arduslide.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/arduslide/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/Arduslide",
+  "description": "Slide numbered tiles into order."
+ },
+ {
+  "id": 103081,
+  "name": "ARDecipher",
+  "author": "databhor",
+  "authorLink": "https://github.com/databhor/ARDecipher",
+  "path": "games/arduboy/ardecipher/index.html",
+  "cover": "covers/arduboy/ardecipher.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/ardecipher/LICENSE.txt",
+  "source": "https://github.com/databhor/ARDecipher",
+  "description": "Find the password in five tries using how many letters match."
+ },
+ {
+  "id": 103082,
+  "name": "Tiny Sokoban",
+  "author": "akkera102",
+  "authorLink": "https://github.com/ArduboyCollection/05_tiny_sokoban",
+  "path": "games/arduboy/tiny-sokoban/index.html",
+  "cover": "covers/arduboy/tiny-sokoban.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/tiny-sokoban/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/05_tiny_sokoban",
+  "description": "Push every crate onto a target in very small warehouses."
+ },
+ {
+  "id": 103083,
+  "name": "Pipes",
+  "author": "Filmote",
+  "authorLink": "https://community.arduboy.com/t/pipes-game-5x5-to-9x9/3756",
+  "path": "games/arduboy/pipes/index.html",
+  "cover": "covers/arduboy/pipes.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/pipes/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/LayingPipe",
+  "description": "Connect each pair of numbers with a pipe that doesn't cross another."
+ },
+ {
+  "id": 103084,
+  "name": "Hangman!",
+  "author": "serisman",
+  "authorLink": "https://github.com/serisman/arduboy-hangman",
+  "path": "games/arduboy/hangman/index.html",
+  "cover": "covers/arduboy/hangman.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/hangman/LICENSE.txt",
+  "source": "https://github.com/serisman/arduboy-hangman",
+  "description": "Guess the word one letter at a time."
+ },
+ {
+  "id": 103085,
+  "name": "Santa's Happy Little Packer",
+  "author": "eried",
+  "authorLink": "https://github.com/ArduboyCollection/ArduboyXmasGame",
+  "path": "games/arduboy/santas-happy-little-packer/index.html",
+  "cover": "covers/arduboy/santas-happy-little-packer.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/santas-happy-little-packer/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/ArduboyXmasGame",
+  "description": "Pack Santa's gifts into the sleigh so that everything fits."
+ },
+ {
+  "id": 103086,
+  "name": "Ring Puzzle",
+  "author": "Skuratovich Sergey",
+  "authorLink": "https://github.com/ArduboyCollection/ring_puzzle_game",
+  "path": "games/arduboy/ring-puzzle/index.html",
+  "cover": "covers/arduboy/ring-puzzle.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/ring-puzzle/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/ring_puzzle_game",
+  "description": "Slide whole rows and columns that wrap around to restore the picture."
+ },
+ {
+  "id": 103087,
+  "name": "Kooky Kookies",
+  "author": "shdwwzrd",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/Kooky%20Kookies",
+  "path": "games/arduboy/kooky-kookies/index.html",
+  "cover": "covers/arduboy/kooky-kookies.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/kooky-kookies/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/Kooky%20Kookies",
+  "description": "Help Santa match cookies before the kids wake up."
+ },
+ {
+  "id": 103088,
+  "name": "Row Farm",
+  "author": "Glitschen",
+  "authorLink": "https://community.arduboy.com/t/row-farm-a-puzzle-game-inspired-by-columns/12042",
+  "path": "games/arduboy/row-farm/index.html",
+  "cover": "covers/arduboy/row-farm.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/row-farm/LICENSE.txt",
+  "source": "https://community.arduboy.com/t/row-farm-a-puzzle-game-inspired-by-columns/12042",
+  "description": "Line up farm animals as they come in to clear them."
+ },
+ {
+  "id": 103089,
+  "name": "German Whist",
+  "author": "Simon Holmes (filmote) & Stephance C (vampirics)",
+  "authorLink": "https://github.com/eried/ArduboyCollection",
+  "path": "games/arduboy/german-whist/index.html",
+  "cover": "covers/arduboy/german-whist.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/german-whist/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection",
+  "description": "Play a two-player trick-taking card game against the computer."
+ },
+ {
+  "id": 103090,
+  "name": "Blocks",
+  "author": "w3woody",
+  "authorLink": "https://github.com/ArduboyCollection/blocks",
+  "path": "games/arduboy/blocks/index.html",
+  "cover": "covers/arduboy/blocks.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/blocks/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/blocks",
+  "description": "Push boxes around until they are where they belong."
+ },
+ {
+  "id": 103091,
+  "name": "Sudoku-NBP",
+  "author": "neilsunw",
+  "authorLink": "https://community.arduboy.com/t/sudoku-nbp-arduboy-game/1713",
+  "path": "games/arduboy/sudoku-nbp/index.html",
+  "cover": "covers/arduboy/sudoku-nbp.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/sudoku-nbp/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/sudoku_AB_v11",
+  "description": "Solve 45 sudoku puzzles or type in your own."
+ },
+ {
+  "id": 103092,
+  "name": "Waternet (Arduboy)",
+  "author": "Willems Davy aka Joyrider3774",
+  "authorLink": "https://github.com/joyrider3774/waternet_arduboy",
+  "path": "games/arduboy/waternet/index.html",
+  "cover": "covers/arduboy/waternet.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/waternet/LICENSE.txt",
+  "source": "https://github.com/joyrider3774/waternet_arduboy",
+  "description": "Turn and slide pipe pieces until water reaches the whole board."
+ },
+ {
+  "id": 103093,
+  "name": "NumberMind",
+  "author": "Yoshi",
+  "authorLink": "https://community.arduboy.com/t/numbermind-a-master-mind-type-game-with-numbers/1516",
+  "path": "games/arduboy/numbermind/index.html",
+  "cover": "covers/arduboy/numbermind.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/numbermind/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/NumberMind",
+  "description": "Work out a secret four-digit number from hints."
+ },
+ {
+  "id": 103094,
+  "name": "Arduboy Says",
+  "author": "Slade1972",
+  "authorLink": "https://community.arduboy.com/t/arduboy-says-a-simon-clone/2900",
+  "path": "games/arduboy/arduboy-says/index.html",
+  "cover": "covers/arduboy/arduboy-says.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/arduboy-says/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/Arduboy-Says",
+  "description": "Repeat arrow patterns that get longer each round."
+ },
+ {
+  "id": 103095,
+  "name": "Box Stacker",
+  "author": "dragula96",
+  "authorLink": "https://github.com/ArduboyCollection/BlockStacker",
+  "path": "games/arduboy/box-stacker/index.html",
+  "cover": "covers/arduboy/box-stacker.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/box-stacker/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/BlockStacker",
+  "description": "Stop the moving row at the right moment to stack boxes to the top."
+ },
+ {
+  "id": 103096,
+  "name": "Pocket Othello",
+  "author": "Wang Renxin (paladin-t)",
+  "authorLink": "https://github.com/ArduboyCollection/pocket_othello",
+  "path": "games/arduboy/pocket-othello/index.html",
+  "cover": "covers/arduboy/pocket-othello.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "licenseFile": "games/arduboy/pocket-othello/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/pocket_othello",
+  "description": "Flip your opponent's discs and own the most squares."
+ },
+ {
+  "id": 103097,
+  "name": "PipeBoy",
+  "author": "Glitschen",
+  "authorLink": "https://github.com/Glitsch3n/arduboy-game-collection/tree/main/PipeBoy",
+  "path": "games/arduboy/pipeboy/index.html",
+  "cover": "covers/arduboy/pipeboy.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/pipeboy/LICENSE.txt",
+  "source": "https://github.com/Glitsch3n/arduboy-game-collection/tree/main/PipeBoy",
+  "description": "Build a pipe before the water starts to flow."
+ },
+ {
+  "id": 103098,
+  "name": "Dominoes All Fives",
+  "author": "Simon Holmes (filmote) & Stephance C (vampirics)",
+  "authorLink": "https://github.com/Press-Play-On-Tape/Dominoes",
+  "path": "games/arduboy/dominoes-all-fives/index.html",
+  "cover": "covers/arduboy/dominoes-all-fives.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/dominoes-all-fives/LICENSE.txt",
+  "source": "https://github.com/Press-Play-On-Tape/Dominoes",
+  "description": "Play dominoes and score when the ends add up to a multiple of five."
+ },
+ {
+  "id": 103099,
+  "name": "Solitaire (Arduboy)",
+  "author": "Andy O'Neill (aoneill)",
+  "authorLink": "https://github.com/ArduboyCollection/gamebuino-solitaire",
+  "path": "games/arduboy/solitaire/index.html",
+  "cover": "covers/arduboy/solitaire.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/solitaire/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/gamebuino-solitaire",
+  "description": "Play Klondike solitaire."
+ },
+ {
+  "id": 103100,
+  "name": "Tiny-Morpion",
+  "author": "Daniel C (Electro L.I.B)",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/TinyMorpion",
+  "path": "games/arduboy/tiny-morpion/index.html",
+  "cover": "covers/arduboy/tiny-morpion.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/tiny-morpion/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/TinyMorpion",
+  "description": "Play tic-tac-toe on a tilted board against the computer."
+ },
+ {
+  "id": 103101,
+  "name": "Bombzzle",
+  "author": "HokuHakase",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/Bombzzle",
+  "path": "games/arduboy/bombzzle/index.html",
+  "cover": "covers/arduboy/bombzzle.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "LGPL-2.1+",
+  "licenseFile": "games/arduboy/bombzzle/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/Bombzzle",
+  "description": "Flip tiles into chains and blow them up with the next bomb."
+ },
+ {
+  "id": 103102,
+  "name": "2048 (Arduboy)",
+  "author": "Yuki",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/2048",
+  "path": "games/arduboy/2048/index.html",
+  "cover": "covers/arduboy/2048.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/2048/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Puzzle/2048",
+  "description": "Slide matching number tiles together until you reach 2048."
+ },
+ {
+  "id": 103103,
+  "name": "CyberHack",
+  "author": "Press Play on Tape, Filmote and Vampirics",
+  "authorLink": "https://github.com/eried/ArduboyCollection",
+  "path": "games/arduboy/cyberhack/index.html",
+  "cover": "covers/arduboy/cyberhack.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/cyberhack/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection",
+  "description": "Take jobs in a dark future city, sneak past guards and hack computers."
+ },
+ {
+  "id": 103104,
+  "name": "Reversi (Arduboy)",
+  "author": "obono",
+  "authorLink": "https://github.com/obono/ArduboyWorks/tree/master/reversi",
+  "path": "games/arduboy/reversi/index.html",
+  "cover": "covers/arduboy/reversi.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/reversi/LICENSE.txt",
+  "source": "https://github.com/obono/ArduboyWorks/tree/master/reversi",
+  "description": "Trap your opponent's discs to turn them your color."
+ },
+ {
+  "id": 103105,
+  "name": "MicroTD",
+  "author": "drummyfish",
+  "authorLink": "https://gitlab.com/drummyfish/Arduboy_TD",
+  "path": "games/arduboy/microtd/index.html",
+  "cover": "covers/arduboy/microtd.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "CC0-1.0",
+  "licenseFile": "games/arduboy/microtd/LICENSE.txt",
+  "source": "https://gitlab.com/drummyfish/Arduboy_TD",
+  "description": "Build towers along a path to stop every wave of enemies."
+ },
+ {
+  "id": 103106,
+  "name": "Flood Fill",
+  "author": "garyfranz",
+  "authorLink": "https://github.com/ArduboyCollection/arduboy_floodfill",
+  "path": "games/arduboy/flood-fill/index.html",
+  "cover": "covers/arduboy/flood-fill.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/flood-fill/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/arduboy_floodfill",
+  "description": "Change the corner color again and again until the whole board matches."
+ },
+ {
+  "id": 103107,
+  "name": "Tiny NS-Tower",
+  "author": "akkera102",
+  "authorLink": "https://github.com/ArduboyCollection/04_tiny_ns_tower",
+  "path": "games/arduboy/tiny-ns-tower/index.html",
+  "cover": "covers/arduboy/tiny-ns-tower.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/tiny-ns-tower/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/04_tiny_ns_tower",
+  "description": "Jump from floor to floor and climb thirty floors up a tower."
+ },
+ {
+  "id": 103108,
+  "name": "Nomis (Arduboy)",
+  "author": "ccaroon",
+  "authorLink": "https://community.arduboy.com/t/nomis-a-simple-memory-game-similar-to-simon-tm/1959",
+  "path": "games/arduboy/nomis/index.html",
+  "cover": "covers/arduboy/nomis.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/nomis/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/arduino/tree/master/arduboy/nomis",
+  "description": "Remember which shapes were shown and repeat them in order."
+ },
+ {
+  "id": 103109,
+  "name": "Digger (Arduboy)",
+  "author": "Sutchig",
+  "authorLink": "https://github.com/ArduboyCollection/ArduboyDigger/tree/arduboy",
+  "path": "games/arduboy/digger/index.html",
+  "cover": "covers/arduboy/digger.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/digger/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/ArduboyDigger/tree/arduboy",
+  "description": "Dig for diamonds without getting buried by rocks or caught by monsters."
+ },
+ {
+  "id": 103110,
+  "name": "Knight Move",
+  "author": "obono",
+  "authorLink": "https://github.com/obono/ArduboyWorks",
+  "path": "games/arduboy/knight-move/index.html",
+  "cover": "covers/arduboy/knight-move.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/knight-move/LICENSE.txt",
+  "source": "https://github.com/obono/ArduboyWorks",
+  "description": "Hop a chess knight around the board without falling into holes."
+ },
+ {
+  "id": 103111,
+  "name": "Beam 'Em Up",
+  "author": "unwiredben",
+  "authorLink": "https://github.com/unwiredben/arduboy-beamemup",
+  "path": "games/arduboy/beam-em-up/index.html",
+  "cover": "covers/arduboy/beam-em-up.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "Apache-2.0",
+  "licenseFile": "games/arduboy/beam-em-up/LICENSE.txt",
+  "source": "https://github.com/unwiredben/arduboy-beamemup",
+  "description": "Fly a squid ship that beams up cows while dodging meteors."
+ },
+ {
+  "id": 103112,
+  "name": "ZooEscape",
+  "author": "FerJerez",
+  "authorLink": "https://github.com/ArduboyCollection/ZooEscape",
+  "path": "games/arduboy/zooescape/index.html",
+  "cover": "covers/arduboy/zooescape.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/zooescape/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/ZooEscape",
+  "description": "Run from escaped zoo animals and jump at the right time."
+ },
+ {
+  "id": 103113,
+  "name": "Epic Mini Games!",
+  "author": "MicroGames",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Action/Epic%20Mini%20Games%21",
+  "path": "games/arduboy/epic-mini-games/index.html",
+  "cover": "covers/arduboy/epic-mini-games.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/epic-mini-games/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Action/Epic%20Mini%20Games%21",
+  "description": "Play a set of very small games picked by the roll of a die."
+ },
+ {
+  "id": 103114,
+  "name": "Crabator",
+  "author": "Aurelien Rodot",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Action/Crabator",
+  "path": "games/arduboy/crabator/index.html",
+  "cover": "covers/arduboy/crabator.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/crabator/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Action/Crabator",
+  "description": "Shoot endless crabs, earn money and buy bigger weapons."
+ },
+ {
+  "id": 103115,
+  "name": "Bangi",
+  "author": "Ignacio Viña (igvina)",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Action/Bangi",
+  "path": "games/arduboy/bangi/index.html",
+  "cover": "covers/arduboy/bangi.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "Apache-2.0",
+  "licenseFile": "games/arduboy/bangi/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Action/Bangi",
+  "description": "Pop bouncing balloons into smaller ones without letting them touch you."
+ },
+ {
+  "id": 103116,
+  "name": "Rayne the Rogue",
+  "author": "shdwwzrd",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Action/Rayne%20the%20Rogue",
+  "path": "games/arduboy/rayne-the-rogue/index.html",
+  "cover": "covers/arduboy/rayne-the-rogue.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/rayne-the-rogue/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Action/Rayne%20the%20Rogue",
+  "description": "Fly through caves as a thief, dodging bats and grabbing coins."
+ },
+ {
+  "id": 103117,
+  "name": "Tiny Depth",
+  "author": "akkera102",
+  "authorLink": "https://github.com/ArduboyCollection/02_tiny_depth",
+  "path": "games/arduboy/tiny-depth/index.html",
+  "cover": "covers/arduboy/tiny-depth.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/tiny-depth/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/02_tiny_depth",
+  "description": "Sail a ship and drop depth charges on submarines below."
+ },
+ {
+  "id": 103118,
+  "name": "Zoo at Midnight",
+  "author": "Hundstrasse",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Action/Zoo%20at%20Midnight",
+  "path": "games/arduboy/zoo-at-midnight/index.html",
+  "cover": "covers/arduboy/zoo-at-midnight.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/zoo-at-midnight/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Action/Zoo%20at%20Midnight",
+  "description": "Sneak through a dark zoo feeding hungry animals without being seen."
+ },
+ {
+  "id": 103119,
+  "name": "Rooftop Rescue",
+  "author": "Bert van't Veer",
+  "authorLink": "https://github.com/BertVeer/Rooftop",
+  "path": "games/arduboy/rooftop-rescue/index.html",
+  "cover": "covers/arduboy/rooftop-rescue.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/rooftop-rescue/LICENSE.txt",
+  "source": "https://github.com/BertVeer/Rooftop",
+  "description": "Land a helicopter on collapsing buildings to save the people on top."
+ },
+ {
+  "id": 103120,
+  "name": "Glove",
+  "author": "fuopy",
+  "authorLink": "https://github.com/ArduboyCollection/glove",
+  "path": "games/arduboy/glove/index.html",
+  "cover": "covers/arduboy/glove.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/glove/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/glove",
+  "description": "Blast monsters and collect treasure from room to room."
+ },
+ {
+  "id": 103121,
+  "name": "Quadrastic",
+  "author": "dragula96",
+  "authorLink": "https://community.arduboy.com/t/quadrastic-secure-the-point-avoid-the-enemies/2941",
+  "path": "games/arduboy/quadrastic/index.html",
+  "cover": "covers/arduboy/quadrastic.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/quadrastic/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/Quadrastic",
+  "description": "Collect small squares while dodging the big ones that fill the screen."
+ },
+ {
+  "id": 103122,
+  "name": "Poitto",
+  "author": "inajob",
+  "authorLink": "https://github.com/ArduboyCollection/poitto",
+  "path": "games/arduboy/poitto/index.html",
+  "cover": "covers/arduboy/poitto.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/poitto/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/poitto",
+  "description": "Hop to the door using springs and switches while avoiding enemies."
+ },
+ {
+  "id": 103123,
+  "name": "Siege",
+  "author": "shdwwzrd",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Action/Siege",
+  "path": "games/arduboy/siege/index.html",
+  "cover": "covers/arduboy/siege.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/siege/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Action/Siege",
+  "description": "Hold the castle wall with archers and wizards until help arrives."
+ },
+ {
+  "id": 103124,
+  "name": "Hopper",
+  "author": "obono",
+  "authorLink": "https://community.arduboy.com/t/hopper-a-simple-action-game/4293",
+  "path": "games/arduboy/hopper/index.html",
+  "cover": "covers/arduboy/hopper.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/hopper/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/ArduboyWorks/tree/master/hopper",
+  "description": "Jump from panel to panel floating around you and climb upward."
+ },
+ {
+  "id": 103125,
+  "name": "Catacombs of the Damned",
+  "author": "James Howard",
+  "authorLink": "https://community.arduboy.com/t/another-fps-style-3d-demo/6565/64",
+  "path": "games/arduboy/catacombs-of-the-damned/index.html",
+  "cover": "covers/arduboy/catacombs-of-the-damned.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/catacombs-of-the-damned/LICENSE.txt",
+  "source": "https://community.arduboy.com/t/another-fps-style-3d-demo/6565/64",
+  "description": "Fight skeletons and ghosts with fireballs to escape a 3D dungeon."
+ },
+ {
+  "id": 103126,
+  "name": "To",
+  "author": "waday",
+  "authorLink": "https://community.arduboy.com/t/to-action-game/2503",
+  "path": "games/arduboy/to/index.html",
+  "cover": "covers/arduboy/to.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/to/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/to",
+  "description": "Move a teleport door around to stop people from wrecking it."
+ },
+ {
+  "id": 103127,
+  "name": "Helii",
+  "author": "BHSPitMonkey",
+  "authorLink": "https://community.arduboy.com/t/helii-a-side-scrolling-tunnel-game/2451",
+  "path": "games/arduboy/helii/index.html",
+  "cover": "covers/arduboy/helii.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/helii/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/Helii-Arduboy",
+  "description": "Fly a helicopter through a long tunnel without hitting the walls."
+ },
+ {
+  "id": 103128,
+  "name": "Cascade Path",
+  "author": "arduboychris",
+  "authorLink": "https://community.arduboy.com/t/cascade-path-wagon-train/1258",
+  "path": "games/arduboy/cascade-path/index.html",
+  "cover": "covers/arduboy/cascade-path.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/cascade-path/LICENSE.txt",
+  "source": "https://community.arduboy.com/t/cascade-path-wagon-train/1258",
+  "description": "Take a wagon west in 1848, hunting, trading and crossing rivers."
+ },
+ {
+  "id": 103129,
+  "name": "Hello, Commander",
+  "author": "Felipe Manga (FManga)",
+  "authorLink": "https://community.arduboy.com/t/hello-commander/4601",
+  "path": "games/arduboy/hello-commander/index.html",
+  "cover": "covers/arduboy/hello-commander.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/hello-commander/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/HelloCommander",
+  "description": "Lead a small army in turn-based battles against strange invaders."
+ },
+ {
+  "id": 103130,
+  "name": "Kunenhrayenhnenh",
+  "author": "Outgrabe",
+  "authorLink": "https://github.com/TylerBWright/Kunenhrayenhnenh",
+  "path": "games/arduboy/kunenhrayenhnenh/index.html",
+  "cover": "covers/arduboy/kunenhrayenhnenh.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "CC0-1.0",
+  "licenseFile": "games/arduboy/kunenhrayenhnenh/LICENSE.txt",
+  "source": "https://github.com/TylerBWright/Kunenhrayenhnenh",
+  "description": "Walk through dark woods and meet a creature from Iroquois stories."
+ },
+ {
+  "id": 103131,
+  "name": "Under the Tower",
+  "author": "wuuff",
+  "authorLink": "https://github.com/wuuff/under-the-tower-arduboy",
+  "path": "games/arduboy/under-the-tower/index.html",
+  "cover": "covers/arduboy/under-the-tower.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/under-the-tower/LICENSE.txt",
+  "source": "https://github.com/wuuff/under-the-tower-arduboy",
+  "description": "Scavenge the river for things to sell in a city shut off by plague."
+ },
+ {
+  "id": 103132,
+  "name": "Arduminer",
+  "author": "Bergasms",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/RPG/Arduminer",
+  "path": "games/arduboy/arduminer/index.html",
+  "cover": "covers/arduboy/arduminer.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/arduminer/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/RPG/Arduminer",
+  "description": "Mine, craft and fight your way down through sixty-four random levels."
+ },
+ {
+  "id": 103133,
+  "name": "Dark & Under",
+  "author": "Garage Collective (Cyril Guichard (Luxregina), Simon Holmes (Filmote), Pharap)",
+  "authorLink": "https://community.arduboy.com/t/dark-under-a-dungeon-crawler/4637",
+  "path": "games/arduboy/dark-under/index.html",
+  "cover": "covers/arduboy/dark-under.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/dark-under/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/Dark-And-Under",
+  "description": "Explore an underground dungeon step by step and fight what lives there."
+ },
+ {
+  "id": 103134,
+  "name": "TinyDungeon",
+  "author": "Lorandil",
+  "authorLink": "https://github.com/Lorandil/TinyDungeon",
+  "path": "games/arduboy/tinydungeon/index.html",
+  "cover": "covers/arduboy/tinydungeon.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/tinydungeon/LICENSE.txt",
+  "source": "https://github.com/Lorandil/TinyDungeon",
+  "description": "Explore a first-person dungeon with doors, chests, traps and monsters."
+ },
+ {
+  "id": 103135,
+  "name": "Star Honor",
+  "author": "Wenceslao Villanueva Jr",
+  "authorLink": "https://community.arduboy.com/t/star-honor-a-space-roguelike-adventure/1936",
+  "path": "games/arduboy/star-honor/index.html",
+  "cover": "covers/arduboy/star-honor.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/star-honor/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/StarHonor",
+  "description": "Take command of a damaged starship and choose your way through a dangerous mission."
+ },
+ {
+  "id": 103136,
+  "name": "Ardynia",
+  "author": "city41",
+  "authorLink": "https://github.com/city41/ardynia",
+  "path": "games/arduboy/ardynia/index.html",
+  "cover": "covers/arduboy/ardynia.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/ardynia/LICENSE.txt",
+  "source": "https://github.com/city41/ardynia",
+  "description": "Explore forests and dungeons with a sword, solve puzzles and find items."
+ },
+ {
+  "id": 103137,
+  "name": "MayQ",
+  "author": "cobinee",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/RPG/MayQ",
+  "path": "games/arduboy/mayq/index.html",
+  "cover": "covers/arduboy/mayq.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/mayq/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/RPG/MayQ",
+  "description": "Wander a small world, fight monsters and gain levels."
+ },
+ {
+  "id": 103138,
+  "name": "Rogue (Arduboy)",
+  "author": "BlueMax",
+  "authorLink": "https://community.arduboy.com/t/rogue-like-ascii-based-on-arduboy/7144",
+  "path": "games/arduboy/rogue/index.html",
+  "cover": "covers/arduboy/rogue.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/rogue/LICENSE.txt",
+  "source": "https://community.arduboy.com/t/rogue-like-ascii-based-on-arduboy/7144",
+  "description": "Go down 26 random floors made of letters and bring back the amulet."
+ },
+ {
+  "id": 103139,
+  "name": "Battle for Zuthsrah",
+  "author": "Mre64",
+  "authorLink": "https://github.com/ArduboyCollection/BattleForZuthsrah",
+  "path": "games/arduboy/battle-for-zuthsrah/index.html",
+  "cover": "covers/arduboy/battle-for-zuthsrah.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/battle-for-zuthsrah/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/BattleForZuthsrah",
+  "description": "Fly a ship and shoot everything that drops in from space."
+ },
+ {
+  "id": 103140,
+  "name": "CosmicPods",
+  "author": "cubic9com",
+  "authorLink": "https://github.com/ArduboyCollection/CosmicPods",
+  "path": "games/arduboy/cosmicpods/index.html",
+  "cover": "covers/arduboy/cosmicpods.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/cosmicpods/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/CosmicPods",
+  "description": "Play a cosmic squid shooting down octopuses."
+ },
+ {
+  "id": 103141,
+  "name": "SFZ",
+  "author": "cobinee",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Shooter/SFZ",
+  "path": "games/arduboy/sfz/index.html",
+  "cover": "covers/arduboy/sfz.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/sfz/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Shooter/SFZ",
+  "description": "Run toward the horizon and shoot enemies in a third-person arcade shooter."
+ },
+ {
+  "id": 103142,
+  "name": "Petit of the Dead",
+  "author": "cobinee",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Shooter/Petit%20of%20the%20dead",
+  "path": "games/arduboy/petit-of-the-dead/index.html",
+  "cover": "covers/arduboy/petit-of-the-dead.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/petit-of-the-dead/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Shooter/Petit%20of%20the%20dead",
+  "description": "Shoot one hundred zombies in tiny 3D rooms to survive."
+ },
+ {
+  "id": 103143,
+  "name": "Omega Chase",
+  "author": "Karl P. Williams",
+  "authorLink": "https://github.com/Karl-Williams/OmegaChase",
+  "path": "games/arduboy/omega-chase/index.html",
+  "cover": "covers/arduboy/omega-chase.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/omega-chase/LICENSE.txt",
+  "source": "https://github.com/Karl-Williams/OmegaChase",
+  "description": "Fly around a score box in space and shoot every ship."
+ },
+ {
+  "id": 103144,
+  "name": "Starduino",
+  "author": "Stephane Hockenhull",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Shooter/Starduino",
+  "path": "games/arduboy/starduino/index.html",
+  "cover": "covers/arduboy/starduino.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/starduino/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Shooter/Starduino",
+  "description": "Fly low over a 3D planet and shoot down waves of enemies."
+ },
+ {
+  "id": 103145,
+  "name": "CowBro",
+  "author": "GERD (Trevor Ancona)",
+  "authorLink": "https://community.arduboy.com/t/cowbro-a-fast-paced-action-game/2450",
+  "path": "games/arduboy/cowbro/index.html",
+  "cover": "covers/arduboy/cowbro.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/cowbro/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/CowBro",
+  "description": "Shoot targets as a cowboy and grab clocks for more time."
+ },
+ {
+  "id": 103146,
+  "name": "Night Raid",
+  "author": "Evan Barger",
+  "authorLink": "https://github.com/ArduboyCollection/night-raid",
+  "path": "games/arduboy/night-raid/index.html",
+  "cover": "covers/arduboy/night-raid.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/night-raid/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/night-raid",
+  "description": "Aim up at the night sky and stop everything falling on the city."
+ },
+ {
+  "id": 103147,
+  "name": "i4arduboy",
+  "author": "Amamoriya Yomogimaru",
+  "authorLink": "https://community.arduboy.com/t/i4arduboy-a-shmup-with-long-range-sniping/569",
+  "path": "games/arduboy/i4arduboy/index.html",
+  "cover": "covers/arduboy/i4arduboy.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/i4arduboy/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/i4arduboy",
+  "description": "Pilot a submarine and shoot distant enemies you can only see on radar."
+ },
+ {
+  "id": 103148,
+  "name": "101 Starships",
+  "author": "Zoglu",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Shooter/101%20Starships",
+  "path": "games/arduboy/101-starships/index.html",
+  "cover": "covers/arduboy/101-starships.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/101-starships/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Shooter/101%20Starships",
+  "description": "Take on a fleet of 101 ships in a hard shooter with clever scoring."
+ },
+ {
+  "id": 103149,
+  "name": "Space Knife",
+  "author": "streetalchemist",
+  "authorLink": "https://github.com/ArduboyCollection/SpaceKnife",
+  "path": "games/arduboy/space-knife/index.html",
+  "cover": "covers/arduboy/space-knife.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/space-knife/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/SpaceKnife",
+  "description": "Dodge and shoot your way through waves of alien ships."
+ },
+ {
+  "id": 103150,
+  "name": "Space Fighter",
+  "author": "Maicon Hieronymus (PolygonAndPixel)",
+  "authorLink": "https://community.arduboy.com/t/space-fighter-a-space-shooter/1173",
+  "path": "games/arduboy/space-fighter/index.html",
+  "cover": "covers/arduboy/space-fighter.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/space-fighter/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/SpaceFighter",
+  "description": "Shoot down enemy ships as they fly at you."
+ },
+ {
+  "id": 103151,
+  "name": "Humanity Revenge DC",
+  "author": "giangregorioc",
+  "authorLink": "https://community.arduboy.com/t/humanity-revenge-is-back-humanity-revenge-directors-cut/4296",
+  "path": "games/arduboy/humanity-revenge-dc/index.html",
+  "cover": "covers/arduboy/humanity-revenge-dc.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/humanity-revenge-dc/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/Humanity_Revenge_DC",
+  "description": "Pick one of three ships and fight hard waves of enemies and bosses."
+ },
+ {
+  "id": 103152,
+  "name": "ARDUBULLETs",
+  "author": "obono",
+  "authorLink": "https://github.com/obono/ArduboyWorks",
+  "path": "games/arduboy/ardubullets/index.html",
+  "cover": "covers/arduboy/ardubullets.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/ardubullets/LICENSE.txt",
+  "source": "https://github.com/obono/ArduboyWorks",
+  "description": "Beat an enemy squad in one minute while dodging a screen full of bullets."
+ },
+ {
+  "id": 103153,
+  "name": "Stellar Impact",
+  "author": "Nick Allen (gnargle)",
+  "authorLink": "https://community.arduboy.com/t/stellar-impact-a-space-shoot-em-up/994",
+  "path": "games/arduboy/stellar-impact/index.html",
+  "cover": "covers/arduboy/stellar-impact.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/stellar-impact/LICENSE.txt",
+  "source": "https://github.com/ArduboyCollection/Stellar_Impact",
+  "description": "Shoot your way through random star fields and stop the enemy fleet."
+ },
+ {
+  "id": 103154,
+  "name": "Multiplication Table",
+  "author": "luxurydab",
+  "authorLink": "https://github.com/luxurydab/arduboy-multiplication-table-game",
+  "path": "games/arduboy/multiplication-table/index.html",
+  "cover": "covers/arduboy/multiplication-table.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/multiplication-table/LICENSE.txt",
+  "source": "https://github.com/luxurydab/arduboy-multiplication-table-game",
+  "description": "Practice the times tables by typing the right answer."
+ },
+ {
+  "id": 103155,
+  "name": "TiMiNoo",
+  "author": "TME520",
+  "authorLink": "https://github.com/TME520/TiMiNoo-Arduboy",
+  "path": "games/arduboy/timinoo/index.html",
+  "cover": "covers/arduboy/timinoo.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/arduboy/timinoo/LICENSE.txt",
+  "source": "https://github.com/TME520/TiMiNoo-Arduboy",
+  "description": "Feed, wash, cuddle and teach your own small cat."
+ },
+ {
+  "id": 103156,
+  "name": "Deep Dish Nine",
+  "author": "fentonc",
+  "authorLink": "https://github.com/eried/ArduboyCollection/tree/master/Misc/Deep%20Dish%20Nine",
+  "path": "games/arduboy/deep-dish-nine/index.html",
+  "cover": "covers/arduboy/deep-dish-nine.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "No formal license (released free by its maker)",
+  "licenseFile": "games/arduboy/deep-dish-nine/LICENSE.txt",
+  "source": "https://github.com/eried/ArduboyCollection/tree/master/Misc/Deep%20Dish%20Nine",
+  "description": "Deliver pizzas between planets using real gravity before time runs out."
+ },
+ {
+  "id": 103157,
+  "name": "ArduBrain",
+  "author": "renato-grottesi",
+  "authorLink": "https://github.com/renato-grottesi/arduboy/tree/master/ardubrain",
+  "path": "games/arduboy/ardubrain/index.html",
+  "cover": "covers/arduboy/ardubrain.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/ardubrain/LICENSE.txt",
+  "source": "https://github.com/renato-grottesi/arduboy/tree/master/ardubrain",
+  "description": "Train your reflexes, memory and focus with short tests."
+ },
+ {
+  "id": 103158,
+  "name": "Farkle",
+  "author": "Press Play On Tape",
+  "authorLink": "https://github.com/Press-Play-On-Tape/Farkle",
+  "path": "games/arduboy/farkle/index.html",
+  "cover": "covers/arduboy/farkle.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/arduboy/farkle/LICENSE.txt",
+  "source": "https://github.com/Press-Play-On-Tape/Farkle",
+  "description": "Roll dice, keep the ones that score and decide when to stop."
+ },
+ {
+  "id": 103159,
+  "name": "Rhythum",
+  "author": "RetrobitCoder",
+  "authorLink": "https://github.com/RetrobitCoder/Rhythum",
+  "path": "games/arduboy/rhythum/index.html",
+  "cover": "covers/arduboy/rhythum.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/rhythum/LICENSE.txt",
+  "source": "https://github.com/RetrobitCoder/Rhythum",
+  "description": "Press the button for each arrow as it arrives on the beat."
+ },
+ {
+  "id": 103160,
+  "name": "Guess Dots",
+  "author": "SuperSolik",
+  "authorLink": "https://github.com/SuperSolik/arduboy-games",
+  "path": "games/arduboy/guess-dots/index.html",
+  "cover": "covers/arduboy/guess-dots.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/guess-dots/LICENSE.txt",
+  "source": "https://github.com/SuperSolik/arduboy-games",
+  "description": "Work out the hidden pattern of dots from the number clues."
+ },
+ {
+  "id": 103161,
+  "name": "Apprentice Wizard",
+  "author": "inajob",
+  "authorLink": "https://github.com/inajob/arduboy-apprentice-wizard",
+  "path": "games/arduboy/apprentice-wizard/index.html",
+  "cover": "covers/arduboy/apprentice-wizard.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/apprentice-wizard/LICENSE.txt",
+  "source": "https://github.com/inajob/arduboy-apprentice-wizard",
+  "description": "Learn to draw magic circles from simple shapes."
+ },
+ {
+  "id": 103162,
+  "name": "ArduChess",
+  "author": "Peter Brown (tiberiusbrown)",
+  "authorLink": "https://github.com/tiberiusbrown/arduchess",
+  "path": "games/arduboy/arduchess/index.html",
+  "cover": "covers/arduboy/arduchess.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/arduchess/LICENSE.txt",
+  "source": "https://github.com/tiberiusbrown/arduchess",
+  "description": "Play chess against the computer at different levels or against a friend."
+ },
+ {
+  "id": 103163,
+  "name": "ArduRogue",
+  "author": "Peter Brown (tiberiusbrown)",
+  "authorLink": "https://github.com/tiberiusbrown/ardurogue",
+  "path": "games/arduboy/ardurogue/index.html",
+  "cover": "covers/arduboy/ardurogue.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/ardurogue/LICENSE.txt",
+  "source": "https://github.com/tiberiusbrown/ardurogue",
+  "description": "Explore random dungeon floors, find gear and fight monsters turn by turn."
+ },
+ {
+  "id": 103164,
+  "name": "Bananonsense",
+  "author": "OBONO",
+  "authorLink": "https://github.com/obono/ArduboyWorks",
+  "path": "games/arduboy/bananonsense/index.html",
+  "cover": "covers/arduboy/bananonsense.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/bananonsense/LICENSE.txt",
+  "source": "https://github.com/obono/ArduboyWorks",
+  "description": "Find the one correct BANANA in a wall of mixed-up letters."
+ },
+ {
+  "id": 103165,
+  "name": "Evasion",
+  "author": "OBONO",
+  "authorLink": "https://github.com/obono/ArduboyWorks",
+  "path": "games/arduboy/evasion/index.html",
+  "cover": "covers/arduboy/evasion.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/evasion/LICENSE.txt",
+  "source": "https://github.com/obono/ArduboyWorks",
+  "description": "Run down a corridor and slip between walls rushing at you."
+ },
+ {
+  "id": 103166,
+  "name": "Rysk",
+  "author": "OBONO",
+  "authorLink": "https://github.com/obono/ArduboyWorks",
+  "path": "games/arduboy/rysk/index.html",
+  "cover": "covers/arduboy/rysk.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/rysk/LICENSE.txt",
+  "source": "https://github.com/obono/ArduboyWorks",
+  "description": "Press the button at the right moment as shapes fly by."
+ },
+ {
+  "id": 103167,
+  "name": "Toyokumono",
+  "author": "OBONO",
+  "authorLink": "https://github.com/obono/ArduboyWorks",
+  "path": "games/arduboy/toyokumono/index.html",
+  "cover": "covers/arduboy/toyokumono.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/toyokumono/LICENSE.txt",
+  "source": "https://github.com/obono/ArduboyWorks",
+  "description": "Move a goddess who makes clouds and rain on the land below."
+ },
+ {
+  "id": 103168,
+  "name": "Ball Tour (Arduboy)",
+  "author": "ABA Games, Arduboy version by OBONO",
+  "authorLink": "https://github.com/obono/crisp-game-lib-arduboy",
+  "path": "games/arduboy/ball-tour/index.html",
+  "cover": "covers/arduboy/ball-tour.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/ball-tour/LICENSE.txt",
+  "source": "https://github.com/obono/crisp-game-lib-arduboy",
+  "description": "Hold one button to roll a ball forward and let go to dodge."
+ },
+ {
+  "id": 103169,
+  "name": "Pin Climb (Arduboy)",
+  "author": "ABA Games, Arduboy version by OBONO",
+  "authorLink": "https://github.com/obono/crisp-game-lib-arduboy",
+  "path": "games/arduboy/pin-climb/index.html",
+  "cover": "covers/arduboy/pin-climb.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/pin-climb/LICENSE.txt",
+  "source": "https://github.com/obono/crisp-game-lib-arduboy",
+  "description": "Swing a stretching rod from pin to pin and climb up."
+ },
+ {
+  "id": 103170,
+  "name": "Survivor (Arduboy)",
+  "author": "ABA Games, Arduboy version by OBONO",
+  "authorLink": "https://github.com/obono/crisp-game-lib-arduboy",
+  "path": "games/arduboy/survivor/index.html",
+  "cover": "covers/arduboy/survivor.png",
+  "special": [
+   "arduboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/arduboy/survivor/LICENSE.txt",
+  "source": "https://github.com/obono/crisp-game-lib-arduboy",
+  "description": "Keep people from falling off a rolling ball for as long as you can."
  }
 ]

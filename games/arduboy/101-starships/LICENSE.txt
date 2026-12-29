@@ -1,0 +1,9 @@
+101 Starships by Zoglu
+https://github.com/eried/ArduboyCollection/tree/master/Shooter/101%20Starships
+Maker's page: http://www.zoglu.net/site_files/101starships.zip
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Shooter/101 Starships"). The game file (game.hex) is unchanged.
+
+No formal license. Released free by its maker for anyone to play on an Arduboy; all rights stay with the maker.
+It is here with credit and a link, for free, and will be removed on request.
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

@@ -1,0 +1,9 @@
+Sudoku-NBP by neilsunw
+https://community.arduboy.com/t/sudoku-nbp-arduboy-game/1713
+Source code: https://github.com/ArduboyCollection/sudoku_AB_v11
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Puzzle/Sudoku-NBP"). The game file (game.hex) is unchanged.
+
+No formal license. Released free by its maker for anyone to play on an Arduboy; all rights stay with the maker.
+It is here with credit and a link, for free, and will be removed on request.
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

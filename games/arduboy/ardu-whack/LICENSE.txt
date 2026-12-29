@@ -1,0 +1,8 @@
+Ardu-Whack by zeduckmaster
+https://framagit.org/zeduckmaster/ardu-whack
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Arcade/Ardu-Whack"). The game file (game.hex) is unchanged.
+
+License: GPL-3.0, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/GPL-3.0-only.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

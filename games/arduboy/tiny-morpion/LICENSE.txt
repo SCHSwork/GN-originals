@@ -1,0 +1,9 @@
+Tiny-Morpion by Daniel C (Electro L.I.B)
+https://github.com/eried/ArduboyCollection/tree/master/Puzzle/TinyMorpion
+Maker's page: https://sites.google.com/view/arduino-collection/arduboy2_license
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Puzzle/TinyMorpion"). The game file (game.hex) is unchanged.
+
+License: GPL-3.0, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/GPL-3.0-only.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

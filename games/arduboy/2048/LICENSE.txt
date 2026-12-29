@@ -1,0 +1,9 @@
+2048 (Arduboy) by Yuki
+https://github.com/eried/ArduboyCollection/tree/master/Puzzle/2048
+Maker's page: http://gadgetr.seesaa.net/article/t2048.html
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Puzzle/2048"). The game file (game.hex) is unchanged.
+
+No formal license. Released free by its maker for anyone to play on an Arduboy; all rights stay with the maker.
+It is here with credit and a link, for free, and will be removed on request.
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

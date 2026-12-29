@@ -1,0 +1,8 @@
+Row Farm by Glitschen
+https://community.arduboy.com/t/row-farm-a-puzzle-game-inspired-by-columns/12042
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Puzzle/RowFarm"). The game file (game.hex) is unchanged.
+
+License: MIT, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/MIT.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

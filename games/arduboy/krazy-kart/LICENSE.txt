@@ -1,0 +1,8 @@
+Krazy Kart by Alberto S. Naranjo Galet (Veilkrand)
+https://github.com/ArduboyCollection/Arduboy-CrazyKart
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Racing/CrazyKart"). The game file (game.hex) is unchanged.
+
+License: CC-BY-NC-SA-4.0, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/CC-BY-NC-SA-4.0.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

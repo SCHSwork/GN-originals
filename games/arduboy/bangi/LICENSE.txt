@@ -1,0 +1,9 @@
+Bangi by Ignacio Viña (igvina)
+https://github.com/eried/ArduboyCollection/tree/master/Action/Bangi
+Maker's page: http://moblynx.com/arduboy/Bangi_1.0_arduboy.zip
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Action/Bangi"). The game file (game.hex) is unchanged.
+
+License: Apache-2.0, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/Apache-2.0.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

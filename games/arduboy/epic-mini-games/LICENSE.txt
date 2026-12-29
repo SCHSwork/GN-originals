@@ -1,0 +1,9 @@
+Epic Mini Games! by MicroGames
+https://github.com/eried/ArduboyCollection/tree/master/Action/Epic%20Mini%20Games%21
+Maker's page: http://gamebuino.com/forum/viewtopic.php?f=13&t=3783
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Action/Epic Mini Games!"). The game file (game.hex) is unchanged.
+
+No formal license. Released free by its maker for anyone to play on an Arduboy; all rights stay with the maker.
+It is here with credit and a link, for free, and will be removed on request.
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

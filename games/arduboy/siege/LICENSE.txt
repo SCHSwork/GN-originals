@@ -1,0 +1,9 @@
+Siege by shdwwzrd
+https://github.com/eried/ArduboyCollection/tree/master/Action/Siege
+Maker's page: http://neoretro.games/#game_5
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Action/Siege"). The game file (game.hex) is unchanged.
+
+License: MIT, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/MIT.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

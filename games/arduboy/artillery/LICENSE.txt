@@ -1,0 +1,9 @@
+ARtillery by bergasms
+https://github.com/eried/ArduboyCollection/tree/master/Arcade/ARtillery
+Maker's page: http://www.bergasms.com/arduboy/ARtillery/ARtillery.zip
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Arcade/ARtillery"). The game file (game.hex) is unchanged.
+
+No formal license. Released free by its maker for anyone to play on an Arduboy; all rights stay with the maker.
+It is here with credit and a link, for free, and will be removed on request.
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

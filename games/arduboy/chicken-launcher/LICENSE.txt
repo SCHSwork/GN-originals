@@ -1,0 +1,9 @@
+Chicken Launcher by crait
+https://github.com/eried/ArduboyCollection/tree/master/Arcade/Chicken%20Launcher
+Maker's page: http://www.crait.net/proj/ChickenLauncher.ino
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Arcade/Chicken Launcher"). The game file (game.hex) is unchanged.
+
+No formal license. Released free by its maker for anyone to play on an Arduboy; all rights stay with the maker.
+It is here with credit and a link, for free, and will be removed on request.
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

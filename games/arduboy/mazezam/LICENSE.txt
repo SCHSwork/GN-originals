@@ -1,0 +1,9 @@
+MazezaM (Arduboy) by Aster Greenblatt, Aaron Williams
+https://github.com/eried/ArduboyCollection/tree/master/Puzzle/MazezaM
+Maker's page: https://src-code.simons-rock.edu/git/mgreenblatt15/MAZEZAM
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Puzzle/MazezaM"). The game file (game.hex) is unchanged.
+
+License: GPL-2.0, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/GPL-2.0-only.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

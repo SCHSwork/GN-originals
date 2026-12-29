@@ -1,0 +1,8 @@
+Rogue (Arduboy) by BlueMax
+https://community.arduboy.com/t/rogue-like-ascii-based-on-arduboy/7144
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "RPG/Rogue"). The game file (game.hex) is unchanged.
+
+License: MIT, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/MIT.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

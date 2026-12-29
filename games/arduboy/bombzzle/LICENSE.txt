@@ -1,0 +1,9 @@
+Bombzzle by HokuHakase
+https://github.com/eried/ArduboyCollection/tree/master/Puzzle/Bombzzle
+Maker's page: https://drive.google.com/drive/folders/0B3z9UKYjZsf2bm9RY3p4cEFWdlE
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Puzzle/Bombzzle"). The game file (game.hex) is unchanged.
+
+License: LGPL-2.1+, as stated by its entry (game.ini) in the collection.
+Full text: https://spdx.org/licenses/LGPL-2.1-or-later.html
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.

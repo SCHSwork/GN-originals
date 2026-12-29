@@ -1,0 +1,9 @@
+Arduboy Says by Slade1972
+https://community.arduboy.com/t/arduboy-says-a-simon-clone/2900
+Source code: https://github.com/ArduboyCollection/Arduboy-Says
+An Arduboy game from Erwin's Arduboy Collection (https://github.com/eried/ArduboyCollection, folder "Puzzle/Arduboy Says"). The game file (game.hex) is unchanged.
+
+No formal license. Released free by its maker for anyone to play on an Arduboy; all rights stay with the maker.
+It is here with credit and a link, for free, and will be removed on request.
+
+The emulator (../emulator/) is Ardens by Peter Brown, MIT license.
