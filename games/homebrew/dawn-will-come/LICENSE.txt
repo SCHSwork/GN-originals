@@ -1,0 +1,7 @@
+Dawn Will Come by eishiya
+https://github.com/eishiya/DawnWillCome
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry dawn-will-come.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: MIT / CC-BY-4.0 (Assets)
+
+Full license text: https://spdx.org/licenses/MIT / CC-BY-4.0 (Assets).html

@@ -1,0 +1,7 @@
+uCity Advance by AntonioND
+https://github.com/AntonioND/ucity-advance
+A homebrew Game Boy Advance game from Homebrew Hub (https://hh.gbdev.io), database gbadev-org/games, entry ucity-advance.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: GPL-3.0-or-later
+
+Full license text: https://spdx.org/licenses/GPL-3.0-or-later.html

@@ -1,0 +1,7 @@
+corrib75 by gearfo
+https://github.com/gearoidfox/corrib75
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry corrib75.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: GPL-3.0
+
+Full license text: https://spdx.org/licenses/GPL-3.0.html

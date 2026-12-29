@@ -1,0 +1,7 @@
+Europa rescue! by godai / Gniazdo Światów
+https://github.com/godai78/europa
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry europa-rescue.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: CC-BY-SA 4.0
+
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/

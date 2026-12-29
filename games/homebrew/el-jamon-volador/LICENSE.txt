@@ -1,0 +1,7 @@
+El Jamon Volador by mateus.digital
+https://github.com/mateusdigital/el_jamon_volador
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry mateusdigital_el-jamon-volador.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: GPL-3.0-only
+
+Full license text: https://spdx.org/licenses/GPL-3.0-only.html

@@ -1,0 +1,7 @@
+Tuff by BonsaiDen
+https://github.com/BonsaiDen/Tuff.gb
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry tuff.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: MIT
+
+Full license text: https://spdx.org/licenses/MIT.html

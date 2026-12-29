@@ -1,0 +1,7 @@
+Labirinth by godai / Gniazdo Światów
+https://github.com/godai78/labirinth
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry labirinth.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: CC-BY-SA 4.0
+
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/

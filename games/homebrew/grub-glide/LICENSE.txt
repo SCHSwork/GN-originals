@@ -1,0 +1,7 @@
+Grub Glide by Ethan Hazel
+https://github.com/Exetric/GrubGlide
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry grub-glide.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: Zlib
+
+Full license text: https://spdx.org/licenses/Zlib.html

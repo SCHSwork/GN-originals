@@ -1,0 +1,7 @@
+U R 4 GUYS by Wolfman Digital
+https://hh.gbdev.io/game/ur4guys
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry ur4guys.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: CC-BY-NC-4.0
+
+CC BY-NC 4.0: https://creativecommons.org/licenses/by-nc/4.0/

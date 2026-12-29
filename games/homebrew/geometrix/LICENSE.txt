@@ -1,0 +1,7 @@
+Geometrix by AntonioND
+https://github.com/AntonioND/geometrix
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry geometrix.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: GPL-3.0-or-later
+
+Full license text: https://spdx.org/licenses/GPL-3.0-or-later.html

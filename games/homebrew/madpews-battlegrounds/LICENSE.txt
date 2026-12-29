@@ -1,0 +1,7 @@
+madpews battlegrounds by madpew
+https://github.com/madpew/hello-asm
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry madpews-battlegrounds.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: Unlicense
+
+Full license text: https://spdx.org/licenses/Unlicense.html

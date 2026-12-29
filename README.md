@@ -4,11 +4,13 @@ Open-source browser games for [GN 2.0](https://github.com/SCHSwork/math). Every 
 
 GN 2.0 reads `games.json` and shows these games in its **GN Originals** row. They load through jsDelivr, GitHub and githack, like the rest of the site.
 
-## Games (86 hand-picked + 667 js13k + 120 WASM-4)
+## Games (86 hand-picked + 667 js13k + 120 WASM-4 + 108 homebrew)
 
 The hundreds of tiny js13k games are listed with their credits in [JS13K-CREDITS.md](JS13K-CREDITS.md). They're in `games/js13k/`, and GN 2.0 shows them under the **js13k (tiny games)** tag.
 
 The WASM-4 games (tiny retro games for the WASM-4 fantasy console) are listed with their credits in [WASM4-CREDITS.md](WASM4-CREDITS.md). They're in `games/wasm4/`, under the **WASM-4** tag.
+
+The homebrew console games (Game Boy, Game Boy Advance and NES) are listed in [HOMEBREW-CREDITS.md](HOMEBREW-CREDITS.md). They're in `games/homebrew/`, with one shared emulator.
 
 | Game | Made by | License | Original source |
 |---|---|---|---|

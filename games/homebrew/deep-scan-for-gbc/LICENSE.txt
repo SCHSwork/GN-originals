@@ -1,0 +1,7 @@
+Deep Scan for GBC by TeamKNOx
+http://home.att.ne.jp/gamma/TeamKNOx/gameboy/gb_softe.html
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry deep-scan.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: MIT
+
+Full license text: https://spdx.org/licenses/MIT.html

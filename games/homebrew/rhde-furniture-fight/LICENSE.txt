@@ -1,0 +1,7 @@
+RHDE: Furniture Fight by Damian Yerrick
+https://github.com/pinobatch/rhde-nes
+A homebrew NES game from Homebrew Hub (https://hh.gbdev.io), database nesdev-org/homebrew-db, entry rhde.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: FSFAP
+
+Full license text: https://spdx.org/licenses/FSFAP.html

@@ -1,0 +1,7 @@
+A Slime Travel by Dribble Studios
+https://hh.gbdev.io/game/a-slime-travel
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry a-slime-travel.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: Zlib
+
+Full license text: https://spdx.org/licenses/Zlib.html

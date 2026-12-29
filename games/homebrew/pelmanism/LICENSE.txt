@@ -1,0 +1,7 @@
+Pelmanism by TeamKNOx
+https://gitlab.com/teamknox/gbccardgame
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry gbccardgame.
+The game file is unchanged.
+License stated in its Homebrew Hub entry: MIT
+
+Full license text: https://spdx.org/licenses/MIT.html

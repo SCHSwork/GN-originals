@@ -13615,5 +13615,1733 @@
   "licenseFile": "games/dirt-whip-mx/LICENSE",
   "source": "https://github.com/SCHSwork/GN-originals",
   "description": "Race dirt bikes on five motocross tracks: hit the jumps, throw whips and flips, and bring it back straight before you land."
+ },
+ {
+  "id": 101200,
+  "name": "2048 Advance",
+  "author": "Basil Termini",
+  "authorLink": "https://github.com/Paperdomo101/2048-GBA",
+  "path": "games/homebrew/2048-advance/index.html",
+  "cover": "covers/homebrew/2048-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "CC0",
+  "licenseFile": "games/homebrew/2048-advance/LICENSE.txt",
+  "source": "https://github.com/Paperdomo101/2048-GBA",
+  "description": "A fan-made Game Boy Advance puzzle game by Basil Termini."
+ },
+ {
+  "id": 101201,
+  "name": "2048gb",
+  "author": "Sanqui",
+  "authorLink": "https://github.com/Sanqui/2048-gb",
+  "path": "games/homebrew/2048gb/index.html",
+  "cover": "covers/homebrew/2048gb.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "Zlib",
+  "licenseFile": "games/homebrew/2048gb/LICENSE.txt",
+  "source": "https://github.com/Sanqui/2048-gb",
+  "description": "A fan-made Game Boy puzzle game by Sanqui."
+ },
+ {
+  "id": 101202,
+  "name": "5 mazes",
+  "author": "godai / Gniazdo Światów",
+  "authorLink": "https://github.com/godai78/5-Mazes",
+  "path": "games/homebrew/5-mazes/index.html",
+  "cover": "covers/homebrew/5-mazes.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/5-mazes/LICENSE.txt",
+  "source": "https://github.com/godai78/5-Mazes",
+  "description": "Help Alice get through mazes, each one larger and more difficult!"
+ },
+ {
+  "id": 101203,
+  "name": "5 mazes: Master levels",
+  "author": "godai / Gniazdo Światów",
+  "authorLink": "https://github.com/godai78/5-mazes-Master-levels",
+  "path": "games/homebrew/5-mazes-master-levels/index.html",
+  "cover": "covers/homebrew/5-mazes-master-levels.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/5-mazes-master-levels/LICENSE.txt",
+  "source": "https://github.com/godai78/5-mazes-Master-levels",
+  "description": "Help Alice get the ultimate set of largest mazes!"
+ },
+ {
+  "id": 101204,
+  "name": "5 more mazes",
+  "author": "godai / Gniazdo Światów",
+  "authorLink": "https://github.com/godai78/5-more-mazes",
+  "path": "games/homebrew/5-more-mazes/index.html",
+  "cover": "covers/homebrew/5-more-mazes.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/5-more-mazes/LICENSE.txt",
+  "source": "https://github.com/godai78/5-more-mazes",
+  "description": "Help Alice get through mazes, each one larger and more difficult!"
+ },
+ {
+  "id": 101205,
+  "name": "7heaven",
+  "author": "Nikku4211",
+  "authorLink": "https://github.com/nikku4211/7heaven",
+  "path": "games/homebrew/7heaven/index.html",
+  "cover": "covers/homebrew/7heaven.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/7heaven/LICENSE.txt",
+  "source": "https://github.com/nikku4211/7heaven",
+  "description": "A fan-made Game Boy action game by Nikku4211."
+ },
+ {
+  "id": 101206,
+  "name": "A Slime Travel",
+  "author": "Dribble Studios",
+  "authorLink": "https://hh.gbdev.io/game/a-slime-travel",
+  "path": "games/homebrew/a-slime-travel/index.html",
+  "cover": "covers/homebrew/a-slime-travel.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "Zlib",
+  "licenseFile": "games/homebrew/a-slime-travel/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/a-slime-travel",
+  "description": "A fan-made Game Boy platformer game by Dribble Studios."
+ },
+ {
+  "id": 101207,
+  "name": "Aevilia",
+  "author": "ISSOtm, Kai, Parzival, Charmy",
+  "authorLink": "https://github.com/ISSOtm/Aevilia-GB",
+  "path": "games/homebrew/aevilia/index.html",
+  "cover": "covers/homebrew/aevilia.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "Apache-2.0",
+  "licenseFile": "games/homebrew/aevilia/LICENSE.txt",
+  "source": "https://github.com/ISSOtm/Aevilia-GB",
+  "description": "A fan-made Game Boy adventure game by ISSOtm, Kai, Parzival, Charmy."
+ },
+ {
+  "id": 101208,
+  "name": "Airaki",
+  "author": "furrtek",
+  "authorLink": "https://github.com/furrtek/Airaki",
+  "path": "games/homebrew/airaki/index.html",
+  "cover": "covers/homebrew/airaki.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/airaki/LICENSE.txt",
+  "source": "https://github.com/furrtek/Airaki",
+  "description": "A fan-made Game Boy adventure game by furrtek."
+ },
+ {
+  "id": 101209,
+  "name": "AIRPLANZ",
+  "author": "NotImplementedLife",
+  "authorLink": "https://github.com/NotImplementedLife/AIRPLANZ",
+  "path": "games/homebrew/airplanz/index.html",
+  "cover": "covers/homebrew/airplanz.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/airplanz/LICENSE.txt",
+  "source": "https://github.com/NotImplementedLife/AIRPLANZ",
+  "description": "Battleship-like game for Gameboy written in Assembly."
+ },
+ {
+  "id": 101210,
+  "name": "Alien Invasion (Game Boy)",
+  "author": "FerrantePescara",
+  "authorLink": "https://github.com/NiliusJulius/Alien-Invasion",
+  "path": "games/homebrew/alien-invasion-game-boy/index.html",
+  "cover": "covers/homebrew/alien-invasion-game-boy.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/alien-invasion-game-boy/LICENSE.txt",
+  "source": "https://github.com/NiliusJulius/Alien-Invasion",
+  "description": "Save the earth from an Alien Invasion in this Game Boy game."
+ },
+ {
+  "id": 101211,
+  "name": "Annalog",
+  "author": "Matthew Steele, Jon Moran, The Retro Room",
+  "authorLink": "https://github.com/mdsteele/annalog",
+  "path": "games/homebrew/annalog/index.html",
+  "cover": "covers/homebrew/annalog.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/annalog/LICENSE.txt",
+  "source": "https://github.com/mdsteele/annalog",
+  "description": "A Metroidvania for the NES with programming puzzles."
+ },
+ {
+  "id": 101212,
+  "name": "Attack on Voxelburg",
+  "author": "nuclear",
+  "authorLink": "https://github.com/MutantStargoat/voxelburg",
+  "path": "games/homebrew/attack-on-voxelburg/index.html",
+  "cover": "covers/homebrew/attack-on-voxelburg.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/attack-on-voxelburg/LICENSE.txt",
+  "source": "https://github.com/MutantStargoat/voxelburg",
+  "description": "GameBoy Advance terrain shooter game for the gbajam22."
+ },
+ {
+  "id": 101213,
+  "name": "BeatBeast",
+  "author": "Multiple authors",
+  "authorLink": "https://github.com/afska/beat-beast",
+  "path": "games/homebrew/beatbeast/index.html",
+  "cover": "covers/homebrew/beatbeast.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/beatbeast/LICENSE.txt",
+  "source": "https://github.com/afska/beat-beast",
+  "description": "A fan-made Game Boy Advance shooter game by Multiple authors."
+ },
+ {
+  "id": 101214,
+  "name": "Big2Small",
+  "author": "mdsteele",
+  "authorLink": "https://github.com/mdsteele/big2small",
+  "path": "games/homebrew/big2small/index.html",
+  "cover": "covers/homebrew/big2small.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/big2small/LICENSE.txt",
+  "source": "https://github.com/mdsteele/big2small",
+  "description": "A fan-made Game Boy puzzle game by mdsteele."
+ },
+ {
+  "id": 101215,
+  "name": "Bit Bang",
+  "author": "StudioGuma",
+  "authorLink": "https://github.com/StudioGuma/bit_bang",
+  "path": "games/homebrew/bit-bang/index.html",
+  "cover": "covers/homebrew/bit-bang.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/bit-bang/LICENSE.txt",
+  "source": "https://github.com/StudioGuma/bit_bang",
+  "description": "A numbers game."
+ },
+ {
+  "id": 101216,
+  "name": "Breksta's Cat",
+  "author": "NotImplementedLife",
+  "authorLink": "https://github.com/NotImplementedLife/brekstascat",
+  "path": "games/homebrew/breksta-s-cat/index.html",
+  "cover": "covers/homebrew/breksta-s-cat.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/breksta-s-cat/LICENSE.txt",
+  "source": "https://github.com/NotImplementedLife/brekstascat",
+  "description": "A fan-made Game Boy puzzle game by NotImplementedLife."
+ },
+ {
+  "id": 101217,
+  "name": "Bustfree!",
+  "author": "adamsmasher",
+  "authorLink": "https://github.com/adamsmasher/bustfree",
+  "path": "games/homebrew/bustfree/index.html",
+  "cover": "covers/homebrew/bustfree.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/bustfree/LICENSE.txt",
+  "source": "https://github.com/adamsmasher/bustfree",
+  "description": "A fan-made Game Boy game by adamsmasher."
+ },
+ {
+  "id": 101218,
+  "name": "Butano Fighter",
+  "author": "GValiente",
+  "authorLink": "https://github.com/GValiente/butano",
+  "path": "games/homebrew/butano-fighter/index.html",
+  "cover": "covers/homebrew/butano-fighter.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Zlib",
+  "licenseFile": "games/homebrew/butano-fighter/LICENSE.txt",
+  "source": "https://github.com/GValiente/butano",
+  "description": "A fan-made Game Boy Advance shooter game by GValiente."
+ },
+ {
+  "id": 101219,
+  "name": "Carazu",
+  "author": "Martin Holtkamp",
+  "authorLink": "https://github.com/mholtkamp/carazu",
+  "path": "games/homebrew/carazu/index.html",
+  "cover": "covers/homebrew/carazu.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/carazu/LICENSE.txt",
+  "source": "https://github.com/mholtkamp/carazu",
+  "description": "A fan-made Game Boy platformer game by Martin Holtkamp."
+ },
+ {
+  "id": 101220,
+  "name": "Concentration Room",
+  "author": "Damian Yerrick",
+  "authorLink": "https://github.com/pinobatch/croom-nes",
+  "path": "games/homebrew/concentration-room/index.html",
+  "cover": "covers/homebrew/concentration-room.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/concentration-room/LICENSE.txt",
+  "source": "https://github.com/pinobatch/croom-nes",
+  "description": "A fan-made NES puzzle game by Damian Yerrick."
+ },
+ {
+  "id": 101221,
+  "name": "corrib75",
+  "author": "gearfo",
+  "authorLink": "https://github.com/gearoidfox/corrib75",
+  "path": "games/homebrew/corrib75/index.html",
+  "cover": "covers/homebrew/corrib75.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/corrib75/LICENSE.txt",
+  "source": "https://github.com/gearoidfox/corrib75",
+  "description": "A fan-made Game Boy game by gearfo."
+ },
+ {
+  "id": 101222,
+  "name": "CrossConnect",
+  "author": "quinnp",
+  "authorLink": "https://github.com/QuinnPainter/CrossConnect",
+  "path": "games/homebrew/crossconnect/index.html",
+  "cover": "covers/homebrew/crossconnect.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/crossconnect/LICENSE.txt",
+  "source": "https://github.com/QuinnPainter/CrossConnect",
+  "description": "A fan-made Game Boy puzzle game by quinnp."
+ },
+ {
+  "id": 101223,
+  "name": "Crystal Lake",
+  "author": "VHVS",
+  "authorLink": "https://www.becomingthebeast.com/vhvs/index.html",
+  "path": "games/homebrew/crystal-lake/index.html",
+  "cover": "covers/homebrew/crystal-lake.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "Zlib",
+  "licenseFile": "games/homebrew/crystal-lake/LICENSE.txt",
+  "source": "https://www.becomingthebeast.com/vhvs/index.html",
+  "description": "A fan-made Game Boy puzzle game by VHVS."
+ },
+ {
+  "id": 101224,
+  "name": "Cybercoaster",
+  "author": "Fizzer & noby",
+  "authorLink": "https://hh.gbdev.io/game/cybercoaster",
+  "path": "games/homebrew/cybercoaster/index.html",
+  "cover": "covers/homebrew/cybercoaster.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "CC BY 4.0",
+  "licenseFile": "games/homebrew/cybercoaster/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/cybercoaster",
+  "description": "A fan-made NES game by Fizzer & noby."
+ },
+ {
+  "id": 101225,
+  "name": "Dashy No Witch",
+  "author": "voxel",
+  "authorLink": "https://hh.gbdev.io/game/dashy-no-witch",
+  "path": "games/homebrew/dashy-no-witch/index.html",
+  "cover": "covers/homebrew/dashy-no-witch.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "0BSD",
+  "licenseFile": "games/homebrew/dashy-no-witch/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/dashy-no-witch",
+  "description": "A fan-made Game Boy game by voxel."
+ },
+ {
+  "id": 101226,
+  "name": "Dawn Will Come",
+  "author": "eishiya",
+  "authorLink": "https://github.com/eishiya/DawnWillCome",
+  "path": "games/homebrew/dawn-will-come/index.html",
+  "cover": "covers/homebrew/dawn-will-come.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT / CC-BY-4.0 (Assets)",
+  "licenseFile": "games/homebrew/dawn-will-come/LICENSE.txt",
+  "source": "https://github.com/eishiya/DawnWillCome",
+  "description": "A fan-made Game Boy game by eishiya."
+ },
+ {
+  "id": 101227,
+  "name": "Deep Scan for GBC",
+  "author": "TeamKNOx",
+  "authorLink": "http://home.att.ne.jp/gamma/TeamKNOx/gameboy/gb_softe.html",
+  "path": "games/homebrew/deep-scan-for-gbc/index.html",
+  "cover": "covers/homebrew/deep-scan-for-gbc.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/deep-scan-for-gbc/LICENSE.txt",
+  "source": "http://home.att.ne.jp/gamma/TeamKNOx/gameboy/gb_softe.html",
+  "description": "A fan-made Game Boy game by TeamKNOx."
+ },
+ {
+  "id": 101228,
+  "name": "Domination (Game Boy)",
+  "author": "Graham Coulby (IonicLimb)",
+  "authorLink": "https://github.com/gcoulby/Domination",
+  "path": "games/homebrew/domination-game-boy/index.html",
+  "cover": "covers/homebrew/domination-game-boy.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/domination-game-boy/LICENSE.txt",
+  "source": "https://github.com/gcoulby/Domination",
+  "description": "A player-vs-ai puzzle card game."
+ },
+ {
+  "id": 101229,
+  "name": "Dorotea",
+  "author": "Pasquale 'Pasqui industry' Pignataro",
+  "authorLink": "https://hh.gbdev.io/game/dorotea",
+  "path": "games/homebrew/dorotea/index.html",
+  "cover": "covers/homebrew/dorotea.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "CC BY-NC-ND 4.0",
+  "licenseFile": "games/homebrew/dorotea/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/dorotea",
+  "description": "Dorotea is a researcher specializing in the history of her hometown of Conversano, a real city near Bari, in italy."
+ },
+ {
+  "id": 101230,
+  "name": "Dungeon Master",
+  "author": "Maksim Jaroslavcevas, Oskaras Vištorskis, Aleksandras Šukelovič",
+  "authorLink": "https://github.com/Maksasj/dungeon-master",
+  "path": "games/homebrew/dungeon-master/index.html",
+  "cover": "covers/homebrew/dungeon-master.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/dungeon-master/LICENSE.txt",
+  "source": "https://github.com/Maksasj/dungeon-master",
+  "description": "Roguelike game for Game Boy Advance."
+ },
+ {
+  "id": 101231,
+  "name": "Dusky Dungeon",
+  "author": "invertedHat",
+  "authorLink": "https://github.com/inverted-hat/duskyDungeon",
+  "path": "games/homebrew/dusky-dungeon/index.html",
+  "cover": "covers/homebrew/dusky-dungeon.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/dusky-dungeon/LICENSE.txt",
+  "source": "https://github.com/inverted-hat/duskyDungeon",
+  "description": "Dusky Dungeon is a simple Dungeon Crawler for the Game Boy (Color)."
+ },
+ {
+  "id": 101232,
+  "name": "El Dueloroso",
+  "author": "Adrián JG",
+  "authorLink": "https://github.com/ajgalan/el-dueloroso",
+  "path": "games/homebrew/el-dueloroso/index.html",
+  "cover": "covers/homebrew/el-dueloroso.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/el-dueloroso/LICENSE.txt",
+  "source": "https://github.com/ajgalan/el-dueloroso",
+  "description": "A fan-made Game Boy game by Adrián JG."
+ },
+ {
+  "id": 101233,
+  "name": "El Jamon Volador",
+  "author": "mateus.digital",
+  "authorLink": "https://github.com/mateusdigital/el_jamon_volador",
+  "path": "games/homebrew/el-jamon-volador/index.html",
+  "cover": "covers/homebrew/el-jamon-volador.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0-only",
+  "licenseFile": "games/homebrew/el-jamon-volador/LICENSE.txt",
+  "source": "https://github.com/mateusdigital/el_jamon_volador",
+  "description": "A fan-made Game Boy action game by mateus.digital."
+ },
+ {
+  "id": 101234,
+  "name": "Escape Obliterizer Deluxe",
+  "author": "João Godinho",
+  "authorLink": "https://github.com/jcnmsg/escape-obliterizer-gbc",
+  "path": "games/homebrew/escape-obliterizer-deluxe/index.html",
+  "cover": "covers/homebrew/escape-obliterizer-deluxe.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/escape-obliterizer-deluxe/LICENSE.txt",
+  "source": "https://github.com/jcnmsg/escape-obliterizer-gbc",
+  "description": "A fan-made Game Boy game by João Godinho."
+ },
+ {
+  "id": 101235,
+  "name": "Europa rescue!",
+  "author": "godai / Gniazdo Światów",
+  "authorLink": "https://github.com/godai78/europa",
+  "path": "games/homebrew/europa-rescue/index.html",
+  "cover": "covers/homebrew/europa-rescue.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "CC BY-SA 4.0",
+  "licenseFile": "games/homebrew/europa-rescue/LICENSE.txt",
+  "source": "https://github.com/godai78/europa",
+  "description": "Repair a defunct space station."
+ },
+ {
+  "id": 101236,
+  "name": "Feline",
+  "author": "Jono Shields",
+  "authorLink": "https://github.com/foopod/gbaGamejam2021",
+  "path": "games/homebrew/feline/index.html",
+  "cover": "covers/homebrew/feline.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/feline/LICENSE.txt",
+  "source": "https://github.com/foopod/gbaGamejam2021",
+  "description": "Ever wondered what its's like to be a cat?"
+ },
+ {
+  "id": 101237,
+  "name": "Flooder",
+  "author": "Oliver Balfour",
+  "authorLink": "https://github.com/Obalfour/Flooder",
+  "path": "games/homebrew/flooder/index.html",
+  "cover": "covers/homebrew/flooder.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/flooder/LICENSE.txt",
+  "source": "https://github.com/Obalfour/Flooder",
+  "description": "Can you flood the entire screen with a single color in less than 25 moves?"
+ },
+ {
+  "id": 101238,
+  "name": "Galactic Quest",
+  "author": "origamiscienceguy",
+  "authorLink": "https://github.com/origamiscienceguy/Galactic_Quest",
+  "path": "games/homebrew/galactic-quest/index.html",
+  "cover": "covers/homebrew/galactic-quest.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/galactic-quest/LICENSE.txt",
+  "source": "https://github.com/origamiscienceguy/Galactic_Quest",
+  "description": "A fan-made Game Boy Advance strategy game by origamiscienceguy."
+ },
+ {
+  "id": 101239,
+  "name": "GB Corp.",
+  "author": "Dr. Ludos",
+  "authorLink": "https://github.com/drludos/GBcorp",
+  "path": "games/homebrew/gb-corp/index.html",
+  "cover": "covers/homebrew/gb-corp.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/gb-corp/LICENSE.txt",
+  "source": "https://github.com/drludos/GBcorp",
+  "description": "A fan-made Game Boy game by Dr. Ludos."
+ },
+ {
+  "id": 101240,
+  "name": "GB Stadium",
+  "author": "Elvies",
+  "authorLink": "https://github.com/ELV13Stm/GBStadium-Public-Project",
+  "path": "games/homebrew/gb-stadium/index.html",
+  "cover": "covers/homebrew/gb-stadium.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "CC0",
+  "licenseFile": "games/homebrew/gb-stadium/LICENSE.txt",
+  "source": "https://github.com/ELV13Stm/GBStadium-Public-Project",
+  "description": "GB Studio's platformer-fighter collab."
+ },
+ {
+  "id": 101241,
+  "name": "GBA Microjam '23 game",
+  "author": "gba microjam '23 contributors",
+  "authorLink": "https://github.com/gbadev-org/microjam23",
+  "path": "games/homebrew/gba-microjam-23-game/index.html",
+  "cover": "covers/homebrew/gba-microjam-23-game.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/gba-microjam-23-game/LICENSE.txt",
+  "source": "https://github.com/gbadev-org/microjam23",
+  "description": "Trick or treat!"
+ },
+ {
+  "id": 101242,
+  "name": "GBHack",
+  "author": "statico",
+  "authorLink": "https://github.com/statico/gbhack",
+  "path": "games/homebrew/gbhack/index.html",
+  "cover": "covers/homebrew/gbhack.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/gbhack/LICENSE.txt",
+  "source": "https://github.com/statico/gbhack",
+  "description": "A roguelike dungeon crawler for the Game Boy Color inspired by NetHack."
+ },
+ {
+  "id": 101243,
+  "name": "Geometrix",
+  "author": "AntonioND",
+  "authorLink": "https://github.com/AntonioND/geometrix",
+  "path": "games/homebrew/geometrix/index.html",
+  "cover": "covers/homebrew/geometrix.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0-or-later",
+  "licenseFile": "games/homebrew/geometrix/LICENSE.txt",
+  "source": "https://github.com/AntonioND/geometrix",
+  "description": "A fan-made Game Boy puzzle game by AntonioND."
+ },
+ {
+  "id": 101244,
+  "name": "Gigant Golf",
+  "author": "quinevere",
+  "authorLink": "https://github.com/quinnyo/gbcompo2023",
+  "path": "games/homebrew/gigant-golf/index.html",
+  "cover": "covers/homebrew/gigant-golf.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/gigant-golf/LICENSE.txt",
+  "source": "https://github.com/quinnyo/gbcompo2023",
+  "description": "A fan-made Game Boy game by quinevere."
+ },
+ {
+  "id": 101245,
+  "name": "Glacia Dungeon",
+  "author": "NotImplementedLife",
+  "authorLink": "https://github.com/NotImplementedLife/GlaciaDungeon",
+  "path": "games/homebrew/glacia-dungeon/index.html",
+  "cover": "covers/homebrew/glacia-dungeon.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/glacia-dungeon/LICENSE.txt",
+  "source": "https://github.com/NotImplementedLife/GlaciaDungeon",
+  "description": "A fan-made Game Boy Advance game by NotImplementedLife."
+ },
+ {
+  "id": 101246,
+  "name": "GRIMLIGHT: The Hollow Bell",
+  "author": "retroromrunner",
+  "authorLink": "https://github.com/retroromrunner/grimlight",
+  "path": "games/homebrew/grimlight-the-hollow-bell/index.html",
+  "cover": "covers/homebrew/grimlight-the-hollow-bell.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/grimlight-the-hollow-bell/LICENSE.txt",
+  "source": "https://github.com/retroromrunner/grimlight",
+  "description": "A turn-based gothic puzzle game for the Game Boy Advance."
+ },
+ {
+  "id": 101247,
+  "name": "Grub Glide",
+  "author": "Ethan Hazel",
+  "authorLink": "https://github.com/Exetric/GrubGlide",
+  "path": "games/homebrew/grub-glide/index.html",
+  "cover": "covers/homebrew/grub-glide.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "Zlib",
+  "licenseFile": "games/homebrew/grub-glide/LICENSE.txt",
+  "source": "https://github.com/Exetric/GrubGlide",
+  "description": "A fan-made Game Boy action game by Ethan Hazel."
+ },
+ {
+  "id": 101248,
+  "name": "Hermano (Game Boy)",
+  "author": "Pat Morita Team",
+  "authorLink": "https://github.com/greenwebsevilla/Hermano",
+  "path": "games/homebrew/hermano-game-boy/index.html",
+  "cover": "covers/homebrew/hermano-game-boy.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/hermano-game-boy/LICENSE.txt",
+  "source": "https://github.com/greenwebsevilla/Hermano",
+  "description": "A fan-made Game Boy action game by Pat Morita Team."
+ },
+ {
+  "id": 101249,
+  "name": "HEXES",
+  "author": "Dania Rifki",
+  "authorLink": "https://github.com/EigenlightArts/HEXES",
+  "path": "games/homebrew/hexes/index.html",
+  "cover": "covers/homebrew/hexes.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/hexes/LICENSE.txt",
+  "source": "https://github.com/EigenlightArts/HEXES",
+  "description": "The fast-paced puzzle shoot'em up!"
+ },
+ {
+  "id": 101250,
+  "name": "Inheritors of the Oubliette",
+  "author": "Mahou Shoujo ☆ Magical Moestar, one60hp",
+  "authorLink": "https://github.com/DrLancer-X/inheritors-of-the-oubliette",
+  "path": "games/homebrew/inheritors-of-the-oubliette/index.html",
+  "cover": "covers/homebrew/inheritors-of-the-oubliette.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/inheritors-of-the-oubliette/LICENSE.txt",
+  "source": "https://github.com/DrLancer-X/inheritors-of-the-oubliette",
+  "description": "Regain a lost legacy in this first-person dungeon crawl RPG for the GameBoy Advance."
+ },
+ {
+  "id": 101251,
+  "name": "JP",
+  "author": "Graham Coulby (IonicLimb)",
+  "authorLink": "https://github.com/gcoulby/JP",
+  "path": "games/homebrew/jp/index.html",
+  "cover": "covers/homebrew/jp.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/jp/LICENSE.txt",
+  "source": "https://github.com/gcoulby/JP",
+  "description": "A casual jumping platform game."
+ },
+ {
+  "id": 101252,
+  "name": "keychan",
+  "author": "Arky750",
+  "authorLink": "https://github.com/djarky/Keychan",
+  "path": "games/homebrew/keychan/index.html",
+  "cover": "covers/homebrew/keychan.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/keychan/LICENSE.txt",
+  "source": "https://github.com/djarky/Keychan",
+  "description": "A fan-made Game Boy platformer game by Arky750."
+ },
+ {
+  "id": 101253,
+  "name": "Labirinth",
+  "author": "godai / Gniazdo Światów",
+  "authorLink": "https://github.com/godai78/labirinth",
+  "path": "games/homebrew/labirinth/index.html",
+  "cover": "covers/homebrew/labirinth.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "CC BY-SA 4.0",
+  "licenseFile": "games/homebrew/labirinth/LICENSE.txt",
+  "source": "https://github.com/godai78/labirinth",
+  "description": "Lost in a strange world, proceed by helping the poeple you meet on your way."
+ },
+ {
+  "id": 101254,
+  "name": "Libbet and the Magic Floor",
+  "author": "Damian Yerrick",
+  "authorLink": "https://github.com/pinobatch/libbet",
+  "path": "games/homebrew/libbet-and-the-magic-floor/index.html",
+  "cover": "covers/homebrew/libbet-and-the-magic-floor.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "Zlib",
+  "licenseFile": "games/homebrew/libbet-and-the-magic-floor/LICENSE.txt",
+  "source": "https://github.com/pinobatch/libbet",
+  "description": "A fan-made Game Boy puzzle game by Damian Yerrick."
+ },
+ {
+  "id": 101255,
+  "name": "madpews battlegrounds",
+  "author": "madpew",
+  "authorLink": "https://github.com/madpew/hello-asm",
+  "path": "games/homebrew/madpews-battlegrounds/index.html",
+  "cover": "covers/homebrew/madpews-battlegrounds.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "Unlicense",
+  "licenseFile": "games/homebrew/madpews-battlegrounds/LICENSE.txt",
+  "source": "https://github.com/madpew/hello-asm",
+  "description": "A short game about cats throwing rocks in a backyard."
+ },
+ {
+  "id": 101256,
+  "name": "Max Pirate",
+  "author": "Lemmy Hawkins",
+  "authorLink": "https://github.com/MWehrstedt/MaxPirate",
+  "path": "games/homebrew/max-pirate/index.html",
+  "cover": "covers/homebrew/max-pirate.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/max-pirate/LICENSE.txt",
+  "source": "https://github.com/MWehrstedt/MaxPirate",
+  "description": "A small action game."
+ },
+ {
+  "id": 101257,
+  "name": "Max Pirate Extra Boom",
+  "author": "Lemmy Hawkins",
+  "authorLink": "https://github.com/MWehrstedt/MaxPirateExtra",
+  "path": "games/homebrew/max-pirate-extra-boom/index.html",
+  "cover": "covers/homebrew/max-pirate-extra-boom.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/max-pirate-extra-boom/LICENSE.txt",
+  "source": "https://github.com/MWehrstedt/MaxPirateExtra",
+  "description": "Updated re-release for the original game."
+ },
+ {
+  "id": 101258,
+  "name": "MeteoRain",
+  "author": "Dr. Ludos",
+  "authorLink": "https://github.com/drludos/meteorain-gba",
+  "path": "games/homebrew/meteorain/index.html",
+  "cover": "covers/homebrew/meteorain.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/meteorain/LICENSE.txt",
+  "source": "https://github.com/drludos/meteorain-gba",
+  "description": "A fan-made Game Boy Advance action game by Dr. Ludos."
+ },
+ {
+  "id": 101259,
+  "name": "Moki, the Monster Kid",
+  "author": "Sleeping Panda",
+  "authorLink": "https://github.com/sleepingpandagames/moki-the-monster-kid",
+  "path": "games/homebrew/moki-the-monster-kid/index.html",
+  "cover": "covers/homebrew/moki-the-monster-kid.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MPL-2.0",
+  "licenseFile": "games/homebrew/moki-the-monster-kid/LICENSE.txt",
+  "source": "https://github.com/sleepingpandagames/moki-the-monster-kid",
+  "description": "A fan-made Game Boy adventure game by Sleeping Panda."
+ },
+ {
+  "id": 101260,
+  "name": "Monster Within",
+  "author": "joestrong",
+  "authorLink": "https://github.com/joestrong/gameboy-monster-within",
+  "path": "games/homebrew/monster-within/index.html",
+  "cover": "covers/homebrew/monster-within.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/monster-within/LICENSE.txt",
+  "source": "https://github.com/joestrong/gameboy-monster-within",
+  "description": "A fan-made Game Boy action game by joestrong."
+ },
+ {
+  "id": 101261,
+  "name": "Namihey",
+  "author": "TeamKNOx",
+  "authorLink": "http://home.att.ne.jp/gamma/TeamKNOx/gameboy/gb_name.html",
+  "path": "games/homebrew/namihey/index.html",
+  "cover": "covers/homebrew/namihey.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/namihey/LICENSE.txt",
+  "source": "http://home.att.ne.jp/gamma/TeamKNOx/gameboy/gb_name.html",
+  "description": "A fan-made Game Boy game by TeamKNOx."
+ },
+ {
+  "id": 101262,
+  "name": "Nova the Squirrel",
+  "author": "Nova Squirrel",
+  "authorLink": "https://github.com/NovaSquirrel/NovaTheSquirrel",
+  "path": "games/homebrew/nova-the-squirrel/index.html",
+  "cover": "covers/homebrew/nova-the-squirrel.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/nova-the-squirrel/LICENSE.txt",
+  "source": "https://github.com/NovaSquirrel/NovaTheSquirrel",
+  "description": "A fan-made NES game by Nova Squirrel."
+ },
+ {
+  "id": 101263,
+  "name": "Pelmanism",
+  "author": "TeamKNOx",
+  "authorLink": "https://gitlab.com/teamknox/gbccardgame",
+  "path": "games/homebrew/pelmanism/index.html",
+  "cover": "covers/homebrew/pelmanism.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/pelmanism/LICENSE.txt",
+  "source": "https://gitlab.com/teamknox/gbccardgame",
+  "description": "A fan-made Game Boy game by TeamKNOx."
+ },
+ {
+  "id": 101264,
+  "name": "Petris",
+  "author": "bbbbbr",
+  "authorLink": "https://github.com/bbbbbr/Petris",
+  "path": "games/homebrew/petris/index.html",
+  "cover": "covers/homebrew/petris.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "CC BY-NC-SA 4.0",
+  "licenseFile": "games/homebrew/petris/LICENSE.txt",
+  "source": "https://github.com/bbbbbr/Petris",
+  "description": "A puzzle game of shapely pets for the Game Boy Color (CGB)."
+ },
+ {
+  "id": 101265,
+  "name": "Pizza Palace",
+  "author": "Zone Booth",
+  "authorLink": "https://github.com/kinostl/Pizza-Palace",
+  "path": "games/homebrew/pizza-palace/index.html",
+  "cover": "covers/homebrew/pizza-palace.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/pizza-palace/LICENSE.txt",
+  "source": "https://github.com/kinostl/Pizza-Palace",
+  "description": "A fan-made Game Boy game by Zone Booth."
+ },
+ {
+  "id": 101266,
+  "name": "PlantBoy",
+  "author": "exezin",
+  "authorLink": "https://github.com/exezin/PlantBoy",
+  "path": "games/homebrew/plantboy/index.html",
+  "cover": "covers/homebrew/plantboy.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/plantboy/LICENSE.txt",
+  "source": "https://github.com/exezin/PlantBoy",
+  "description": "A fan-made Game Boy action game by exezin."
+ },
+ {
+  "id": 101267,
+  "name": "Pluto's Corner",
+  "author": "bbbbbr",
+  "authorLink": "https://github.com/bbbbbr/plutoscorner",
+  "path": "games/homebrew/pluto-s-corner/index.html",
+  "cover": "covers/homebrew/pluto-s-corner.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "CC BY-NC-SA 4.0",
+  "licenseFile": "games/homebrew/pluto-s-corner/LICENSE.txt",
+  "source": "https://github.com/bbbbbr/plutoscorner",
+  "description": "A home-brew 2D platformer about Lil' Matchy's adventures."
+ },
+ {
+  "id": 101268,
+  "name": "Pocket Dragster",
+  "author": "Jaensche",
+  "authorLink": "https://github.com/Jaensche/PocketDragster",
+  "path": "games/homebrew/pocket-dragster/index.html",
+  "cover": "covers/homebrew/pocket-dragster.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/pocket-dragster/LICENSE.txt",
+  "source": "https://github.com/Jaensche/PocketDragster",
+  "description": "A quarter-mile drag race for the original Game Boy, inspired by the LED handheld racing games of the early 1980s."
+ },
+ {
+  "id": 101269,
+  "name": "Porklike GB",
+  "author": "binji",
+  "authorLink": "https://github.com/binji/porklike.gb",
+  "path": "games/homebrew/porklike-gb/index.html",
+  "cover": "covers/homebrew/porklike-gb.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/porklike-gb/LICENSE.txt",
+  "source": "https://github.com/binji/porklike.gb",
+  "description": "A fan-made Game Boy game by binji."
+ },
+ {
+  "id": 101270,
+  "name": "PostBot",
+  "author": "Tobias Rojahn",
+  "authorLink": "https://github.com/MasterIV/PostBot",
+  "path": "games/homebrew/postbot/index.html",
+  "cover": "covers/homebrew/postbot.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/postbot/LICENSE.txt",
+  "source": "https://github.com/MasterIV/PostBot",
+  "description": "A fan-made Game Boy puzzle game by Tobias Rojahn."
+ },
+ {
+  "id": 101271,
+  "name": "Postie",
+  "author": "invertedHat",
+  "authorLink": "https://github.com/inverted-hat/postie",
+  "path": "games/homebrew/postie/index.html",
+  "cover": "covers/homebrew/postie.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/postie/LICENSE.txt",
+  "source": "https://github.com/inverted-hat/postie",
+  "description": "A fan-made Game Boy platformer game by invertedHat."
+ },
+ {
+  "id": 101272,
+  "name": "Potion Panic (Demo)",
+  "author": "DevEd",
+  "authorLink": "https://deved.itch.io/potion-panic",
+  "path": "games/homebrew/potion-panic-demo/index.html",
+  "cover": "covers/homebrew/potion-panic-demo.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/potion-panic-demo/LICENSE.txt",
+  "source": "https://deved.itch.io/potion-panic",
+  "description": "A fan-made Game Boy platformer game by DevEd."
+ },
+ {
+  "id": 101273,
+  "name": "qulqy",
+  "author": "plyr0",
+  "authorLink": "https://plyr0.itch.io/qulqy",
+  "path": "games/homebrew/qulqy/index.html",
+  "cover": "covers/homebrew/qulqy.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseFile": "games/homebrew/qulqy/LICENSE.txt",
+  "source": "https://plyr0.itch.io/qulqy",
+  "description": "A fan-made Game Boy puzzle game by plyr0."
+ },
+ {
+  "id": 101274,
+  "name": "Rebound",
+  "author": "DevEd",
+  "authorLink": "https://github.com/DevEd2/ReboundGB",
+  "path": "games/homebrew/rebound/index.html",
+  "cover": "covers/homebrew/rebound.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/rebound/LICENSE.txt",
+  "source": "https://github.com/DevEd2/ReboundGB",
+  "description": "A fan-made Game Boy game by DevEd."
+ },
+ {
+  "id": 101275,
+  "name": "Renegade Rush",
+  "author": "quinnp",
+  "authorLink": "https://github.com/QuinnPainter/Renegade-Rush",
+  "path": "games/homebrew/renegade-rush/index.html",
+  "cover": "covers/homebrew/renegade-rush.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/renegade-rush/LICENSE.txt",
+  "source": "https://github.com/QuinnPainter/Renegade-Rush",
+  "description": "A fan-made Game Boy game by quinnp."
+ },
+ {
+  "id": 101276,
+  "name": "Rex Run",
+  "author": "el_seyf",
+  "authorLink": "https://github.com/elseyf/rex-run-gb",
+  "path": "games/homebrew/rex-run/index.html",
+  "cover": "covers/homebrew/rex-run.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/rex-run/LICENSE.txt",
+  "source": "https://github.com/elseyf/rex-run-gb",
+  "description": "A fan-made Game Boy game by el_seyf."
+ },
+ {
+  "id": 101277,
+  "name": "Rex Runner GB",
+  "author": "The Void",
+  "authorLink": "https://github.com/etdv-thevoid/rex-runner-gb",
+  "path": "games/homebrew/rex-runner-gb/index.html",
+  "cover": "covers/homebrew/rex-runner-gb.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/rex-runner-gb/LICENSE.txt",
+  "source": "https://github.com/etdv-thevoid/rex-runner-gb",
+  "description": "A clone of Google Chrome's popular game built for the Game Boy."
+ },
+ {
+  "id": 101278,
+  "name": "RHDE: Furniture Fight",
+  "author": "Damian Yerrick",
+  "authorLink": "https://github.com/pinobatch/rhde-nes",
+  "path": "games/homebrew/rhde-furniture-fight/index.html",
+  "cover": "covers/homebrew/rhde-furniture-fight.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "FSFAP",
+  "licenseFile": "games/homebrew/rhde-furniture-fight/LICENSE.txt",
+  "source": "https://github.com/pinobatch/rhde-nes",
+  "description": "A fan-made NES strategy game by Damian Yerrick."
+ },
+ {
+  "id": 101279,
+  "name": "Rhythm Land",
+  "author": "martendo",
+  "authorLink": "https://github.com/sinusoid-studios/rhythm-land",
+  "path": "games/homebrew/rhythm-land/index.html",
+  "cover": "covers/homebrew/rhythm-land.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/rhythm-land/LICENSE.txt",
+  "source": "https://github.com/sinusoid-studios/rhythm-land",
+  "description": "A fan-made Game Boy game by martendo."
+ },
+ {
+  "id": 101280,
+  "name": "Scorching Light",
+  "author": "Pasquale 'Pasqui industry' Pignataro",
+  "authorLink": "https://hh.gbdev.io/game/scorching-light",
+  "path": "games/homebrew/scorching-light/index.html",
+  "cover": "covers/homebrew/scorching-light.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "CC BY-NC-ND 4.0",
+  "licenseFile": "games/homebrew/scorching-light/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/scorching-light",
+  "description": "Scorching Light is a horror-action-platformer Game Boy game with puzzle elements."
+ },
+ {
+  "id": 101281,
+  "name": "Shock Lobster",
+  "author": "tbsp",
+  "authorLink": "https://github.com/tbsp/shock-lobster",
+  "path": "games/homebrew/shock-lobster/index.html",
+  "cover": "covers/homebrew/shock-lobster.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "Zlib",
+  "licenseFile": "games/homebrew/shock-lobster/LICENSE.txt",
+  "source": "https://github.com/tbsp/shock-lobster",
+  "description": "A fan-made Game Boy game by tbsp."
+ },
+ {
+  "id": 101282,
+  "name": "Skeleton Crew",
+  "author": "staticlinkage",
+  "authorLink": "https://github.com/chrislewisdev/skeleton-crew",
+  "path": "games/homebrew/skeleton-crew/index.html",
+  "cover": "covers/homebrew/skeleton-crew.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/skeleton-crew/LICENSE.txt",
+  "source": "https://github.com/chrislewisdev/skeleton-crew",
+  "description": "A fan-made Game Boy adventure game by staticlinkage."
+ },
+ {
+  "id": 101283,
+  "name": "Skyland",
+  "author": "evanbowman",
+  "authorLink": "https://github.com/evanbowman/skyland",
+  "path": "games/homebrew/skyland/index.html",
+  "cover": "covers/homebrew/skyland.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "MPL-2.0",
+  "licenseFile": "games/homebrew/skyland/LICENSE.txt",
+  "source": "https://github.com/evanbowman/skyland",
+  "description": "A fan-made Game Boy Advance adventure game by evanbowman."
+ },
+ {
+  "id": 101284,
+  "name": "Slime Trials",
+  "author": "Canight",
+  "authorLink": "https://github.com/Canite/SlimeTrials",
+  "path": "games/homebrew/slime-trials/index.html",
+  "cover": "covers/homebrew/slime-trials.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/slime-trials/LICENSE.txt",
+  "source": "https://github.com/Canite/SlimeTrials",
+  "description": "A fan-made Game Boy platformer game by Canight."
+ },
+ {
+  "id": 101285,
+  "name": "Snake (Game Boy)",
+  "author": "Christian Reinbacher",
+  "authorLink": "https://github.com/reini1305/gb_snake",
+  "path": "games/homebrew/snake-game-boy/index.html",
+  "cover": "covers/homebrew/snake-game-boy.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/snake-game-boy/LICENSE.txt",
+  "source": "https://github.com/reini1305/gb_snake",
+  "description": "A fan-made Game Boy game by Christian Reinbacher."
+ },
+ {
+  "id": 101286,
+  "name": "Snake (Game Boy, Yvar de Goffau)",
+  "author": "Yvar de Goffau",
+  "authorLink": "https://github.com/Yvar-deGoffau/GBSnake",
+  "path": "games/homebrew/snake-game-boy-yvar-de-goffau/index.html",
+  "cover": "covers/homebrew/snake-game-boy-yvar-de-goffau.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "WTFPL-2.0",
+  "licenseFile": "games/homebrew/snake-game-boy-yvar-de-goffau/LICENSE.txt",
+  "source": "https://github.com/Yvar-deGoffau/GBSnake",
+  "description": "A fan-made Game Boy game by Yvar de Goffau."
+ },
+ {
+  "id": 101287,
+  "name": "Solar Guard",
+  "author": "Deft Spade",
+  "authorLink": "https://github.com/Deft-Spade/Solar-Guard",
+  "path": "games/homebrew/solar-guard/index.html",
+  "cover": "covers/homebrew/solar-guard.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/solar-guard/LICENSE.txt",
+  "source": "https://github.com/Deft-Spade/Solar-Guard",
+  "description": "A homebrew Game Boy Advance game made for GBA Jam 2021."
+ },
+ {
+  "id": 101288,
+  "name": "Square fall",
+  "author": "bjorn_nah",
+  "authorLink": "https://github.com/bjorn-nah/square_fall",
+  "path": "games/homebrew/square-fall/index.html",
+  "cover": "covers/homebrew/square-fall.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/square-fall/LICENSE.txt",
+  "source": "https://github.com/bjorn-nah/square_fall",
+  "description": "Puzzle game for gameboy."
+ },
+ {
+  "id": 101289,
+  "name": "Squishy the Turtle",
+  "author": "Cppchriscpp",
+  "authorLink": "https://github.com/potatolain/SquishyTheTurtle",
+  "path": "games/homebrew/squishy-the-turtle/index.html",
+  "cover": "covers/homebrew/squishy-the-turtle.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/squishy-the-turtle/LICENSE.txt",
+  "source": "https://github.com/potatolain/SquishyTheTurtle",
+  "description": "A fan-made Game Boy game by Cppchriscpp."
+ },
+ {
+  "id": 101290,
+  "name": "Sushi Nights",
+  "author": "Zalo",
+  "authorLink": "https://github.com/Zal0/SushiNights",
+  "path": "games/homebrew/sushi-nights/index.html",
+  "cover": "covers/homebrew/sushi-nights.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/sushi-nights/LICENSE.txt",
+  "source": "https://github.com/Zal0/SushiNights",
+  "description": "A fan-made Game Boy game by Zalo."
+ },
+ {
+  "id": 101291,
+  "name": "The Hat Chooses the Wizard",
+  "author": "Corwin Kuiper and Gwilym Kuiper",
+  "authorLink": "https://github.com/agbrs/agb",
+  "path": "games/homebrew/the-hat-chooses-the-wizard/index.html",
+  "cover": "covers/homebrew/the-hat-chooses-the-wizard.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "MPL-2.0",
+  "licenseFile": "games/homebrew/the-hat-chooses-the-wizard/LICENSE.txt",
+  "source": "https://github.com/agbrs/agb",
+  "description": "A fan-made Game Boy Advance platformer game by Corwin Kuiper and Gwilym Kuiper."
+ },
+ {
+  "id": 101292,
+  "name": "The purple night",
+  "author": "Corwin Kuiper and Gwilym Kuiper, with music by Sam Williams",
+  "authorLink": "https://github.com/agbrs/agb",
+  "path": "games/homebrew/the-purple-night/index.html",
+  "cover": "covers/homebrew/the-purple-night.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "MPL-2.0",
+  "licenseFile": "games/homebrew/the-purple-night/LICENSE.txt",
+  "source": "https://github.com/agbrs/agb",
+  "description": "A fan-made Game Boy Advance platformer game by Corwin Kuiper and Gwilym Kuiper, with music by Sam Williams."
+ },
+ {
+  "id": 101293,
+  "name": "Thwaite",
+  "author": "Damian Yerrick",
+  "authorLink": "https://github.com/pinobatch/thwaite-nes",
+  "path": "games/homebrew/thwaite/index.html",
+  "cover": "covers/homebrew/thwaite.png",
+  "special": [
+   "homebrew",
+   "nes"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/thwaite/LICENSE.txt",
+  "source": "https://github.com/pinobatch/thwaite-nes",
+  "description": "A fan-made NES shooter game by Damian Yerrick."
+ },
+ {
+  "id": 101294,
+  "name": "Tobu Tobu Girl",
+  "author": "Tangram Games",
+  "authorLink": "https://github.com/SimonLarsen/tobutobugirl",
+  "path": "games/homebrew/tobu-tobu-girl/index.html",
+  "cover": "covers/homebrew/tobu-tobu-girl.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/tobu-tobu-girl/LICENSE.txt",
+  "source": "https://github.com/SimonLarsen/tobutobugirl",
+  "description": "A fan-made Game Boy action game by Tangram Games."
+ },
+ {
+  "id": 101295,
+  "name": "Tobu Tobu Girl Deluxe",
+  "author": "Tangram Games",
+  "authorLink": "https://github.com/SimonLarsen/tobutobugirl-dx",
+  "path": "games/homebrew/tobu-tobu-girl-deluxe/index.html",
+  "cover": "covers/homebrew/tobu-tobu-girl-deluxe.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/tobu-tobu-girl-deluxe/LICENSE.txt",
+  "source": "https://github.com/SimonLarsen/tobutobugirl-dx",
+  "description": "A fan-made Game Boy action game by Tangram Games."
+ },
+ {
+  "id": 101296,
+  "name": "Toko",
+  "author": "demekala",
+  "authorLink": "https://github.com/kopalaGitHub/tokoGame",
+  "path": "games/homebrew/toko/index.html",
+  "cover": "covers/homebrew/toko.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/toko/LICENSE.txt",
+  "source": "https://github.com/kopalaGitHub/tokoGame",
+  "description": "A fan-made Game Boy platformer game by demekala."
+ },
+ {
+  "id": 101297,
+  "name": "Trabant",
+  "author": "NotImplementedLife",
+  "authorLink": "https://github.com/NotImplementedLife/Trabant",
+  "path": "games/homebrew/trabant/index.html",
+  "cover": "covers/homebrew/trabant.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/trabant/LICENSE.txt",
+  "source": "https://github.com/NotImplementedLife/Trabant",
+  "description": "A fan-made Game Boy game by NotImplementedLife."
+ },
+ {
+  "id": 101298,
+  "name": "Tuff",
+  "author": "BonsaiDen",
+  "authorLink": "https://github.com/BonsaiDen/Tuff.gb",
+  "path": "games/homebrew/tuff/index.html",
+  "cover": "covers/homebrew/tuff.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/tuff/LICENSE.txt",
+  "source": "https://github.com/BonsaiDen/Tuff.gb",
+  "description": "A fan-made Game Boy platformer game by BonsaiDen."
+ },
+ {
+  "id": 101299,
+  "name": "Tyro Shaman",
+  "author": "Tristan Repolusk",
+  "authorLink": "https://github.com/meteoritenhagel/TyroShaman",
+  "path": "games/homebrew/tyro-shaman/index.html",
+  "cover": "covers/homebrew/tyro-shaman.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/tyro-shaman/LICENSE.txt",
+  "source": "https://github.com/meteoritenhagel/TyroShaman",
+  "description": "The Sun Festival is about to start!"
+ },
+ {
+  "id": 101300,
+  "name": "U R 4 GUYS",
+  "author": "Wolfman Digital",
+  "authorLink": "https://hh.gbdev.io/game/ur4guys",
+  "path": "games/homebrew/u-r-4-guys/index.html",
+  "cover": "covers/homebrew/u-r-4-guys.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "CC BY-NC 4.0",
+  "licenseFile": "games/homebrew/u-r-4-guys/LICENSE.txt",
+  "source": "https://hh.gbdev.io/game/ur4guys",
+  "description": "You are four guys, but you only have two buttons."
+ },
+ {
+  "id": 101301,
+  "name": "uCity",
+  "author": "AntonioND",
+  "authorLink": "https://github.com/AntonioND/ucity",
+  "path": "games/homebrew/ucity/index.html",
+  "cover": "covers/homebrew/ucity.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0-or-later",
+  "licenseFile": "games/homebrew/ucity/LICENSE.txt",
+  "source": "https://github.com/AntonioND/ucity",
+  "description": "A fan-made Game Boy adventure game by AntonioND."
+ },
+ {
+  "id": 101302,
+  "name": "uCity Advance",
+  "author": "AntonioND",
+  "authorLink": "https://github.com/AntonioND/ucity-advance",
+  "path": "games/homebrew/ucity-advance/index.html",
+  "cover": "covers/homebrew/ucity-advance.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "GPL-3.0-or-later",
+  "licenseFile": "games/homebrew/ucity-advance/LICENSE.txt",
+  "source": "https://github.com/AntonioND/ucity-advance",
+  "description": "A fan-made Game Boy Advance adventure game by AntonioND."
+ },
+ {
+  "id": 101303,
+  "name": "Unstoppable Knight",
+  "author": "Rafagars",
+  "authorLink": "https://github.com/Rafagars/Unstoppable-Knight-GB",
+  "path": "games/homebrew/unstoppable-knight/index.html",
+  "cover": "covers/homebrew/unstoppable-knight.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/unstoppable-knight/LICENSE.txt",
+  "source": "https://github.com/Rafagars/Unstoppable-Knight-GB",
+  "description": "A short and simple Game Boy game."
+ },
+ {
+  "id": 101304,
+  "name": "Varooom 3D",
+  "author": "GValiente, tempest, Kaappis",
+  "authorLink": "https://github.com/GValiente/butano",
+  "path": "games/homebrew/varooom-3d/index.html",
+  "cover": "covers/homebrew/varooom-3d.png",
+  "special": [
+   "homebrew",
+   "gba"
+  ],
+  "license": "Zlib",
+  "licenseFile": "games/homebrew/varooom-3d/LICENSE.txt",
+  "source": "https://github.com/GValiente/butano",
+  "description": "A fan-made Game Boy Advance racing game by GValiente, tempest, Kaappis."
+ },
+ {
+  "id": 101305,
+  "name": "Waternet (Game Boy)",
+  "author": "Willems Davy",
+  "authorLink": "https://github.com/joyrider3774/waternet",
+  "path": "games/homebrew/waternet-game-boy/index.html",
+  "cover": "covers/homebrew/waternet-game-boy.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/waternet-game-boy/LICENSE.txt",
+  "source": "https://github.com/joyrider3774/waternet",
+  "description": "A pipe-connecting puzzle game based on the Net and Netslide puzzles from Simon Tatham's Portable Puzzle Collection."
+ },
+ {
+  "id": 101306,
+  "name": "WYRMHOLE",
+  "author": "quinnp",
+  "authorLink": "https://github.com/QuinnPainter/Wyrmhole",
+  "path": "games/homebrew/wyrmhole/index.html",
+  "cover": "covers/homebrew/wyrmhole.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/homebrew/wyrmhole/LICENSE.txt",
+  "source": "https://github.com/QuinnPainter/Wyrmhole",
+  "description": "A fast-paced tunnel shooter for Game Boy."
+ },
+ {
+  "id": 101307,
+  "name": "Zypher",
+  "author": "PixelPhobicGames",
+  "authorLink": "https://github.com/PixelPhobicGames/Zypher",
+  "path": "games/homebrew/zypher/index.html",
+  "cover": "covers/homebrew/zypher.png",
+  "special": [
+   "homebrew",
+   "gameboy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/homebrew/zypher/LICENSE.txt",
+  "source": "https://github.com/PixelPhobicGames/Zypher",
+  "description": "a Gameboy Homebrew Side Shooter."
  }
 ]
