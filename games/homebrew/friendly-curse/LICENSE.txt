@@ -1,0 +1,7 @@
+Friendly Curse by Disturbiografia
+https://joymachs.itch.io/friendly-curse
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry friendly-curse.
+The game file is unchanged.
+
+This game has no formal license. Disturbiografia released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

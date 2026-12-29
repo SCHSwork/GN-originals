@@ -1,0 +1,7 @@
+Invasion DX (09-05-2000) by Richard van der Brugge
+https://hh.gbdev.io/game/invasion-dx-09-05-2000
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry invasion-dx-09-05-2000.
+The game file is unchanged.
+
+This game has no formal license. Richard van der Brugge released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

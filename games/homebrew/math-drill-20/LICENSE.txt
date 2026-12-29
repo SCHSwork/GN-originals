@@ -1,0 +1,7 @@
+Math Drill 20 by Susan Cramer, Norm Cramer
+https://hh.gbdev.io/game/math-drill-20
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry math-drill-20.
+The game file is unchanged.
+
+This game has no formal license. Susan Cramer, Norm Cramer released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

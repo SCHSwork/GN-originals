@@ -1,0 +1,7 @@
+Castle of Sword & Shield by its-terra
+https://its-terra.itch.io/castle-of-sword-n-shield
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry castle-of-sword-n-shield.
+The game file is unchanged.
+
+This game has no formal license. its-terra released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

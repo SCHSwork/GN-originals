@@ -1,0 +1,7 @@
+Guess The Number 1 by Francis Bernier
+https://web.archive.org/web/20010121105700/http://www.bung.com.hk:80/GBCodingCompetition/2ndGBCodingCompetition/2nd_results.htm
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry guess-the-number-1.
+The game file is unchanged.
+
+This game has no formal license. Francis Bernier released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

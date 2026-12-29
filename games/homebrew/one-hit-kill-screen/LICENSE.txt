@@ -1,0 +1,7 @@
+One Hit Kill Screen by One Hit Kill
+https://hh.gbdev.io/game/one-hit-kill-screen
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry one-hit-kill-screen.
+The game file is unchanged.
+
+This game has no formal license. One Hit Kill released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

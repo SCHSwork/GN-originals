@@ -1,0 +1,7 @@
+Good Luck Mr. Batto! by TYAB
+https://tyab.itch.io/good-luck-mrbatto
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry good-luck-mrbatto.
+The game file is unchanged.
+
+This game has no formal license. TYAB released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

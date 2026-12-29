@@ -1,0 +1,7 @@
+Super Catacomb by Trangram Games
+https://hh.gbdev.io/game/super-catacomb
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry super-catacomb.
+The game file is unchanged.
+
+This game has no formal license. Trangram Games released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

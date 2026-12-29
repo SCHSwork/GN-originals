@@ -1,0 +1,7 @@
+Time Detective by Wessie
+https://cronjewesselgmailcom.itch.io/time-detective
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry time-detective.
+The game file is unchanged.
+
+This game has no formal license. Wessie released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

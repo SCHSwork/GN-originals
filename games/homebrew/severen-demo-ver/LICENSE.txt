@@ -1,0 +1,7 @@
+Severen - Demo Ver. by -IZMA-
+https://izma.itch.io/severen-demo-ver
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry severen-demo-ver.
+The game file is unchanged.
+
+This game has no formal license. -IZMA- released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

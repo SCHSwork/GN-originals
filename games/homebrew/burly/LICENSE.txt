@@ -1,0 +1,7 @@
+Burly by Sebastian Mihai
+https://hh.gbdev.io/game/burly
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry burly.
+The game file is unchanged.
+
+This game has no formal license. Sebastian Mihai released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

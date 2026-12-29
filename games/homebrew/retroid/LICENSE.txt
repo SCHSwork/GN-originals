@@ -1,0 +1,7 @@
+Retroid by Jonas Fischbach
+https://hh.gbdev.io/game/retroid
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry retroid.
+The game file is unchanged.
+
+This game has no formal license. Jonas Fischbach released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

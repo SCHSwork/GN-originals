@@ -1,0 +1,7 @@
+The Dark Book and The Crimson Phylactery - Demo by M3T4Stinger
+https://m3t4stinger.itch.io/the-dark-book-and-the-crimson-phylactery-demo
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry m3t4stinger_the-dark-book-and-the-crimson-phylactery-demo.
+The game file is unchanged.
+
+This game has no formal license. M3T4Stinger released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

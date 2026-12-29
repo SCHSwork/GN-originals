@@ -1,0 +1,7 @@
+Magali The Wiener by lab_bueno
+https://lab-bueno.itch.io/magali-the-wiener
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry magali-the-wiener.
+The game file is unchanged.
+
+This game has no formal license. lab_bueno released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

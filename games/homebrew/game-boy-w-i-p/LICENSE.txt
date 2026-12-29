@@ -1,0 +1,7 @@
+Game Boy W.I.P by platinumdev
+https://platinumdev.itch.io/game-boy-wip
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry game-boy-wip.
+The game file is unchanged.
+
+This game has no formal license. platinumdev released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

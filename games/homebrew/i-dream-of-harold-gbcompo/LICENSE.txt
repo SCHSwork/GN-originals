@@ -1,0 +1,7 @@
+I Dream of Harold (GBCompo) by callmeDJ
+https://callmedj169.itch.io/i-dream-of-harold-gbcompo
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry callmedj169_i-dream-of-harold-gbcompo.
+The game file is unchanged.
+
+This game has no formal license. callmeDJ released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

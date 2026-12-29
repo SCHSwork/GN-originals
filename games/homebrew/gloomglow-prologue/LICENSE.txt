@@ -1,0 +1,7 @@
+Gloomglow: Prologue by Retro Blasted Games, SavestateCorrupted
+https://retroblasted.itch.io/gloomglow
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry gloomglow.
+The game file is unchanged.
+
+This game has no formal license. Retro Blasted Games, SavestateCorrupted released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

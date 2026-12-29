@@ -1,0 +1,7 @@
+Remote Control Shuriken - GBCompo21 by Health Potion Studios
+https://healthpotionstudios.itch.io/rc-shuriken
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry rc-shuriken.
+The game file is unchanged.
+
+This game has no formal license. Health Potion Studios released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

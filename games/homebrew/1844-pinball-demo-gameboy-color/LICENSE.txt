@@ -1,0 +1,7 @@
+1844 PINBALL DEMO GAMEBOY COLOR by Game portal....
+https://zartan917.itch.io/1844-pinball-demo-gameboy-color
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry 1844-pinball-demo-gameboy-color.
+The game file is unchanged.
+
+This game has no formal license. Game portal.... released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

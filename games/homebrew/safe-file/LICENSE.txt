@@ -1,0 +1,7 @@
+Safe File by WinglessPenny64
+https://winglesspenny64.itch.io/safe-file
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry safe-file.
+The game file is unchanged.
+
+This game has no formal license. WinglessPenny64 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

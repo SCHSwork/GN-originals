@@ -1,0 +1,7 @@
+ASCII Wars v1.0 by Sean Hatfield
+https://hh.gbdev.io/game/ascii-wars-v1-0
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry ascii-wars-v1-0.
+The game file is unchanged.
+
+This game has no formal license. Sean Hatfield released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

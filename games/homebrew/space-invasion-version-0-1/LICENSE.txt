@@ -1,0 +1,7 @@
+Space Invasion (Version 0.1) by Thalamus Interactive
+https://hh.gbdev.io/game/space-invasion-version-01
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry space-invasion-version-01.
+The game file is unchanged.
+
+This game has no formal license. Thalamus Interactive released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

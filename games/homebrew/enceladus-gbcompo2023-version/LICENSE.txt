@@ -1,0 +1,7 @@
+Enceladus - GBCompo2023 Version by mr.papshmir
+https://mrpapshmir.itch.io/enceladus
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry mrpapshmir__enceladus.
+The game file is unchanged.
+
+This game has no formal license. mr.papshmir released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

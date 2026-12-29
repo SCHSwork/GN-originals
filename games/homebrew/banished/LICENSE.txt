@@ -1,0 +1,7 @@
+Banished by RetroReflector, Bownly
+https://retroreflector.itch.io/banished
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry retroreflector__banished.
+The game file is unchanged.
+
+This game has no formal license. RetroReflector, Bownly released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

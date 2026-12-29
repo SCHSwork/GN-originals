@@ -1,0 +1,7 @@
+Future by Samson239
+https://samson239.itch.io/future
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry future.
+The game file is unchanged.
+
+This game has no formal license. Samson239 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

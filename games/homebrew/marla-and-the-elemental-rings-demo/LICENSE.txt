@@ -1,0 +1,7 @@
+Marla and the Elemental Rings DEMO by Geek_Joystick
+https://geek-joystick.itch.io/marla-and-the-elemental-rings
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry marla-and-the-elemental-rings-demo.
+The game file is unchanged.
+
+This game has no formal license. Geek_Joystick released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

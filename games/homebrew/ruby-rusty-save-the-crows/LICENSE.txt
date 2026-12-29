@@ -1,0 +1,7 @@
+Ruby & Rusty Save the Crows by Max Oakland
+https://maxoakland.itch.io/ruby-rusty-save-the-crows
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry ruby-rusty-save-the-crows.
+The game file is unchanged.
+
+This game has no formal license. Max Oakland released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

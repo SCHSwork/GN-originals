@@ -1,0 +1,7 @@
+pilot - game boy showdown jam by Wish Volo
+https://wish-volo.itch.io/pilot-gbs
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry pilot-gbs.
+The game file is unchanged.
+
+This game has no formal license. Wish Volo released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

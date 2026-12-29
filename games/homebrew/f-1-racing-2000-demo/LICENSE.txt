@@ -1,0 +1,7 @@
+F-1 Racing 2000 Demo by Michael DiGiovanni
+https://hh.gbdev.io/game/f1-racing-2000-demo
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry f1-racing-2000-demo.
+The game file is unchanged.
+
+This game has no formal license. Michael DiGiovanni released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

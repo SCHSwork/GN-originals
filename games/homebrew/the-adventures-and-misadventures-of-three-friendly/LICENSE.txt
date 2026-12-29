@@ -1,0 +1,7 @@
+The Adventures and Misadventures of Three Friendly Animals: Part 4 by thincavalcanti
+https://thincavalcanti.itch.io/the-adventures-and-misadventures-of-three-friendly-animals-part-4
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry the-adventures-and-misadventures-of-three-friendly-animals-part-4.
+The game file is unchanged.
+
+This game has no formal license. thincavalcanti released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

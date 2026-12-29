@@ -1,0 +1,7 @@
+Present Panic (Version 1.0) by SuperNova Software
+https://hh.gbdev.io/game/present-panic-version-10
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry present-panic-version-10.
+The game file is unchanged.
+
+This game has no formal license. SuperNova Software released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

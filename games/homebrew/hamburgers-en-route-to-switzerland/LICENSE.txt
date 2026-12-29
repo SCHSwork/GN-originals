@@ -1,0 +1,7 @@
+Hamburgers En Route To Switzerland by Chris Read
+http://atari2600land.com/gameboy/hamburgers.html
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry hamburgers-en-route-to-switzerland.
+The game file is unchanged.
+
+This game has no formal license. Chris Read released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

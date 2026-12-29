@@ -1,0 +1,7 @@
+Tic Tac Earth by JH10
+https://jh10.itch.io/tic-tac-earth
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry tic-tac-earth.
+The game file is unchanged.
+
+This game has no formal license. JH10 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

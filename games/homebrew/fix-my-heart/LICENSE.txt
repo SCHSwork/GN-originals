@@ -1,0 +1,7 @@
+Fix My Heart by Filipe Bianchin
+https://filipe-bianchin.itch.io/fix-my-heart
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry fix-my-heart.
+The game file is unchanged.
+
+This game has no formal license. Filipe Bianchin released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

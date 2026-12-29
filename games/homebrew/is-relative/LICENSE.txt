@@ -1,0 +1,7 @@
+Is_relative by I_dig_a_hole
+https://i-dig-a-hole.itch.io/is-relative
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry is-relative.
+The game file is unchanged.
+
+This game has no formal license. I_dig_a_hole released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+CartBound - The GB Hardware Quest by ChunkySteveo
+https://chunkysteveo.itch.io/cartbound-the-gb-hardware-quest-gbc25-jam
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry chunkysteveo_cartbound-the-gb-hardware-quest-gbc25-jam.
+The game file is unchanged.
+
+This game has no formal license. ChunkySteveo released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

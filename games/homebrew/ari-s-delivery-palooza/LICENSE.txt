@@ -1,0 +1,7 @@
+Ari's Delivery Palooza by oykdon93, Chagas12
+https://oykdon93.itch.io/aris-delivery-palooza
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry aris-delivery-palooza.
+The game file is unchanged.
+
+This game has no formal license. oykdon93, Chagas12 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

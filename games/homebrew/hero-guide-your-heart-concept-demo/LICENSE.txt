@@ -1,0 +1,7 @@
+Hero: Guide Your Heart (Concept Demo) by SubterraneanExhibit
+https://subterraneanexhibit.itch.io/hero-guide-your-heart-concept-demo
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry hero-guide-your-heart-concept-demo.
+The game file is unchanged.
+
+This game has no formal license. SubterraneanExhibit released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

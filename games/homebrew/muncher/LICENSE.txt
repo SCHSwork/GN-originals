@@ -1,0 +1,7 @@
+Muncher by vallian88
+https://vallian88.itch.io/muncher
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry vallian88__muncher.
+The game file is unchanged.
+
+This game has no formal license. vallian88 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

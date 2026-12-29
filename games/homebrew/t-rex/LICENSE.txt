@@ -1,0 +1,7 @@
+T-Rex by Alejandro Delgado
+https://hh.gbdev.io/game/t-rex
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry t-rex.
+The game file is unchanged.
+
+This game has no formal license. Alejandro Delgado released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

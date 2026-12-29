@@ -1,0 +1,7 @@
+Floracy (Demo) by Kritzelkratz 3000
+https://hh.gbdev.io/game/floracy-demo
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry floracy-demo.
+The game file is unchanged.
+
+This game has no formal license. Kritzelkratz 3000 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

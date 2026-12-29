@@ -1,0 +1,7 @@
+My Saturday Grounded by tustin2121
+https://tustin2121.itch.io/my-saturday-grounded
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry my-saturday-grounded.
+The game file is unchanged.
+
+This game has no formal license. tustin2121 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

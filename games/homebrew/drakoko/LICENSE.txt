@@ -1,0 +1,7 @@
+Drakoko by RYUHA Studio
+https://hh.gbdev.io/game/ryuha-studio_drakoko-gbc
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry ryuha-studio_drakoko-gbc.
+The game file is unchanged.
+
+This game has no formal license. RYUHA Studio released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

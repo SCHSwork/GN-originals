@@ -1,0 +1,7 @@
+Sheep Split by lmk.dots
+https://lmkdots.itch.io/sheepsplit
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry lmkdots_sheepsplit.
+The game file is unchanged.
+
+This game has no formal license. lmk.dots released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

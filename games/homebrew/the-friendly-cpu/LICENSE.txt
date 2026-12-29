@@ -1,0 +1,7 @@
+The Friendly CPU by Bad_Dad
+https://phil-bad-dad-games.itch.io/the-friendly-cpu
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry the-friendly-cpu.
+The game file is unchanged.
+
+This game has no formal license. Bad_Dad released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

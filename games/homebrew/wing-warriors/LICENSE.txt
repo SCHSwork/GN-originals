@@ -1,0 +1,7 @@
+Wing Warriors by FranMatsusaka
+https://gbdev.gg8.se/forums/viewtopic.php?id=682
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry wing-warriors.
+The game file is unchanged.
+
+This game has no formal license. FranMatsusaka released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

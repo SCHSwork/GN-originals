@@ -1,0 +1,7 @@
+They came from outer space... by Carcatau Development
+https://hh.gbdev.io/game/they-came-from-outer-space
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry they-came-from-outer-space.
+The game file is unchanged.
+
+This game has no formal license. Carcatau Development released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Color Collapse by Spelchan Software
+https://hh.gbdev.io/game/color-collapse
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry color-collapse.
+The game file is unchanged.
+
+This game has no formal license. Spelchan Software released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

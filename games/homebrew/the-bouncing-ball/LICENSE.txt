@@ -1,0 +1,7 @@
+The Bouncing Ball by HuCABBAGE
+https://hh.gbdev.io/game/the-bouncing-ball
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry the-bouncing-ball.
+The game file is unchanged.
+
+This game has no formal license. HuCABBAGE released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

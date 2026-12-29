@@ -1,0 +1,7 @@
+Yochi & Miel: The Crenalator Trials by jdcarling
+https://jdcarling.itch.io/yochi-miel-the-crenalator-trials
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry yochi-miel-the-crenalator-trials.
+The game file is unchanged.
+
+This game has no formal license. jdcarling released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

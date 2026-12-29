@@ -1,0 +1,7 @@
+Gerry the friendly ghost by ceprotypes
+https://ceprotypes.itch.io/gerry-the-friendly-ghost
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry gerry-the-friendly-ghost.
+The game file is unchanged.
+
+This game has no formal license. ceprotypes released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

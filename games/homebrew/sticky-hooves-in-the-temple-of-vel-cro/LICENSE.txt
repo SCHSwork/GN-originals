@@ -1,0 +1,7 @@
+Sticky Hooves In The Temple Of Vel-Cro by Infected Bytes
+https://hh.gbdev.io/game/sticky-hooves-in-the-temple-of-vel-cro
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry sticky-hooves-in-the-temple-of-vel-cro.
+The game file is unchanged.
+
+This game has no formal license. Infected Bytes released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

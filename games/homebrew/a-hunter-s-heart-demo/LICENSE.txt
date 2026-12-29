@@ -1,0 +1,7 @@
+A Hunter's Heart Demo by MageOfCode
+https://mageofcode.itch.io/a-hunters-heart-demo
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry mageofcode_a-hunters-heart-demo.
+The game file is unchanged.
+
+This game has no formal license. MageOfCode released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

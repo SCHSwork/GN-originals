@@ -1,0 +1,7 @@
+Bubble Factory by Donald Hays
+https://hh.gbdev.io/game/bubble-factory
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry bubble-factory.
+The game file is unchanged.
+
+This game has no formal license. Donald Hays released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

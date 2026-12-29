@@ -1,0 +1,7 @@
+Garpsters Archaic Rooms of Paranoia by TS_Garp
+https://hh.gbdev.io/game/garpsters-archaic-rooms-of-paranoia
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry garpsters-archaic-rooms-of-paranoia.
+The game file is unchanged.
+
+This game has no formal license. TS_Garp released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Petrophobia by Orbis Tertius Games, lunafromthemoon
+https://orbistertius.itch.io/petrophobia
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry orbistertius__petrophobia.
+The game file is unchanged.
+
+This game has no formal license. Orbis Tertius Games, lunafromthemoon released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

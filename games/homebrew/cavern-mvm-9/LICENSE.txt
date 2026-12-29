@@ -1,0 +1,7 @@
+Cavern (MVM 9) by The Great Gallus
+https://thegreatgallus.itch.io/cavern-mvm-9
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry cavern-mvm-9.
+The game file is unchanged.
+
+This game has no formal license. The Great Gallus released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

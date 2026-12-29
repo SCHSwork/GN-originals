@@ -1,0 +1,7 @@
+Game of Life Kuzushi by Tardigrade
+https://tardigrade-nx.itch.io/game-of-life-kuzushi
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry tardigrade-nx_game-of-life-kuzushi.
+The game file is unchanged.
+
+This game has no formal license. Tardigrade released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Deep Dungeon by Lazy Dev Games
+https://lazydevs.itch.io/deep-dungeon
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry deep-dungeon.
+The game file is unchanged.
+
+This game has no formal license. Lazy Dev Games released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

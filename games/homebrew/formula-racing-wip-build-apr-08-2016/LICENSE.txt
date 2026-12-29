@@ -1,0 +1,7 @@
+Formula Racing - WIP Build - APR.08.2016 by Refresh Games
+https://hh.gbdev.io/game/formula-racing---wip-build---apr082016
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry formula-racing---wip-build---apr082016.
+The game file is unchanged.
+
+This game has no formal license. Refresh Games released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

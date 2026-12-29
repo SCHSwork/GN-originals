@@ -1,0 +1,7 @@
+BEAT THE SNIPER Demo by RetroGamma
+https://zartan917.itch.io/beat-the-sniper
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry zartan917_beat-the-sniper.
+The game file is unchanged.
+
+This game has no formal license. RetroGamma released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

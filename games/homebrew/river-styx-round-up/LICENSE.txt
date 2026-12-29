@@ -1,0 +1,7 @@
+River Styx Round-Up by IdnitMedia, RABBITKING
+https://idnitmedia.itch.io/river-styx-round-up
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry river-styx-round-up.
+The game file is unchanged.
+
+This game has no formal license. IdnitMedia, RABBITKING released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

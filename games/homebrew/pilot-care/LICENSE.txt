@@ -1,0 +1,7 @@
+Pilot Care by King the Asix
+https://byjustasix.itch.io/pilot
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry byjustasix_pilot.
+The game file is unchanged.
+
+This game has no formal license. King the Asix released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Bounce v1.1 by Jarvik7
+https://hh.gbdev.io/game/bounce-v1-1
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry bounce-v1-1.
+The game file is unchanged.
+
+This game has no formal license. Jarvik7 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+FACTORY DANGER by Albert Gonzalez
+https://hh.gbdev.io/game/factory-danger
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry factory-danger.
+The game file is unchanged.
+
+This game has no formal license. Albert Gonzalez released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

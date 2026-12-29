@@ -1,0 +1,7 @@
+Right! (Game Boy) by One Man Band
+https://hh.gbdev.io/game/right
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry right.
+The game file is unchanged.
+
+This game has no formal license. One Man Band released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

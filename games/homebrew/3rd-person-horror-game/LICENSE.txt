@@ -1,0 +1,7 @@
+3rd person Horror Game by Stranger
+https://astrangerontheinternet.itch.io/3rd-person-horror-game
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry 3rd-person-horror-game.
+The game file is unchanged.
+
+This game has no formal license. Stranger released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

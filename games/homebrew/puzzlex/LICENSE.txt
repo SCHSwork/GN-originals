@@ -1,0 +1,7 @@
+PuzzleX by Gambit Studios
+https://hh.gbdev.io/game/puzzlex
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry puzzlex.
+The game file is unchanged.
+
+This game has no formal license. Gambit Studios released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

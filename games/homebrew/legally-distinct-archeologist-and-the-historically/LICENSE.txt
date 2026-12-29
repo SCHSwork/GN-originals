@@ -1,0 +1,7 @@
+Legally Distinct Archeologist and the Historically Vague Relic of Inexplicable Importance by lamenth
+https://lamenth.itch.io/legally-distinct-archeologist
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry lamenth_legally-distinct-archeologist.
+The game file is unchanged.
+
+This game has no formal license. lamenth released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

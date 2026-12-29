@@ -1,0 +1,7 @@
+Egg Racer by Mr Quang Nguyen
+https://hh.gbdev.io/game/egg-racer
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry egg-racer.
+The game file is unchanged.
+
+This game has no formal license. Mr Quang Nguyen released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+[PREVIEW] KULI by Lean Art
+https://leanart.itch.io/kuli
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry leanart_kuli.
+The game file is unchanged.
+
+This game has no formal license. Lean Art released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

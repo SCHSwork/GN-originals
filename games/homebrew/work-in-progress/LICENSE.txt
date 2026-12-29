@@ -1,0 +1,7 @@
+Work In Progress by MastMark_Dev
+https://mastmark-dev.itch.io/work-in-progress
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry work-in-progress.
+The game file is unchanged.
+
+This game has no formal license. MastMark_Dev released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

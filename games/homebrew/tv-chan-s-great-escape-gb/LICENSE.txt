@@ -1,0 +1,7 @@
+TV-Chan's Great Escape!: GB by nykTV
+https://nyktv.itch.io/tv-chans-great-escape-gb
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry nyktv__tv-chans-great-escape-gb.
+The game file is unchanged.
+
+This game has no formal license. nykTV released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Fatal Flame by Jaws-V Soft
+https://hh.gbdev.io/game/fatal-flame
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry fatal-flame.
+The game file is unchanged.
+
+This game has no formal license. Jaws-V Soft released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

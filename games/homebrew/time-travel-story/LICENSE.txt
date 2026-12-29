@@ -1,0 +1,7 @@
+Time travel story by Leonid
+https://leonidry.itch.io/time-travel-story
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry time-travel-story.
+The game file is unchanged.
+
+This game has no formal license. Leonid released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

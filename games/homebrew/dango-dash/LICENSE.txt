@@ -1,0 +1,7 @@
+Dango Dash by Rebusmind
+https://rebusmind.itch.io/dangodash
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry dango-dash.
+The game file is unchanged.
+
+This game has no formal license. Rebusmind released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

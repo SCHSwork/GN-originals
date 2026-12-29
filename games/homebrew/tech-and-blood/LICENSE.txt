@@ -1,0 +1,7 @@
+Tech and Blood by Roseum Team
+https://roseumteam.itch.io/tech-and-blood
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry tech-and-blood.
+The game file is unchanged.
+
+This game has no formal license. Roseum Team released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

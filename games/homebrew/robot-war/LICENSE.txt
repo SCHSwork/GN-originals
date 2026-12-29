@@ -1,0 +1,7 @@
+Robot War by Jose Moreno
+https://hh.gbdev.io/game/robot-war
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry robot-war.
+The game file is unchanged.
+
+This game has no formal license. Jose Moreno released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

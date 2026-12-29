@@ -1,0 +1,7 @@
+Peasant Republic by Trollkonst
+https://trollkonst.itch.io/peasant-republic
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry trollkonst_peasant-republic.
+The game file is unchanged.
+
+This game has no formal license. Trollkonst released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

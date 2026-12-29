@@ -1,0 +1,7 @@
+Midterm Moments by Toadstoolpicnic
+https://toadstoolpicnic.itch.io/midterm-moments
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry midterm-moments.
+The game file is unchanged.
+
+This game has no formal license. Toadstoolpicnic released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

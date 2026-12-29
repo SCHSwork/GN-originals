@@ -1,0 +1,7 @@
+Enthraller: The Small-Hauler by dancar
+https://dancar.itch.io/mind-controller
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry dancar__mind-controller.
+The game file is unchanged.
+
+This game has no formal license. dancar released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

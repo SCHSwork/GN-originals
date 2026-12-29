@@ -1,0 +1,7 @@
+The Squire (Gameboy) by freshdeus
+https://freshdeus.itch.io/the-squire-gameboy
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry the-squire-gameboy.
+The game file is unchanged.
+
+This game has no formal license. freshdeus released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

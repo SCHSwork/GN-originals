@@ -1,0 +1,7 @@
+Slide Quest Demo by frogatr
+https://frogatr-ribbot.itch.io/slide-quest-demo
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry frogatr-ribbot_slide-quest-demo.
+The game file is unchanged.
+
+This game has no formal license. frogatr released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

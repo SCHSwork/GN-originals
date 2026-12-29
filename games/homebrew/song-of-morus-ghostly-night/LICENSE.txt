@@ -1,0 +1,7 @@
+Song of Morus: Ghostly Night by SunnyChowTheGuy, 1kmountains
+https://sunnychowtheguy.itch.io/song-of-morus-ghostly-night
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry song-of-morus-ghostly-night.
+The game file is unchanged.
+
+This game has no formal license. SunnyChowTheGuy, 1kmountains released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

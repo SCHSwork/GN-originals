@@ -1,0 +1,7 @@
+Turkey Talk by jobalisk
+http://www.eternitywarestudios.xyz/download.html
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry turkey-talk.
+The game file is unchanged.
+
+This game has no formal license. jobalisk released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

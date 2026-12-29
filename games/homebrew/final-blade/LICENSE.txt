@@ -1,0 +1,7 @@
+Final Blade by Aaron Pendley & Sam Gage
+https://hh.gbdev.io/game/final-blade
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry final-blade.
+The game file is unchanged.
+
+This game has no formal license. Aaron Pendley & Sam Gage released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

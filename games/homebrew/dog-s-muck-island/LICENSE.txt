@@ -1,0 +1,7 @@
+Dog's Muck Island by soully
+https://soully.itch.io/dogs-muck-island
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry dogs-muck-island.
+The game file is unchanged.
+
+This game has no formal license. soully released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

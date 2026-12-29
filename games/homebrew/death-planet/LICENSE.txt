@@ -1,0 +1,7 @@
+Death Planet by Mackerel Interactive
+https://makrill.itch.io/death-planet
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry death-planet.
+The game file is unchanged.
+
+This game has no formal license. Mackerel Interactive released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

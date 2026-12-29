@@ -1,0 +1,7 @@
+SPEED KIDD by Studio 77
+https://studio77dev.itch.io/speedkidd
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry speed-kidd.
+The game file is unchanged.
+
+This game has no formal license. Studio 77 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

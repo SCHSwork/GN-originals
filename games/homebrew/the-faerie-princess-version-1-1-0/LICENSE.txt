@@ -1,0 +1,7 @@
+The Faerie Princess (Version 1.1.0) by Videlais
+https://hh.gbdev.io/game/the-faerie-princess-version-110
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry the-faerie-princess-version-110.
+The game file is unchanged.
+
+This game has no formal license. Videlais released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

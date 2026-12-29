@@ -1,0 +1,7 @@
+Civ GB by Messiahm
+https://messiahm.itch.io/civ-gb
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry messiahm_civ-gb.
+The game file is unchanged.
+
+This game has no formal license. Messiahm released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

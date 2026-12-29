@@ -1,0 +1,7 @@
+All Humans Must Die! by mr.papshmir
+https://mrpapshmir.itch.io/all-humans-must-die
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry all-humans-must-die.
+The game file is unchanged.
+
+This game has no formal license. mr.papshmir released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Flappy flappy by birdyboy2
+https://birdyboy2.itch.io/flappy-flappy
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry flappy-flappy.
+The game file is unchanged.
+
+This game has no formal license. birdyboy2 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

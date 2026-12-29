@@ -1,0 +1,7 @@
+Sacred Meat by Wrong Way Games, Cool Bug Games
+https://wrong-way-games.itch.io/sacred-meat
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry wrong-way-games__sacred-meat.
+The game file is unchanged.
+
+This game has no formal license. Wrong Way Games, Cool Bug Games released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

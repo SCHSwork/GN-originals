@@ -1,0 +1,7 @@
+Lightseeker by Zani.Pixels à² _à²
+https://zanipixels.itch.io/lightseeker
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry zanipixels__lightseeker.
+The game file is unchanged.
+
+This game has no formal license. Zani.Pixels à² _à² released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

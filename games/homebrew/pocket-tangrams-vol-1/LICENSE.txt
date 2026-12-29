@@ -1,0 +1,7 @@
+Pocket Tangrams Vol. 1 by Fizzer
+https://hh.gbdev.io/game/pocket-tangrams-vol-1
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry pocket-tangrams-vol-1.
+The game file is unchanged.
+
+This game has no formal license. Fizzer released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

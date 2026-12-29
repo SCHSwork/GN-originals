@@ -1,0 +1,7 @@
+Don't Forget To Smile by DionOfSpice
+https://dionofspice.itch.io/dont-forget-to-smile
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry dont-forget-to-smile.
+The game file is unchanged.
+
+This game has no formal license. DionOfSpice released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

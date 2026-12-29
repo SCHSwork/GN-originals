@@ -1,0 +1,7 @@
+Puzzlex 2 by Par Johannesson
+https://hh.gbdev.io/game/puzzlex-2
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry puzzlex-2.
+The game file is unchanged.
+
+This game has no formal license. Par Johannesson released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

@@ -1,0 +1,7 @@
+Lazz & "The City" by Roleander
+https://roleander.itch.io/lazz-and-the-infinity-city-nights
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry roleander_lazz-and-the-infinity-city-nights.
+The game file is unchanged.
+
+This game has no formal license. Roleander released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

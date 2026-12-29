@@ -1,0 +1,7 @@
+Wink GameBoy - Beta 5.8 by Max Oakland
+https://maxoakland.itch.io/wink-gameboy
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry wink-gameboy.
+The game file is unchanged.
+
+This game has no formal license. Max Oakland released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

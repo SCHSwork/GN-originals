@@ -1,0 +1,7 @@
+Space Mission DX by Chris Nowak, Stefan Nowak
+https://hh.gbdev.io/game/space-mission-dx
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry space-mission-dx.
+The game file is unchanged.
+
+This game has no formal license. Chris Nowak, Stefan Nowak released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

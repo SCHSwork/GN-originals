@@ -1,0 +1,7 @@
+Dragon's Egg (GB Compo 2023) by Cuprite
+https://cupritegames.itch.io/dragons-egg
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry cupritegames__dragons-egg.
+The game file is unchanged.
+
+This game has no formal license. Cuprite released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

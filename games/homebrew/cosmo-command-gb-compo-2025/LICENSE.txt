@@ -1,0 +1,7 @@
+Cosmo Command - GB Compo 2025 by claytheturtle
+https://claytheturtle.itch.io/cosmo-command-gb-compo-2025
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry claytheturtle_cosmo-command-gb-compo-2025.
+The game file is unchanged.
+
+This game has no formal license. claytheturtle released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

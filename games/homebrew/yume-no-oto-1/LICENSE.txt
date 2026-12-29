@@ -1,0 +1,7 @@
+Yume no Oto 1 by weep
+https://hh.gbdev.io/game/yume-no-oto-1
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry yume-no-oto-1.
+The game file is unchanged.
+
+This game has no formal license. weep released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

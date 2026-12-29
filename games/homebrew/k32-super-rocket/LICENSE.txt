@@ -1,0 +1,7 @@
+K32 Super Rocket by jona32u4 hm
+https://jona32u4.itch.io/k32superrocket
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry k32superrocket.
+The game file is unchanged.
+
+This game has no formal license. jona32u4 hm released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

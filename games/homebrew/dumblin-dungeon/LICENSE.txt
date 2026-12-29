@@ -1,0 +1,7 @@
+Dumblin Dungeon by DaCookie, Fog Ryû, Hell_666
+https://hh.gbdev.io/game/dumblin-dungeon
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry dumblin-dungeon.
+The game file is unchanged.
+
+This game has no formal license. DaCookie, Fog Ryû, Hell_666 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

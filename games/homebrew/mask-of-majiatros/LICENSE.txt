@@ -1,0 +1,7 @@
+Mask of Majiatros by Takago
+https://takago.itch.io/mask-of-majiatros
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry takago__mask-of-majiatros.
+The game file is unchanged.
+
+This game has no formal license. Takago released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.

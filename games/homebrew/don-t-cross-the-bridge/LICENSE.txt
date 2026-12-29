@@ -1,0 +1,7 @@
+Don't Cross the Bridge by Chagas12, oykdon93
+https://chagas12.itch.io/dont-cross-the-bridge-full
+A homebrew Game Boy game from Homebrew Hub (https://hh.gbdev.io), database gbdev/database, entry chagas12_dont-cross-the-bridge.
+The game file is unchanged.
+
+This game has no formal license. Chagas12, oykdon93 released it free of charge, and all rights stay with them.
+It is shared here with credit and will be removed if its maker asks.
