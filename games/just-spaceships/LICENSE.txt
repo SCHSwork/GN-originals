@@ -1,0 +1,2 @@
+No formal license file. Just Spaceships! was put online free to play, with its source code public, by Ondrej Zara (ondras) (https://github.com/ondras/just-spaceships).
+All rights stay with its maker. Removed on request.

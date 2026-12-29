@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Billiards</title>
+    <style>
+      @font-face {
+        font-family: Exo;
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: swap;
+        src: url("fonts/exo-latin-400-normal.woff2") format("woff2");
+      }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/aiminputs.css" />
+    <link rel="stylesheet" href="css/powerinput.css" />
+    <link rel="stylesheet" href="css/notification.css" />
+    <link rel="stylesheet" href="css/tray.css" />
+    <link rel="stylesheet" href="css/chat.css" />
+    <link rel="stylesheet" href="css/lobby.css" />
+    <link rel="stylesheet" href="css/menu.css" />
+    <link rel="stylesheet" href="css/wood.css" />
+  </head>
+
+  <body>
+    <div id="gn-menu">
+      <h1>Billiards</h1>
+      <div class="gn-grid"></div>
+      <p>Aim with the left and right arrow keys or by dragging on the table (hold Shift or Ctrl for fine aim). Up and down set the power, or use the slider. Space or Hit takes the shot. Click the cue ball picture to add spin.</p>
+      <p>Billiards by tailuge, GPL-3.0</p>
+    </div>
+    <style>
+      #gn-menu{position:fixed;inset:0;z-index:9999;background:#0b1f17;color:#eee;font-family:Exo,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:16px;box-sizing:border-box}
+      #gn-menu h1{margin:0;font-size:40px;font-weight:600}
+      #gn-menu p{max-width:640px;margin:0;font-size:14px;line-height:1.5;color:#b9cdc3}
+      .gn-grid{display:grid;grid-template-columns:repeat(3,200px);gap:10px}
+      .gn-grid button{font:600 17px Exo,sans-serif;padding:14px 8px;border-radius:8px;border:1px solid #3f7a5f;background:#17543c;color:#fff;cursor:pointer}
+      .gn-grid button small{display:block;font-weight:400;font-size:12px;color:#bfe3d1;margin-top:3px}
+      .view3d{flex:none!important;height:calc(100vh - 28px)}
+      #panel{position:absolute;left:0;bottom:0}
+      .gn-grid button:hover,.gn-grid button:focus-visible{background:#1f7a55;outline:2px solid #8fe0b8}
+    </style>
+    <script>
+    // GN 2.0's game picker for tailuge's billiards (the game reads its settings from GN_QUERY; nothing is sent online)
+    (function(){
+      window.GN_QUERY="";
+      window.gnRestart=function(){ try{ parent.gnRestartCurrentGame(); }catch(e){ location.reload(); } };
+      var scripts=["three_core.js", "three_module.js", "three_examples.js", "messaging.js", "index.js"];
+      [["9-ball vs computer","Take turns with a bot","?ruletype=nineball&bot=ClawBreak"],["8-ball vs computer","Solids or stripes","?ruletype=eightball&bot=ClawBreak"],["Snooker vs computer","6 reds","?ruletype=snooker&reds=6&bot=ClawBreak"],["8-ball practice","Clear the table","?ruletype=eightball"],["9-ball practice","Balls in order, 1 to 9","?ruletype=nineball&practice=true"],["Snooker practice","15 reds, full table","?ruletype=snooker&reds=15"],["3-cushion","Three rails, then score","?ruletype=threecushion"]].forEach(function(m){
+        var b=document.createElement("button"); b.textContent=m[0]; var t=document.createElement("small"); t.textContent=m[1]; b.appendChild(t);
+        b.onclick=function(){ window.GN_QUERY=m[2]; document.getElementById("gn-menu").remove(); var i=0; (function next(){ if(i>=scripts.length) return; var s=document.createElement("script"); s.src=scripts[i++]; s.onload=next; document.head.appendChild(s); })(); };
+        document.querySelector(".gn-grid").appendChild(b);
+      });
+    })();
+    </script>
+    <main>
+      <div id="viewP1" class="view3d">
+        <div id="snookerScoreOverlay">
+          <div id="snookerScore" aria-live="polite">
+            <div id="breakScore" class="breakScore"></div>
+          </div>
+        </div>
+        <div id="notificationOverlay">
+          <div id="notification" aria-live="assertive" role="alert"></div>
+        </div>
+        <div id="botDebugOverlay">
+          <header>
+            <span id="botDebugToggle" class="bot-debug-emoji">🦞</span>
+            <div>
+              <button
+                id="botDebugClear"
+                type="button"
+                aria-label="Clear debug log"
+              >
+                Clear
+              </button>
+            </div>
+          </header>
+          <pre id="botDebugLog" aria-live="polite"></pre>
+        </div>
+        <div class="chatarea">
+          <div
+            id="chatoutput"
+            class="chatoutput"
+            role="log"
+            aria-live="polite"
+          ></div>
+        </div>
+        <dialog
+          id="inputTextDiv"
+          contenteditable="false"
+          aria-label="Chat input"
+        >
+          <div id="inputTextDivInner">
+            <input
+              id="inputText"
+              type="text"
+              placeholder="Enter text here..."
+              maxlength="64"
+              autofocus
+              autocomplete="off"
+              aria-label="Chat message input"
+            />
+            <div
+              id="chatEmojiList"
+              role="group"
+              aria-label="Emoji messages"
+            ></div>
+            <button id="inputSend" type="button" aria-label="Send chat message">
+              ➤
+            </button>
+            <button
+              id="toggleChatMode"
+              type="button"
+              aria-label="Switch to emoji mode"
+            >
+              <span class="chat-text-mode-icon">👾</span>
+              <span class="chat-emoji-mode-icon">⌨️</span>
+            </button>
+            <button id="inputClose" type="button" aria-label="Close chat input">
+              ✖
+            </button>
+          </div>
+        </dialog>
+      </div>
+      <div id="panel" class="panel wood-texture">
+        <div class="aimControlColumn">
+          <div class="aimingArea">
+            <button
+              class="hitButton timeout-btn"
+              id="cueHit"
+              type="button"
+              aria-label="Hit cue ball"
+            >
+              hit
+            </button>
+          </div>
+          <div id="tiltSliderContainer" class="tiltSliderContainer" hidden>
+            <angle-input
+              id="cueTilt"
+              role="slider"
+              aria-label="tilt angle"
+              aria-valuemin="0"
+              aria-valuemax="72"
+              aria-valuenow="0"
+            ></angle-input>
+          </div>
+          <template id="angle-input-template">
+            <div class="area" id="area">
+              <div class="ball"></div>
+              <div class="rotator" id="rot">
+                <div class="stick">
+                  <div class="tip"></div>
+                  <div class="ferrule"></div>
+                  <div class="shaft"></div>
+                  <div class="butt"></div>
+                </div>
+              </div>
+            </div>
+          </template>
+          <div id="ballContainerWrapper" class="ballContainerWrapper">
+            <button
+              id="openElevation"
+              type="button"
+              class="openElevation"
+              aria-label="Cue elevation"
+              aria-controls="tiltSliderContainer"
+              aria-expanded="false"
+            >
+              +
+            </button>
+            <div id="ballContainer" class="ballContainer">
+              <div id="objectBall" class="objectBall"></div>
+              <div id="cueBall" class="cueBall">
+                <div id="cueTip" class="cueTip"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="powerSliderContainer" class="powerSliderContainer">
+          <div class="power-track"></div>
+          <input
+            class="powerSlider"
+            type="range"
+            min="0"
+            max="1"
+            step="0.01"
+            value="0.65"
+            id="cuePower"
+            aria-label="power slider"
+          />
+          <span id="powerPercent" class="powerPercent">65%</span>
+        </div>
+        <div class="outerMenu">
+          <details id="menuDropdown" class="menuDropdown">
+            <summary
+              class="menuButton half-height"
+              title="menu"
+              id="menu"
+              aria-label="Menu"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#000"
+                stroke-width="2"
+              >
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </summary>
+            <div id="menuItems" class="menuItems">
+              <button
+                class="menuButton half-height"
+                title="comment"
+                id="comment"
+                type="button"
+                aria-label="Comment"
+                hidden
+              >
+                🗨
+              </button>
+              <button
+                class="menuButton half-height"
+                title="diagram"
+                id="diagram"
+                type="button"
+                aria-label="Diagram"
+                hidden
+              >
+                📸
+              </button>
+              <button
+                class="menuButton half-height"
+                title="fullscreen"
+                id="fullscreen"
+                type="button"
+                aria-label="Fullscreen"
+              >
+                ⛶
+              </button>
+              <button
+                class="menuButton half-height"
+                title="fast forward"
+                id="ffwd"
+                type="button"
+                aria-label="Fast forward"
+                hidden
+              >
+                ⏩︎
+              </button>
+              <button
+                class="menuButton half-height"
+                title="share"
+                id="share"
+                type="button"
+                aria-label="Share replay link"
+                hidden
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="18" cy="5" r="3"></circle>
+                  <circle cx="6" cy="12" r="3"></circle>
+                  <circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+              </button>
+              <button
+                class="menuButton half-height"
+                title="concede"
+                id="concede"
+                type="button"
+                aria-label="Concede"
+                hidden
+              >
+                🏳️
+              </button>
+              <button
+                class="menuButton half-height"
+                title="shot analysis"
+                id="analysis"
+                type="button"
+                aria-label="Shot analysis"
+                hidden
+              >
+                🔍
+              </button>
+              <button
+                class="menuButton half-height"
+                title="chromeless (L)"
+                id="chromeless"
+                type="button"
+                aria-label="Toggle chromeless mode"
+              >
+                👁︎
+              </button>
+              <button
+                class="menuButton half-height"
+                title="help
+도움말
+說明"
+                id="help"
+                type="button"
+                aria-label="Help"
+                aria-controls="about-more"
+                aria-expanded="false"
+              >
+                ⓘ
+              </button>
+            </div>
+          </details>
+          <canvas id="minimap" width="252" height="136" hidden>
+            Table minimap
+          </canvas>
+          <button
+            class="menuButton aim"
+            title="view"
+            id="camera"
+            type="button"
+            aria-label="Toggle camera view"
+          >
+            🎥
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="ballTray"
+        class="tray-container"
+        aria-live="polite"
+        role="log"
+        hidden
+      >
+        <div class="nav-btn btn-left" id="trayLeft">❮</div>
+        <div class="ball-tray-list" id="ballTrayList"></div>
+        <div class="nav-btn btn-right" id="trayRight">❯</div>
+      </div>
+      <div id="trayTimer" class="tray-timer" hidden></div>
+      <div class="tray-score-container">
+        <div id="p1Score" class="p1Score"></div>
+        <div id="p2Score" class="p2Score"></div>
+      </div>
+      <div id="lobbyContainer">
+        <div class="challenge-row">
+          <span id="challengePill" class="challenge-pill" hidden>
+            <button
+              id="challengeAccept"
+              type="button"
+              aria-label="Accept challenge"
+            >
+              ✅
+            </button>
+            <button
+              id="challengeDecline"
+              type="button"
+              aria-label="Decline challenge"
+            >
+              ❌
+            </button>
+          </span>
+          <span class="challenge-vs" aria-hidden="true"
+            >⚔<span id="challengeHint" class="challenge-hint"></span
+          ></span>
+        </div>
+        <a
+          href="https://billiards.tailuge.workers.dev/lobby"
+          class="pill"
+          title="Lobby"
+          id="lobbyOverlay"
+          aria-label="Multiplayer Lobby"
+          ><span class="lobby-count"
+            ><span class="lobby-rule" hidden></span
+            ><span class="lobby-name"></span><span class="lobby-icon"></span
+            ><span class="lobby-total"></span></span
+        ></a>
+      </div>
+    </main>
+  </body>
+</html>

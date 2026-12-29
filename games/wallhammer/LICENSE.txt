@@ -1,0 +1,3 @@
+MIT License (declared in package.json of https://github.com/phaserjs/phaser-by-example)
+Copyright (c) Pello Xabier Altadill Izura and Phaser Studio. From the free book "Phaser by Example".
+Music and picture sources are listed in the game's README in that repository.

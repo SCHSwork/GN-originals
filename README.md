@@ -4,11 +4,13 @@ Open-source browser games for [GN 2.0](https://github.com/SCHSwork/math). Every 
 
 GN 2.0 reads `games.json` and shows these games in its **GN Originals** row. They load through jsDelivr, GitHub and githack, like the rest of the site.
 
-## Games (101 hand-picked + 667 js13k + 120 WASM-4 + 854 homebrew + 53 CHIP-8)
+## Games (129 hand-picked + 40 Simon Tatham puzzles + 854 homebrew + 167 crisp-game-lib + 53 CHIP-8 + 667 js13k + 120 WASM-4)
 
 The hundreds of tiny js13k games are listed with their credits in [JS13K-CREDITS.md](JS13K-CREDITS.md). They're in `games/js13k/`, and GN 2.0 shows them under the **js13k (tiny games)** tag.
 
 The WASM-4 games (tiny retro games for the WASM-4 fantasy console) are listed with their credits in [WASM4-CREDITS.md](WASM4-CREDITS.md). They're in `games/wasm4/`, under the **WASM-4** tag.
+
+The crisp-game-lib games (one-button mini games by Kenta Cho, ABA Games) are listed in [CRISP-CREDITS.md](CRISP-CREDITS.md). They're in `games/crisp/`, under the **crisp** tag.
 
 The homebrew console games (Game Boy, Game Boy Advance and NES) are listed in [HOMEBREW-CREDITS.md](HOMEBREW-CREDITS.md). They're in `games/homebrew/`, with one shared emulator.
 
@@ -112,6 +114,35 @@ The CHIP-8 games are listed in [CHIP8-CREDITS.md](CHIP8-CREDITS.md) and live in 
 | Gobot: Third-Person Shooter | [GDQuest](https://www.gdquest.com) | MIT (code), CC BY-NC-SA 4.0 (art) | [gdquest-demos/godot-4-3d-third-person-controller](https://github.com/gdquest-demos/godot-4-3d-third-person-controller/tree/b3bd6e81084f568be8aa44a69a0c2b1e52e806b3) |
 | Squash the Creeps | [Godot Engine contributors](https://godotengine.org) | MIT | [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects/tree/b761b4cd5718a7118f2c95eb55f181d0a5f004f1/3d/squash_the_creeps) |
 | Match 3 (Kenney) | [Kenney](https://kenney.nl) | MIT (code), CC0 (art and sound) | [KenneyNL/Starter-Kit-Match-3](https://github.com/KenneyNL/Starter-Kit-Match-3/tree/4ddb3d2a50cbf247c79cafe9e7884d7d8f99c012) |
+| Racing Game (Poimandres) | [Poimandres (pmndrs) and contributors](https://github.com/pmndrs) | MIT (code), CC0 (art and sound) | [pmndrs/racing-game](https://github.com/pmndrs/racing-game/tree/7816a5d954b75e6ad853ae4e4f0cbbd628072643) |
+| Cuberun | [Adam Karlsten](https://github.com/akarlsten) | MIT | [akarlsten/cuberun](https://github.com/akarlsten/cuberun/tree/b3581ac0fbaa4293c571d8935c11cb454b29be03) |
+| Space Pirates | [Babylon.js team](https://github.com/BabylonJS) | Apache-2.0 | [BabylonJS/SpacePirates](https://github.com/BabylonJS/SpacePirates/tree/8abceefbda9176be192e74ceb7030f5bd31d7ea5) |
+| Tux Racer | [0x00eb (ebbejan), based on Extreme Tux Racer](https://github.com/ebbejan) | GPL-2.0 | [ebbejan/tux-racer-js](https://github.com/ebbejan/tux-racer-js/tree/8d2a6aea698db0a199ca39f3f4d754a134105bc8) |
+| Billiards | [tailuge](https://github.com/tailuge) | GPL-3.0 | [tailuge/billiards](https://github.com/tailuge/billiards/tree/586b5b0e7c2187d2e5b33e79b20f1220ab1df749) |
+| 3D City | [lo-th, based on micropolisJS by Graeme McCutcheon](https://github.com/lo-th) | GPL-3.0 | [lo-th/3d.city](https://github.com/lo-th/3d.city/tree/60fc6de2451ac6cf4df211a7cdae6c55c97e73c7) |
+| Open TD | [Lorgan3](https://github.com/Lorgan3) | GPL-3.0 (art credits in credits.json) | [Lorgan3/open-td](https://github.com/Lorgan3/open-td/tree/96733e05374c5ef7b4ded020b99a4b41eace73bb) |
+| Dino 3D | [Abraham Tugalov (Priler)](https://github.com/Priler) | GPL-3.0 | [Priler/dino3d](https://github.com/Priler/dino3d/tree/5b0a0903d0f5c1cd7c4a7dd325d06b175a0b3d3b) |
+| Neverball | [Robert Kooima and the Neverball team](https://github.com/Neverball) | GPL-2.0-or-later | [Neverball/neverball](https://github.com/Neverball/neverball/tree/536cdb20174099701dc0431b4c179148712343ee) |
+| Evolve | [Demagorddon (pmotschmann)](https://github.com/pmotschmann) | MPL-2.0 | [pmotschmann/Evolve](https://github.com/pmotschmann/Evolve/tree/3436358dcd03d9f9e071d51ea071e0a78c0322e4) |
+| PROXX | [Google Chrome Labs](https://github.com/GoogleChromeLabs) | Apache-2.0 | [GoogleChromeLabs/proxx](https://github.com/GoogleChromeLabs/proxx/tree/c6c155898886a7eb01f960816a16a93a4a5c2c63) |
+| Outpost Assault | [Quiver](https://github.com/quiver-dev) | MIT (code), CC BY 4.0 (art and sound) | [quiver-dev/tower-defense-godot4](https://github.com/quiver-dev/tower-defense-godot4/tree/1cbd622116dbf5acc0f284f57ece22970338afe8) |
+| Player Versus Player | [KesieV](https://github.com/kesiev) | GPL-3.0 (code), MIT (engine) | [kesiev/pvp](https://github.com/kesiev/pvp/tree/81413aef4c50532e11241bc1261a66424b88b4bc) |
+| Dead Valley | [Doug McInnes](https://github.com/dmcinnes) | CC BY-NC 4.0 | [dmcinnes/dead-valley](https://github.com/dmcinnes/dead-valley/tree/c5afca62acee8fa9b1a96215633810de5eb899ba) |
+| Just Spaceships | [Ondrej Zara](https://github.com/ondras) | Free to play, source public (no formal license) | [ondras/just-spaceships](https://github.com/ondras/just-spaceships/tree/a644ffd9ef9456d51457dca5014da2111a135b87) |
+| Hexahedral | [Matthew Miner](https://github.com/mminer) | MIT | [mminer/hexahedral](https://github.com/mminer/hexahedral/tree/a2641001e13afe15ca8488be7d739203471fee77) |
+| The Cube | [Boris Sehovac](https://github.com/bsehovac) | ISC | [bsehovac/the-cube](https://github.com/bsehovac/the-cube/tree/1d6bbca733ce89a88ac084a8ec87a8ba1c5f976d) |
+| Heroine Dusk | [Clint Bellanger](https://github.com/clintbellanger) | GPL-3.0 (code), CC BY-SA 3.0 (art), CC BY 3.0 (music by Yubatake) | [clintbellanger/heroine-dusk](https://github.com/clintbellanger/heroine-dusk/tree/2a1f01deff724212a7843e363f9c656fd0b13430) |
+| Hauberk | [Bob Nystrom](https://github.com/munificent) | MIT | [munificent/hauberk](https://github.com/munificent/hauberk/tree/ab616ec7eba5645bb68df83a3119541d78f6676d) |
+| Hexa Battle | [Giacomo Tagliabue](https://github.com/itajaja) | MIT | [itajaja/hb](https://github.com/itajaja/hb/tree/1f1b35df3e27fb01a2c77bf7cb7bd3f087b9f59a) |
+| Space Company | [sparticle999](https://github.com/sparticle999) | MIT | [sparticle999/SpaceCompany](https://github.com/sparticle999/SpaceCompany/tree/da4881e465a3a713ff0ccf26efc7c30aad905a87) |
+| Mah Jong Solitaire | [ffalt](https://github.com/ffalt) | MIT | [ffalt/mah](https://github.com/ffalt/mah/tree/2802267640f1c90f82b277a5c1fe092af19ab544) |
+| TinyDefence 2 | [Milchreis](https://github.com/Milchreis) | GPL-3.0 | [Milchreis/tinydefence2](https://github.com/Milchreis/tinydefence2/tree/9bcdf06a58bc0143fd4c0766a5a00759893a0115) |
+| Harvester | [GDQuest](https://github.com/gdquest-demos) | MIT (code), CC BY-NC-SA 4.0 (art) | [gdquest-demos/godot-2d-space-game](https://github.com/gdquest-demos/godot-2d-space-game/tree/661a101d9e4d35f42bca883fb4434986806cabe0) |
+| Starshake | [Pello Xabier Altadill (Phaser by Example)](https://github.com/pxai) | MIT | [phaserjs/phaser-by-example](https://github.com/phaserjs/phaser-by-example/tree/main/starshake) |
+| WallHammer | [Pello Xabier Altadill (Phaser by Example)](https://github.com/pxai) | MIT | [phaserjs/phaser-by-example](https://github.com/phaserjs/phaser-by-example/tree/main/wallhammer) |
+| Mars (Phaser) | [Pello Xabier Altadill (Phaser by Example)](https://github.com/pxai) | MIT | [phaserjs/phaser-by-example](https://github.com/phaserjs/phaser-by-example/tree/main/mars) |
+| PushPull | [Pello Xabier Altadill (Phaser by Example)](https://github.com/pxai) | MIT | [phaserjs/phaser-by-example](https://github.com/phaserjs/phaser-by-example/tree/main/pushpull) |
+| Simon Tatham's Puzzles (40 games: Black Box, Bridges, Cube, Dominosa, Fifteen, Filling, Flip, Flood, Galaxies, Guess, Inertia, Keen, Light Up, Loopy, Magnets, Map, Mines, Mosaic, Net, Netslide, Palisade, Pattern, Pearl, Pegs, Range, Rectangles, Same Game, Signpost, Singles, Sixteen, Slant, Solo, Tents, Towers, Tracks, Twiddle, Undead, Unequal, Unruly, Untangle) | [Simon Tatham and contributors](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/) | MIT | [Portable Puzzle Collection](https://www.chiark.greenend.org.uk/~sgtatham/puzzles/) (web build 20261229.0cc7c85) |
 
 Each game's folder keeps its original license file. The "Original source" link points to the exact version that was copied.
 
@@ -133,24 +164,34 @@ The games are unchanged, except for small fixes so they work inside GN 2.0:
 - Unused files are left out (build tools, packaged downloads, `node_modules`, design files).
 - The raylib games' pages are renamed to `index.html`, and their debug output box is hidden with one added style rule.
 - The 3D Godot games (in `games/godot/`) are exported for the web with Godot 4.6.2 (single-threaded, so no special server headers are needed), using `tools/godot_web_export_presets.cfg`. They share one copy of each engine version, stored gzipped in `games/_godot/<version>/` to stay under jsDelivr's 20 MB file limit; a small script added to each `index.html` (`tools/godot_web_post.py`) unpacks it in the browser.
+- Racing Game (Poimandres), Cuberun, Space Pirates, Tux Racer, Billiards, Open TD, PROXX, The Cube, Hexahedral, Mars (Phaser) and Evolve are built from their source with their own build scripts, with relative paths. The 3D ones load the Draco decoder and fonts from their own folder.
+- Online services were taken out: Racing Game's Supabase leaderboard (times are kept on the device), Billiards' lobby, usage counter and score uploads, Open TD's Firebase Analytics, Google Analytics in PROXX, Evolve, Dead Valley and Space Company, Space Company's Kongregate script, Space Pirates' Adobe Typekit, and the online modes of Player Versus Player and Just Spaceships (split screen and bots still work).
+- Racing Game limits its animation step, so the car and camera stay stable on slow computers.
+- Tux Racer has a course menu in `index.html` (the original picks a course from the page address), and Billiards has a game picker.
+- Neverball's data file is in two parts (`neverball.data.part0`, `.part1`) that `index.html` joins; only the Easy, Medium and Hard sets and 7 balls are offered as add-ons. The Octocat ball isn't.
+- Open TD's soundtrack and font have no open license, so they are left out (Silkscreen, OFL, replaces the font). Dino 3D's background music is left out for the same reason, and its page text is in English. 3D City leaves out helicopter sounds and spare color tables.
+- Outpost Assault and Harvester are Godot packs made with `--export-pack` (Godot 4.7.1 and 4.6.2) that use the shared engines in `games/_godot/`.
+- The crisp-game-lib games share one local copy of their engine (`games/crisp/_engine/`), which also keeps the high score on the device. Simon Tatham's puzzles are his own web builds with a shorter page around them.
 - WASM-4 carts are bundled, unchanged, with the WASM-4 web player into one `index.html` (`w4 bundle`).
 
 ## Licenses to keep in mind
 
 Most of these games use MIT, BSD, MPL, GPL or public-domain licenses, which allow sharing as long as the license and credit stay with the game.
 
-Four games are **non-commercial only**:
+These games are **non-commercial only**:
 - Captain Rogers (CC BY-NC 4.0)
 - Monster Wants Candy (CC BY-NC 4.0)
 - Untrusted (CC BY-NC-SA 3.0)
 - Infectors (CC BY-NC-SA 4.0)
 - Gobot: Third-Person Shooter (art is CC BY-NC-SA 4.0)
+- Dead Valley (CC BY-NC 4.0)
+- Harvester (art is CC BY-NC-SA 4.0)
 
 Five js13k games are also CC BY-NC-SA; JS13K-CREDITS.md lists their licenses. All WASM-4 games are CC BY-NC-SA 4.0 (see WASM4-CREDITS.md).
 
 These games are fine on GN 2.0 because it is free and doesn't earn money (the only ads are inside html5games.com partner games, which GN 2.0 doesn't get paid for). If the site ever earns money from ads or charges money, remove them.
 
-Games under share-alike or GPL licenses (Candy Box 2, Swap, Starship Sorades, Hextris, Clumsy Bird, Space Huggers, Bounce Back, Trimps, Onslaught Arena, Turkey Cooking Simulator, Lost Beneath the Surface, Untrusted and Infectors) must stay under those same licenses. Keep their license files with them.
+Games under share-alike or GPL licenses (Tux Racer, Billiards, 3D City, Open TD, Dino 3D, Neverball, Player Versus Player, Heroine Dusk, TinyDefence 2, Candy Box 2, Swap, Starship Sorades, Hextris, Clumsy Bird, Space Huggers, Bounce Back, Trimps, Onslaught Arena, Turkey Cooking Simulator, Lost Beneath the Surface, Untrusted and Infectors) must stay under those same licenses. Keep their license files with them.
 
 ## Free games that aren't open source
 
@@ -160,6 +201,7 @@ These are free games their makers put online to play for free, copied here becau
 |---|---|---|
 | No Humanity | [SweatyChair](https://sweatytian.itch.io) | [sweatytian.itch.io/no-humanity](https://sweatytian.itch.io/no-humanity) (Unity 5 web version). Its 24 MB code file is stored gzipped (`Release/newgrounds.js.gz`) to stay under jsDelivr's 20 MB limit and unpacked by `index.html`; itch.io's own script was removed. |
 | Candy Box! | [aniwey](https://github.com/candybox2) | [candybox2/candybox](https://github.com/candybox2/candybox/tree/955eaaa3454b438874c0932f70cff22ec813d922). No license file, but made free to play online by its creator. |
+| Just Spaceships | [Ondrej Zara](https://github.com/ondras) | [ondras/just-spaceships](https://github.com/ondras/just-spaceships/tree/a644ffd9ef9456d51457dca5014da2111a135b87). No license file, but its source is public and its creator put it online free to play. |
 | Kittens Game | [bloodrizer (Nuclear Unicorn)](https://kittensgame.com) | [kitten-science/kittensgame](https://github.com/kitten-science/kittensgame/tree/30231f6b3fed3d47c2a7b16297efc54f43334419). Its WET PAWS license (`license.txt`) allows hosting it as long as the game keeps all its links, not for money. Google Analytics was removed from `index.html`. |
 | Henry Stickmin: Infiltrating the Airship | [PuffballsUnited](https://www.puffballsunited.com) | Flash game, copied from [Spaghettiboi67/flash-games](https://github.com/Spaghettiboi67/flash-games) and played with Ruffle. It's 29.8 MB, so it's stored in two pieces (`.part0`, `.part1`) that `index.html` joins. |
 | Poly Track | [Kodub](https://www.kodub.com) | [kodub.com/apps/polytrack](https://www.kodub.com/apps/polytrack), version 0.6.3. Kodub's own web files, unchanged; `index.html` only turns on the game's built-in `polytrackModConfiguration.unblocked` setting so it runs off kodub.com (the game then shows its own "unofficial version" note with a link to the official game). Leaderboards, Track of the Week and multiplayer use Kodub's servers. GN 2.0 shows it in place of the library's older 0.5.2 Poly Track (game 123). |

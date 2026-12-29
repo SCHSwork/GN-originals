@@ -1,0 +1,2 @@
+ISC License (declared in package.json of https://github.com/bsehovac/the-cube)
+The Cube by Boris Sehovac.

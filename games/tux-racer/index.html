@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tux Racer</title>
+  <link rel="stylesheet" crossorigin href="./assets/index-dvBV4zTe.css">
+<style>
+#gn-menu{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:Verdana,sans-serif;color:#fff;text-align:center;background:#1d4f86 url("assets/splash.webp") center/cover;overflow:auto;padding:16px;box-sizing:border-box}
+#gn-menu::before{content:"";position:absolute;inset:0;background:rgba(10,30,60,.62)}
+#gn-menu>*{position:relative}
+#gn-menu[hidden]{display:none}
+#gn-menu h1{margin:0;font-size:34px;text-shadow:0 2px 4px #000}
+#gn-menu p{margin:0;font-size:14px}
+#gn-courses{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;max-width:900px;width:100%}
+#gn-menu button{font:600 14px Verdana,sans-serif;color:#0b2540;background:#e9f4ff;border:2px solid #9cc9f2;border-radius:8px;padding:9px 8px;cursor:pointer}
+#gn-menu button:hover,#gn-menu button:focus-visible{background:#ffe066;border-color:#fff;outline:none}
+#gn-menu button small{display:block;font-weight:400;font-size:11px;margin-top:3px}
+#gn-menu button.on{background:#ffd43b}
+#gn-row{display:flex;gap:8px;justify-content:center}
+</style>
+</head>
+<body>
+<div id="game">
+  <canvas id="game-canvas"></canvas>
+
+  <div id="game-time-wrapper" class="hud-text">
+    <img src="assets/hud/time.webp" class="hud-icon" />
+    <span id="game-time-minutes">00</span>:<span id="game-time-seconds"
+  >00</span
+  ><span id="game-time-deciseconds">00</span>
+  </div>
+
+  <div id="game-points-wrapper" class="hud-text">
+    <span id="game-points">000</span>
+    <img src="assets/hud/herring.webp" class="hud-icon" />
+  </div>
+
+  <div id="game-speed-wrapper">
+    <canvas id="game-speed-canvas"></canvas>
+    <span id="game-speed-text" class="hud-text">000</span>
+  </div>
+
+  <canvas id="game-touch-stick-canvas"></canvas>
+</div>
+
+<div id="loading-screen">
+  <div id="loading-screen-content">
+    <img id="loading-screen-image" src="assets/splash.webp">
+    <p class="hud-text">LOADING...</p>
+  </div>
+</div>
+
+<div id="gn-menu" hidden>
+  <h1 id="gn-title">Tux Racer</h1>
+  <p id="gn-note">Slide down the mountain, grab herring, beat your best time.</p>
+  <div id="gn-row"></div>
+  <div id="gn-courses"></div>
+  <p>Arrow keys or WASD: steer, paddle, brake. Hold space or E to jump. R: restart. Esc: course list.</p>
+</div>
+<script>
+// GN 2.0's course menu for TuxRacer.js (the game itself only picks a course from the page address)
+(function(){
+  var C="bunny-hill frozen-river challenge-one chinese-wall downhill-fear explore-mountains frozen-lakes hippo-run holy-grail in-search-of-vodka milos-castle path-of-daggers penguins-cant-fly quiet-river secret-valleys this-means-something tux-at-home twisty-slope wild-mountains bumpy-ride".split(" ");
+  var K="tuxracer-gn", st={best:{},env:"sunny"}, $=function(i){return document.getElementById(i)};
+  try{ st=Object.assign(st,JSON.parse(localStorage.getItem(K)||"{}")); }catch(e){}
+  var save=function(){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} };
+  var label=function(k){ return k.split("-").map(function(w){return w.charAt(0).toUpperCase()+w.slice(1)}).join(" ").replace("Cant","Can't").replace("Milos","Milo's"); };
+  var time=function(ms){ var s=ms/1000; return Math.floor(s/60)+":"+("0"+(s%60).toFixed(2)).slice(-5); };
+  function restart(){ save(); try{ parent.gnRestartCurrentGame(); }catch(e){ location.reload(); } }
+  function start(k){ st.last=k; st.go=""; save(); $("gn-menu").hidden=true; $("loading-screen").style.display="";
+    window.GN_QUERY="?course="+k+"&environment="+st.env;
+    var s=document.createElement("script"); s.type="module"; s.crossOrigin="anonymous"; s.src="assets/index-fDGdhDDS.js"; document.body.appendChild(s); }
+  window.gnRaceAgain=function(){ st.go=st.last; restart(); };
+  window.gnRaceOver=function(ms){ st.result=ms; if(ms>0){ var b=st.best[st.last]; st.isBest=!b||ms<b; if(st.isBest) st.best[st.last]=ms; } restart(); };
+  $("loading-screen").style.display="none";
+  if(st.go&&C.indexOf(st.go)>=0){ start(st.go); return; }
+  if(st.result>0&&st.last){ $("gn-title").textContent=label(st.last)+": "+time(st.result); $("gn-note").textContent=st.isBest?"New best time!":"Your best is "+time(st.best[st.last])+"."; }
+  st.result=0; save();
+  function row(){ var r=$("gn-row"); r.textContent=""; [["sunny","Sunny"],["cloudy","Cloudy"],["night","Night"]].forEach(function(e){ var b=document.createElement("button"); b.textContent=e[1]; if(st.env===e[0]) b.className="on"; b.onclick=function(){ st.env=e[0]; save(); row(); }; r.appendChild(b); }); }
+  row();
+  C.forEach(function(k){ var b=document.createElement("button"); b.textContent=label(k); var m=document.createElement("small"); m.textContent=st.best[k]?"Best "+time(st.best[k]):"No time yet"; b.appendChild(m); b.onclick=function(){ b.blur(); start(k); }; $("gn-courses").appendChild(b); });
+  $("gn-menu").hidden=false;
+})();
+</script>
+
+</body>
+</html>

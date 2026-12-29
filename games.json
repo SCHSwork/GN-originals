@@ -28074,5 +28074,3819 @@
   "licenseFile": "games/homebrew/zipline-zapper/LICENSE.txt",
   "source": "https://3dsage.itch.io/zipline-zapper",
   "description": "A fan-made Game Boy Advance shooter game by 3DSage."
+ },
+ {
+  "id": 101000,
+  "name": "Racing Game (Poimandres)",
+  "author": "Poimandres (pmndrs) and contributors",
+  "authorLink": "https://github.com/pmndrs",
+  "path": "games/racing-game/index.html",
+  "cover": "covers/racing-game.png",
+  "special": [
+   "racing",
+   "3d"
+  ],
+  "license": "MIT (code), CC0 (art and sound)",
+  "licenseFile": "games/racing-game/LICENSE.md",
+  "source": "https://github.com/pmndrs/racing-game",
+  "sourceCommit": "7816a5d954b75e6ad853ae4e4f0cbbd628072643",
+  "description": "Drive a boost-powered buggy around a 3D desert track and beat your best time."
+ },
+ {
+  "id": 101001,
+  "name": "Cuberun",
+  "author": "Adam Karlsten",
+  "authorLink": "https://github.com/akarlsten",
+  "path": "games/cuberun/index.html",
+  "cover": "covers/cuberun.png",
+  "special": [
+   "arcade",
+   "3d"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/cuberun/LICENSE",
+  "source": "https://github.com/akarlsten/cuberun",
+  "sourceCommit": "b3581ac0fbaa4293c571d8935c11cb454b29be03",
+  "description": "Weave a spaceship through neon cubes that come faster and faster."
+ },
+ {
+  "id": 101002,
+  "name": "Space Pirates",
+  "author": "Babylon.js team",
+  "authorLink": "https://github.com/BabylonJS",
+  "path": "games/space-pirates/index.html",
+  "cover": "covers/space-pirates.png",
+  "special": [
+   "shooter",
+   "3d"
+  ],
+  "license": "Apache-2.0",
+  "licenseFile": "games/space-pirates/LICENSE.md",
+  "source": "https://github.com/BabylonJS/SpacePirates",
+  "sourceCommit": "8abceefbda9176be192e74ceb7030f5bd31d7ea5",
+  "description": "3D space dogfights: take down pirate ships with guns, missiles and shields."
+ },
+ {
+  "id": 101003,
+  "name": "Tux Racer",
+  "author": "0x00eb (ebbejan), based on Extreme Tux Racer",
+  "authorLink": "https://github.com/ebbejan",
+  "path": "games/tux-racer/index.html",
+  "cover": "covers/tux-racer.png",
+  "special": [
+   "racing",
+   "3d"
+  ],
+  "license": "GPL-2.0",
+  "licenseFile": "games/tux-racer/LICENSE",
+  "source": "https://github.com/ebbejan/tux-racer-js",
+  "sourceCommit": "8d2a6aea698db0a199ca39f3f4d754a134105bc8",
+  "description": "Slide a penguin down 20 icy mountains, grab herring and beat your best times."
+ },
+ {
+  "id": 101004,
+  "name": "Billiards",
+  "author": "tailuge",
+  "authorLink": "https://github.com/tailuge",
+  "path": "games/billiards/index.html",
+  "cover": "covers/billiards.png",
+  "special": [
+   "sports",
+   "3d"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/billiards/LICENSE",
+  "source": "https://github.com/tailuge/billiards",
+  "sourceCommit": "586b5b0e7c2187d2e5b33e79b20f1220ab1df749",
+  "description": "Realistic 3D pool and snooker: 8-ball, 9-ball, snooker and 3-cushion, alone or against a bot."
+ },
+ {
+  "id": 101005,
+  "name": "3D City",
+  "author": "lo-th, based on micropolisJS by Graeme McCutcheon",
+  "authorLink": "https://github.com/lo-th",
+  "path": "games/3d-city/index.html",
+  "cover": "covers/3d-city.png",
+  "special": [
+   "strategy",
+   "3d"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/3d-city/COPYING",
+  "source": "https://github.com/lo-th/3d.city",
+  "sourceCommit": "60fc6de2451ac6cf4df211a7cdae6c55c97e73c7",
+  "description": "Zone, power and tax your own 3D city, and keep the people happy."
+ },
+ {
+  "id": 101006,
+  "name": "Open TD",
+  "author": "Lorgan3",
+  "authorLink": "https://github.com/Lorgan3",
+  "path": "games/open-td/index.html",
+  "cover": "covers/open-td.png",
+  "special": [
+   "strategy"
+  ],
+  "license": "GPL-3.0 (art credits in credits.json)",
+  "licenseFile": "games/open-td/LICENSE",
+  "source": "https://github.com/Lorgan3/open-td",
+  "sourceCommit": "96733e05374c5ef7b4ded020b99a4b41eace73bb",
+  "description": "Tower defense on a map that keeps growing: power your towers, scout and hold the base."
+ },
+ {
+  "id": 101007,
+  "name": "Dino 3D",
+  "author": "Abraham Tugalov (Priler)",
+  "authorLink": "https://github.com/Priler",
+  "path": "games/dino-3d/index.html",
+  "cover": "covers/dino-3d.png",
+  "special": [
+   "arcade",
+   "3d"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/dino-3d/LICENSE",
+  "source": "https://github.com/Priler/dino3d",
+  "sourceCommit": "5b0a0903d0f5c1cd7c4a7dd325d06b175a0b3d3b",
+  "description": "The offline dinosaur run in 3D: jump cacti, duck birds, survive day and night."
+ },
+ {
+  "id": 101008,
+  "name": "Neverball",
+  "author": "Robert Kooima and the Neverball team",
+  "authorLink": "https://github.com/Neverball",
+  "path": "games/neverball/index.html",
+  "cover": "covers/neverball.png",
+  "special": [
+   "puzzle",
+   "3d"
+  ],
+  "license": "GPL-2.0-or-later",
+  "licenseFile": "games/neverball/LICENSE.md",
+  "source": "https://github.com/Neverball/neverball",
+  "sourceCommit": "536cdb20174099701dc0431b4c179148712343ee",
+  "description": "Tilt the floor to roll the ball through 3D courses and grab the coins before time runs out."
+ },
+ {
+  "id": 101011,
+  "name": "Evolve",
+  "author": "Demagorddon (pmotschmann)",
+  "authorLink": "https://github.com/pmotschmann",
+  "path": "games/evolve/index.html",
+  "cover": "covers/evolve.png",
+  "special": [
+   "idle",
+   "strategy"
+  ],
+  "license": "MPL-2.0",
+  "licenseFile": "games/evolve/LICENSE",
+  "source": "https://github.com/pmotschmann/Evolve",
+  "sourceCommit": "3436358dcd03d9f9e071d51ea071e0a78c0322e4",
+  "description": "Grow from a single cell to a space-faring civilization in a huge incremental game."
+ },
+ {
+  "id": 101012,
+  "name": "PROXX",
+  "author": "Google Chrome Labs",
+  "authorLink": "https://github.com/GoogleChromeLabs",
+  "path": "games/proxx/index.html",
+  "cover": "covers/proxx.png",
+  "special": [
+   "puzzle"
+  ],
+  "license": "Apache-2.0",
+  "licenseFile": "games/proxx/LICENSE",
+  "source": "https://github.com/GoogleChromeLabs/proxx",
+  "sourceCommit": "c6c155898886a7eb01f960816a16a93a4a5c2c63",
+  "description": "Minesweeper in space: clear the grid without hitting a black hole."
+ },
+ {
+  "id": 105000,
+  "name": "Accel B",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/accelb/index.html",
+  "cover": "covers/crisp/accelb.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/accelb",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to fire, hold to speed up."
+ },
+ {
+  "id": 105001,
+  "name": "Aerial Bar",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/aerialbar/index.html",
+  "cover": "covers/crisp/aerialbar.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/aerialbar",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump, hold to fly."
+ },
+ {
+  "id": 105002,
+  "name": "Ant Lion",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/antlion/index.html",
+  "cover": "covers/crisp/antlion.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/antlion",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to walk."
+ },
+ {
+  "id": 105003,
+  "name": "Arcfire",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/arcfire/index.html",
+  "cover": "covers/crisp/arcfire.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/arcfire",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to set the arc, let go to fire."
+ },
+ {
+  "id": 105004,
+  "name": "Balance",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/balance/index.html",
+  "cover": "covers/crisp/balance.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/balance",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105005,
+  "name": "Balloon",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/balloon/index.html",
+  "cover": "covers/crisp/balloon.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/balloon",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: slide the mouse to blow wind."
+ },
+ {
+  "id": 105006,
+  "name": "Balls Bombs",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/ballsbombs/index.html",
+  "cover": "covers/crisp/ballsbombs.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/ballsbombs",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to walk."
+ },
+ {
+  "id": 105007,
+  "name": "Ball Tour",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/balltour/index.html",
+  "cover": "covers/crisp/balltour.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/balltour",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to move forward."
+ },
+ {
+  "id": 105008,
+  "name": "Bamboo",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/bamboo/index.html",
+  "cover": "covers/crisp/bamboo.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/bamboo",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn, hold to pass through."
+ },
+ {
+  "id": 105009,
+  "name": "Baroll",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/baroll/index.html",
+  "cover": "covers/crisp/baroll.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/baroll",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump, hold to slow down."
+ },
+ {
+  "id": 105010,
+  "name": "B Blast",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/bblast/index.html",
+  "cover": "covers/crisp/bblast.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/bblast",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to pick an area, let go to erase balls."
+ },
+ {
+  "id": 105011,
+  "name": "B Cannon",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/bcannon/index.html",
+  "cover": "covers/crisp/bcannon.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/bcannon",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn, hold to fire."
+ },
+ {
+  "id": 105012,
+  "name": "B Math",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/bmath/index.html",
+  "cover": "covers/crisp/bmath.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/bmath",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to answer."
+ },
+ {
+  "id": 105013,
+  "name": "Boarding",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/boarding/index.html",
+  "cover": "covers/crisp/boarding.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/boarding",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to let people board."
+ },
+ {
+  "id": 105014,
+  "name": "Bomb Up",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/bombup/index.html",
+  "cover": "covers/crisp/bombup.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/bombup",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to throw a bomb, tap again to blast."
+ },
+ {
+  "id": 105015,
+  "name": "Bottop",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/bottop/index.html",
+  "cover": "covers/crisp/bottop.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/bottop",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump, hold to fly."
+ },
+ {
+  "id": 105016,
+  "name": "Breed C",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/breedc/index.html",
+  "cover": "covers/crisp/breedc.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/breedc",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to erase four or more linked blocks."
+ },
+ {
+  "id": 105017,
+  "name": "Bs Fish",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/bsfish/index.html",
+  "cover": "covers/crisp/bsfish.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/bsfish",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to speed up."
+ },
+ {
+  "id": 105018,
+  "name": "B Walls",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/bwalls/index.html",
+  "cover": "covers/crisp/bwalls.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/bwalls",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to shoot."
+ },
+ {
+  "id": 105019,
+  "name": "Card Q",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/cardq/index.html",
+  "cover": "covers/crisp/cardq.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/cardq",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to pull out a card."
+ },
+ {
+  "id": 105020,
+  "name": "Cast N",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/castn/index.html",
+  "cover": "covers/crisp/castn.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/castn",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to select power, let go to cast, tap to pull."
+ },
+ {
+  "id": 105021,
+  "name": "Catapult",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/catapult/index.html",
+  "cover": "covers/crisp/catapult.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/catapult",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to throw."
+ },
+ {
+  "id": 105022,
+  "name": "Cate P",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/catep/index.html",
+  "cover": "covers/crisp/catep.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/catep",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn and shoot."
+ },
+ {
+  "id": 105023,
+  "name": "Charge Beam",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/chargebeam/index.html",
+  "cover": "covers/crisp/chargebeam.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/chargebeam",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to shoot, hold to charge, let go to fire."
+ },
+ {
+  "id": 105024,
+  "name": "Circle W",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/circlew/index.html",
+  "cover": "covers/crisp/circlew.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/circlew",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to grow your circle."
+ },
+ {
+  "id": 105025,
+  "name": "C Nodes",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/cnodes/index.html",
+  "cover": "covers/crisp/cnodes.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/cnodes",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to cut the net."
+ },
+ {
+  "id": 105026,
+  "name": "Color Roll",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/colorroll/index.html",
+  "cover": "covers/crisp/colorroll.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/colorroll",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to shoot."
+ },
+ {
+  "id": 105027,
+  "name": "Count",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/count/index.html",
+  "cover": "covers/crisp/count.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/count",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to stop the counter."
+ },
+ {
+  "id": 105028,
+  "name": "Counter B",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/counterb/index.html",
+  "cover": "covers/crisp/counterb.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/counterb",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to fire your beam."
+ },
+ {
+  "id": 105029,
+  "name": "Cross Line",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/crossline/index.html",
+  "cover": "covers/crisp/crossline.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/crossline",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to connect the line."
+ },
+ {
+  "id": 105030,
+  "name": "C Tower",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/ctower/index.html",
+  "cover": "covers/crisp/ctower.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/ctower",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to climb."
+ },
+ {
+  "id": 105031,
+  "name": "Cywall",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/cywall/index.html",
+  "cover": "covers/crisp/cywall.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/cywall",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to move."
+ },
+ {
+  "id": 105032,
+  "name": "Dark Cave",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/darkcave/index.html",
+  "cover": "covers/crisp/darkcave.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/darkcave",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105033,
+  "name": "Descent S",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/descents/index.html",
+  "cover": "covers/crisp/descents.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/descents",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to thrust up."
+ },
+ {
+  "id": 105034,
+  "name": "D Fight",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/dfight/index.html",
+  "cover": "covers/crisp/dfight.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/dfight",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105035,
+  "name": "DIGI10",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/digi10/index.html",
+  "cover": "covers/crisp/digi10.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/digi10",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick number arcade game: press 1 to 9 to add a number."
+ },
+ {
+  "id": 105036,
+  "name": "Divarr",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/divarr/index.html",
+  "cover": "covers/crisp/divarr.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/divarr",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to fire, tap again to split the shot."
+ },
+ {
+  "id": 105037,
+  "name": "D Laser",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/dlaser/index.html",
+  "cover": "covers/crisp/dlaser.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/dlaser",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn, hold to stop."
+ },
+ {
+  "id": 105038,
+  "name": "D Missile",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/dmissile/index.html",
+  "cover": "covers/crisp/dmissile.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/dmissile",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to launch, hold to turn."
+ },
+ {
+  "id": 105039,
+  "name": "Doshin",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/doshin/index.html",
+  "cover": "covers/crisp/doshin.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/doshin",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to press."
+ },
+ {
+  "id": 105040,
+  "name": "D Pistols",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/dpistols/index.html",
+  "cover": "covers/crisp/dpistols.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/dpistols",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn and fire, hold for crossfire."
+ },
+ {
+  "id": 105041,
+  "name": "Earock",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/earock/index.html",
+  "cover": "covers/crisp/earock.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/earock",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to thrust, tap to turn."
+ },
+ {
+  "id": 105042,
+  "name": "Embattled",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/embattled/index.html",
+  "cover": "covers/crisp/embattled.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/embattled",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn, hold to defend."
+ },
+ {
+  "id": 105043,
+  "name": "Find A Star",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/findastar/index.html",
+  "cover": "covers/crisp/findastar.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/findastar",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to open."
+ },
+ {
+  "id": 105044,
+  "name": "Flipbomb",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/flipbomb/index.html",
+  "cover": "covers/crisp/flipbomb.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/flipbomb",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to flip."
+ },
+ {
+  "id": 105045,
+  "name": "Flip O",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/flipo/index.html",
+  "cover": "covers/crisp/flipo.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/flipo",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to flip the flippers."
+ },
+ {
+  "id": 105046,
+  "name": "Floater",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/floater/index.html",
+  "cover": "covers/crisp/floater.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/floater",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump, hold to fly."
+ },
+ {
+  "id": 105047,
+  "name": "Floors 5",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/floors5/index.html",
+  "cover": "covers/crisp/floors5.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/floors5",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump and double jump, hold to fly."
+ },
+ {
+  "id": 105048,
+  "name": "Foosan",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/foosan/index.html",
+  "cover": "covers/crisp/foosan.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/foosan",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump, hold to fly."
+ },
+ {
+  "id": 105049,
+  "name": "Forfour",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/forfour/index.html",
+  "cover": "covers/crisp/forfour.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/forfour",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to roll."
+ },
+ {
+  "id": 105050,
+  "name": "From Two Sides",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/fromtwosides/index.html",
+  "cover": "covers/crisp/fromtwosides.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/fromtwosides",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105051,
+  "name": "Froooog",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/froooog/index.html",
+  "cover": "covers/crisp/froooog.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/froooog",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to bend, let go to jump."
+ },
+ {
+  "id": 105052,
+  "name": "Future Wake",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/futurewake/index.html",
+  "cover": "covers/crisp/futurewake.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/futurewake",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105053,
+  "name": "Geocent",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/geocent/index.html",
+  "cover": "covers/crisp/geocent.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/geocent",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to speed up and turn."
+ },
+ {
+  "id": 105054,
+  "name": "Gloop",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/gloop/index.html",
+  "cover": "covers/crisp/gloop.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/gloop",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105055,
+  "name": "Golfme",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/golfme/index.html",
+  "cover": "covers/crisp/golfme.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/golfme",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to change angle, let go to jump."
+ },
+ {
+  "id": 105056,
+  "name": "G Press",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/gpress/index.html",
+  "cover": "covers/crisp/gpress.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/gpress",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to press."
+ },
+ {
+  "id": 105057,
+  "name": "Graveler",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/graveler/index.html",
+  "cover": "covers/crisp/graveler.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/graveler",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to reverse gravity."
+ },
+ {
+  "id": 105058,
+  "name": "Grenadier",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/grenadier/index.html",
+  "cover": "covers/crisp/grenadier.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/grenadier",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to climb out, hold to throw."
+ },
+ {
+  "id": 105059,
+  "name": "Growth",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/growth/index.html",
+  "cover": "covers/crisp/growth.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/growth",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to grow."
+ },
+ {
+  "id": 105060,
+  "name": "G Tail",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/gtail/index.html",
+  "cover": "covers/crisp/gtail.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/gtail",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105061,
+  "name": "Hexmin",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/hexmin/index.html",
+  "cover": "covers/crisp/hexmin.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/hexmin",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to roll."
+ },
+ {
+  "id": 105062,
+  "name": "Hit Blow Up",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/hitblowup/index.html",
+  "cover": "covers/crisp/hitblowup.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/hitblowup",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to pick a color."
+ },
+ {
+  "id": 105063,
+  "name": "Holes",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/holes/index.html",
+  "cover": "covers/crisp/holes.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/holes",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to change the holes."
+ },
+ {
+  "id": 105064,
+  "name": "Hopping P",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/hoppingp/index.html",
+  "cover": "covers/crisp/hoppingp.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/hoppingp",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn."
+ },
+ {
+  "id": 105065,
+  "name": "Hyper Laser",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/hyperlaser/index.html",
+  "cover": "covers/crisp/hyperlaser.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/hyperlaser",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to fire the laser."
+ },
+ {
+  "id": 105066,
+  "name": "Inf Range",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/infrange/index.html",
+  "cover": "covers/crisp/infrange.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/infrange",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn 90 degrees, hold to turn slowly."
+ },
+ {
+  "id": 105067,
+  "name": "Interspace",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/interspace/index.html",
+  "cover": "covers/crisp/interspace.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/interspace",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105068,
+  "name": "In Tow",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/intow/index.html",
+  "cover": "covers/crisp/intow.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/intow",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump, again and again."
+ },
+ {
+  "id": 105069,
+  "name": "I Slash",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/islash/index.html",
+  "cover": "covers/crisp/islash.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/islash",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to slash."
+ },
+ {
+  "id": 105070,
+  "name": "Jujump",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/jujump/index.html",
+  "cover": "covers/crisp/jujump.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/jujump",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: press to jump."
+ },
+ {
+  "id": 105071,
+  "name": "Jump On",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/jumpon/index.html",
+  "cover": "covers/crisp/jumpon.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/jumpon",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump."
+ },
+ {
+  "id": 105072,
+  "name": "Kite",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/kite/index.html",
+  "cover": "covers/crisp/kite.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/kite",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to blow wind."
+ },
+ {
+  "id": 105073,
+  "name": "Ladder Drop",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/ladderdrop/index.html",
+  "cover": "covers/crisp/ladderdrop.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/ladderdrop",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to drop."
+ },
+ {
+  "id": 105074,
+  "name": "Laser Fortress",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/laserfortress/index.html",
+  "cover": "covers/crisp/laserfortress.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/laserfortress",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to fire the laser."
+ },
+ {
+  "id": 105075,
+  "name": "Lie Down",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/liedown/index.html",
+  "cover": "covers/crisp/liedown.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/liedown",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to lie down."
+ },
+ {
+  "id": 105076,
+  "name": "Lift Up",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/liftup/index.html",
+  "cover": "covers/crisp/liftup.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/liftup",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to go up fast."
+ },
+ {
+  "id": 105077,
+  "name": "Light Dark",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/lightdark/index.html",
+  "cover": "covers/crisp/lightdark.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/lightdark",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump, hold to fly."
+ },
+ {
+  "id": 105078,
+  "name": "Line B",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/lineb/index.html",
+  "cover": "covers/crisp/lineb.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/lineb",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to grow."
+ },
+ {
+  "id": 105079,
+  "name": "Lland",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/lland/index.html",
+  "cover": "covers/crisp/lland.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/lland",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to thrust up."
+ },
+ {
+  "id": 105080,
+  "name": "L Rain",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/lrain/index.html",
+  "cover": "covers/crisp/lrain.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/lrain",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105081,
+  "name": "Make Maze",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/makemaze/index.html",
+  "cover": "covers/crisp/makemaze.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/makemaze",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: click or drag to add and remove walls."
+ },
+ {
+  "id": 105082,
+  "name": "M Field",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/mfield/index.html",
+  "cover": "covers/crisp/mfield.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/mfield",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump and double jump, hold to speed up."
+ },
+ {
+  "id": 105083,
+  "name": "Mirror Floor",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/mirrorfloor/index.html",
+  "cover": "covers/crisp/mirrorfloor.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/mirrorfloor",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump, hold to speed up."
+ },
+ {
+  "id": 105084,
+  "name": "M Jamming",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/mjamming/index.html",
+  "cover": "covers/crisp/mjamming.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/mjamming",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to widen your range, let go to jam."
+ },
+ {
+  "id": 105085,
+  "name": "Mole N",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/molen/index.html",
+  "cover": "covers/crisp/molen.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/molen",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to whack a number."
+ },
+ {
+  "id": 105086,
+  "name": "Monjum",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/monjum/index.html",
+  "cover": "covers/crisp/monjum.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/monjum",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to back up, let go to jump."
+ },
+ {
+  "id": 105087,
+  "name": "Mortar",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/mortar/index.html",
+  "cover": "covers/crisp/mortar.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/mortar",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to adjust distance, let go to fire."
+ },
+ {
+  "id": 105088,
+  "name": "M Rider",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/mrider/index.html",
+  "cover": "covers/crisp/mrider.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/mrider",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to go up."
+ },
+ {
+  "id": 105089,
+  "name": "Not Turn",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/notturn/index.html",
+  "cover": "covers/crisp/notturn.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/notturn",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to turn and speed up."
+ },
+ {
+  "id": 105090,
+  "name": "Ns Climb",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/nsclimb/index.html",
+  "cover": "covers/crisp/nsclimb.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/nsclimb",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to reverse."
+ },
+ {
+  "id": 105091,
+  "name": "Number Ball",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/numberball/index.html",
+  "cover": "covers/crisp/numberball.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/numberball",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to set angle, let go to hit a shot."
+ },
+ {
+  "id": 105092,
+  "name": "Number Line",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/numberline/index.html",
+  "cover": "covers/crisp/numberline.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/numberline",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to add up the numbers."
+ },
+ {
+  "id": 105093,
+  "name": "Orbit Man",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/orbitman/index.html",
+  "cover": "covers/crisp/orbitman.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/orbitman",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to launch."
+ },
+ {
+  "id": 105094,
+  "name": "Pairs Drop",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/pairsdrop/index.html",
+  "cover": "covers/crisp/pairsdrop.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/pairsdrop",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to open."
+ },
+ {
+  "id": 105095,
+  "name": "Parking",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/parking/index.html",
+  "cover": "covers/crisp/parking.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/parking",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to turn right."
+ },
+ {
+  "id": 105096,
+  "name": "P Fit",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/pfit/index.html",
+  "cover": "covers/crisp/pfit.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/pfit",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105097,
+  "name": "Photon Line",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/photonline/index.html",
+  "cover": "covers/crisp/photonline.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/photonline",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn, hold to flick."
+ },
+ {
+  "id": 105098,
+  "name": "Pileup",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/pileup/index.html",
+  "cover": "covers/crisp/pileup.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/pileup",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105099,
+  "name": "Pillars 3D",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/pillars3d/index.html",
+  "cover": "covers/crisp/pillars3d.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/pillars3d",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105100,
+  "name": "Pin Climb",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/pinclimb/index.html",
+  "cover": "covers/crisp/pinclimb.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/pinclimb",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to stretch."
+ },
+ {
+  "id": 105101,
+  "name": "Pizza Arrow",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/pizzaarrow/index.html",
+  "cover": "covers/crisp/pizzaarrow.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/pizzaarrow",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to pull, let go to shoot."
+ },
+ {
+  "id": 105102,
+  "name": "Portal J",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/portalj/index.html",
+  "cover": "covers/crisp/portalj.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/portalj",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump through portals."
+ },
+ {
+  "id": 105103,
+  "name": "Press M",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/pressm/index.html",
+  "cover": "covers/crisp/pressm.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/pressm",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105104,
+  "name": "Pump Press",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/pumppress/index.html",
+  "cover": "covers/crisp/pumppress.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/pumppress",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to shoot, hold to speed up."
+ },
+ {
+  "id": 105105,
+  "name": "Raid",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/raid/index.html",
+  "cover": "covers/crisp/raid.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/raid",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to speed up, let go to drop a bomb."
+ },
+ {
+  "id": 105106,
+  "name": "Rebirth",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/rebirth/index.html",
+  "cover": "covers/crisp/rebirth.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/rebirth",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump and land."
+ },
+ {
+  "id": 105107,
+  "name": "Refbals",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/refbals/index.html",
+  "cover": "covers/crisp/refbals.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/refbals",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to speed up."
+ },
+ {
+  "id": 105108,
+  "name": "Reflector",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/reflector/index.html",
+  "cover": "covers/crisp/reflector.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/reflector",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn, hold to power up the reflector."
+ },
+ {
+  "id": 105109,
+  "name": "Regene",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/regene/index.html",
+  "cover": "covers/crisp/regene.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/regene",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: slide the mouse to erase walls."
+ },
+ {
+  "id": 105110,
+  "name": "Revolve A",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/revolvea/index.html",
+  "cover": "covers/crisp/revolvea.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/revolvea",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to go forward."
+ },
+ {
+  "id": 105111,
+  "name": "Rolfrg",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/rolfrg/index.html",
+  "cover": "covers/crisp/rolfrg.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/rolfrg",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: press to turn."
+ },
+ {
+  "id": 105112,
+  "name": "Rollnrope",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/rollnrope/index.html",
+  "cover": "covers/crisp/rollnrope.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/rollnrope",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump and run."
+ },
+ {
+  "id": 105113,
+  "name": "Roll S",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/rolls/index.html",
+  "cover": "covers/crisp/rolls.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/rolls",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to change angle, hold to fire."
+ },
+ {
+  "id": 105114,
+  "name": "Rps",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/rps/index.html",
+  "cover": "covers/crisp/rps.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/rps",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to move right and switch between rock, paper and scissors."
+ },
+ {
+  "id": 105115,
+  "name": "R Ring",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/rring/index.html",
+  "cover": "covers/crisp/rring.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/rring",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105116,
+  "name": "R Wheel",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/rwheel/index.html",
+  "cover": "covers/crisp/rwheel.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/rwheel",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump, again and again."
+ },
+ {
+  "id": 105117,
+  "name": "Scaffold",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/scaffold/index.html",
+  "cover": "covers/crisp/scaffold.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/scaffold",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to change the angle, hold to build."
+ },
+ {
+  "id": 105118,
+  "name": "Scrambird",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/scrambird/index.html",
+  "cover": "covers/crisp/scrambird.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/scrambird",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to fly and shoot."
+ },
+ {
+  "id": 105119,
+  "name": "Screen",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/screen/index.html",
+  "cover": "covers/crisp/screen.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/screen",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to fire."
+ },
+ {
+  "id": 105120,
+  "name": "Shiny",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/shiny/index.html",
+  "cover": "covers/crisp/shiny.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/shiny",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to make it rain."
+ },
+ {
+  "id": 105121,
+  "name": "Sight On",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/sighton/index.html",
+  "cover": "covers/crisp/sighton.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/sighton",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to fire."
+ },
+ {
+  "id": 105122,
+  "name": "Sky Floor",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/skyfloor/index.html",
+  "cover": "covers/crisp/skyfloor.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/skyfloor",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105123,
+  "name": "Slalom",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/slalom/index.html",
+  "cover": "covers/crisp/slalom.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/slalom",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to turn."
+ },
+ {
+  "id": 105124,
+  "name": "S Lanes",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/slanes/index.html",
+  "cover": "covers/crisp/slanes.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/slanes",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to shoot and move forward."
+ },
+ {
+  "id": 105125,
+  "name": "Slashes",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/slashes/index.html",
+  "cover": "covers/crisp/slashes.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/slashes",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn."
+ },
+ {
+  "id": 105126,
+  "name": "Smily Angry",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/smilyangry/index.html",
+  "cover": "covers/crisp/smilyangry.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/smilyangry",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn."
+ },
+ {
+  "id": 105127,
+  "name": "Smoke G",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/smokeg/index.html",
+  "cover": "covers/crisp/smokeg.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/smokeg",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to drop smoke."
+ },
+ {
+  "id": 105128,
+  "name": "Snake 1",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/snake1/index.html",
+  "cover": "covers/crisp/snake1.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/snake1",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn."
+ },
+ {
+  "id": 105129,
+  "name": "Snaky",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/snaky/index.html",
+  "cover": "covers/crisp/snaky.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/snaky",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to go up."
+ },
+ {
+  "id": 105130,
+  "name": "Spearain",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/spearain/index.html",
+  "cover": "covers/crisp/spearain.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/spearain",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to slow down."
+ },
+ {
+  "id": 105131,
+  "name": "Square Bar",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/squarebar/index.html",
+  "cover": "covers/crisp/squarebar.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/squarebar",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to grow."
+ },
+ {
+  "id": 105132,
+  "name": "S Shake",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/sshake/index.html",
+  "cover": "covers/crisp/sshake.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/sshake",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to shake."
+ },
+ {
+  "id": 105133,
+  "name": "Sub Jump",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/subjump/index.html",
+  "cover": "covers/crisp/subjump.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/subjump",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to go up and speed up."
+ },
+ {
+  "id": 105134,
+  "name": "Sum Ten",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/sumten/index.html",
+  "cover": "covers/crisp/sumten.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/sumten",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to move forward."
+ },
+ {
+  "id": 105135,
+  "name": "Survivor",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/survivor/index.html",
+  "cover": "covers/crisp/survivor.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/survivor",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump."
+ },
+ {
+  "id": 105136,
+  "name": "Swingby",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/swingby/index.html",
+  "cover": "covers/crisp/swingby.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/swingby",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to turn right."
+ },
+ {
+  "id": 105137,
+  "name": "Tape J",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/tapej/index.html",
+  "cover": "covers/crisp/tapej.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/tapej",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to pull, let go to release."
+ },
+ {
+  "id": 105138,
+  "name": "Tappump",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/tappump/index.html",
+  "cover": "covers/crisp/tappump.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/tappump",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump, hold to pump."
+ },
+ {
+  "id": 105139,
+  "name": "Tarutobi",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/tarutobi/index.html",
+  "cover": "covers/crisp/tarutobi.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/tarutobi",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: move with the mouse."
+ },
+ {
+  "id": 105140,
+  "name": "Teeter",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/teeter/index.html",
+  "cover": "covers/crisp/teeter.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/teeter",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to change angle."
+ },
+ {
+  "id": 105141,
+  "name": "T Hanoi",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/thanoi/index.html",
+  "cover": "covers/crisp/thanoi.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/thanoi",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to take or place a disk, hold to shorten the rod."
+ },
+ {
+  "id": 105142,
+  "name": "Throw M",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/throwm/index.html",
+  "cover": "covers/crisp/throwm.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/throwm",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to set angle, let go to shoot."
+ },
+ {
+  "id": 105143,
+  "name": "Thrust Lr",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/thrustlr/index.html",
+  "cover": "covers/crisp/thrustlr.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/thrustlr",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: slide the mouse to thrust."
+ },
+ {
+  "id": 105144,
+  "name": "Thunder",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/thunder/index.html",
+  "cover": "covers/crisp/thunder.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/thunder",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn."
+ },
+ {
+  "id": 105145,
+  "name": "Tilted",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/tilted/index.html",
+  "cover": "covers/crisp/tilted.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/tilted",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump and turn."
+ },
+ {
+  "id": 105146,
+  "name": "T Lanes",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/tlanes/index.html",
+  "cover": "covers/crisp/tlanes.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/tlanes",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to change direction."
+ },
+ {
+  "id": 105147,
+  "name": "T Laser",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/tlaser/index.html",
+  "cover": "covers/crisp/tlaser.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/tlaser",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick mouse arcade game: slide the mouse to aim."
+ },
+ {
+  "id": 105148,
+  "name": "Totoge",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/totoge/index.html",
+  "cover": "covers/crisp/totoge.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/totoge",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump."
+ },
+ {
+  "id": 105149,
+  "name": "T Punch",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/tpunch/index.html",
+  "cover": "covers/crisp/tpunch.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/tpunch",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to punch, hold to roll."
+ },
+ {
+  "id": 105150,
+  "name": "Tr Beam",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/trbeam/index.html",
+  "cover": "covers/crisp/trbeam.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/trbeam",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to use the tractor beam."
+ },
+ {
+  "id": 105151,
+  "name": "Tt Fence",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/ttfence/index.html",
+  "cover": "covers/crisp/ttfence.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/ttfence",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to place."
+ },
+ {
+  "id": 105152,
+  "name": "Turbulent",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/turbulent/index.html",
+  "cover": "covers/crisp/turbulent.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/turbulent",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump."
+ },
+ {
+  "id": 105153,
+  "name": "Twhols",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/twhols/index.html",
+  "cover": "covers/crisp/twhols.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/twhols",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: press to turn."
+ },
+ {
+  "id": 105154,
+  "name": "Twin P",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/twinp/index.html",
+  "cover": "covers/crisp/twinp.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/twinp",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to stretch, let go to pin."
+ },
+ {
+  "id": 105155,
+  "name": "Two Faced",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/twofaced/index.html",
+  "cover": "covers/crisp/twofaced.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/twofaced",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn, hold to go forward."
+ },
+ {
+  "id": 105156,
+  "name": "Two Lane",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/twolane/index.html",
+  "cover": "covers/crisp/twolane.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/twolane",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to change lane, hold to accel."
+ },
+ {
+  "id": 105157,
+  "name": "Ud Cave",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/udcave/index.html",
+  "cover": "covers/crisp/udcave.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/udcave",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to go right."
+ },
+ {
+  "id": 105158,
+  "name": "Unctrl",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/unctrl/index.html",
+  "cover": "covers/crisp/unctrl.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/unctrl",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to fire, hold to go up."
+ },
+ {
+  "id": 105159,
+  "name": "Up Down Press",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/updownpress/index.html",
+  "cover": "covers/crisp/updownpress.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/updownpress",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to jump, hold to speed up."
+ },
+ {
+  "id": 105160,
+  "name": "Up Shot",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/upshot/index.html",
+  "cover": "covers/crisp/upshot.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/upshot",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to stop and shoot, let go to run."
+ },
+ {
+  "id": 105161,
+  "name": "V Bomb",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/vbomb/index.html",
+  "cover": "covers/crisp/vbomb.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/vbomb",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn."
+ },
+ {
+  "id": 105162,
+  "name": "Vh Walls",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/vhwalls/index.html",
+  "cover": "covers/crisp/vhwalls.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/vhwalls",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to place wall."
+ },
+ {
+  "id": 105163,
+  "name": "Wiper",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/wiper/index.html",
+  "cover": "covers/crisp/wiper.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/wiper",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to swing."
+ },
+ {
+  "id": 105164,
+  "name": "Zartan",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/zartan/index.html",
+  "cover": "covers/crisp/zartan.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/zartan",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to grab the rope."
+ },
+ {
+  "id": 105165,
+  "name": "Zone B",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/zoneb/index.html",
+  "cover": "covers/crisp/zoneb.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/zoneb",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: tap to turn, hold to shoot."
+ },
+ {
+  "id": 105166,
+  "name": "Zoom Io",
+  "author": "ABA Games (Kenta Cho)",
+  "authorLink": "https://github.com/abagames",
+  "path": "games/crisp/zoomio/index.html",
+  "cover": "covers/crisp/zoomio.png",
+  "special": [
+   "crisp"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/crisp/LICENSE.txt",
+  "source": "https://github.com/abagames/crisp-game-lib-games/tree/main/docs/zoomio",
+  "sourceCommit": "cfb39d2f988feb5918eb83697145b5a35adabf58",
+  "description": "Quick one-button arcade game: hold to zoom in and go forward."
+ },
+ {
+  "id": 101009,
+  "name": "Outpost Assault",
+  "author": "Quiver",
+  "authorLink": "https://github.com/quiver-dev",
+  "path": "games/godot/outpost-assault/index.html",
+  "cover": "covers/outpost-assault.png",
+  "special": [
+   "strategy"
+  ],
+  "license": "MIT (code), CC BY 4.0 (art and sound)",
+  "licenseFile": "games/godot/outpost-assault/LICENSE.txt",
+  "source": "https://github.com/quiver-dev/tower-defense-godot4",
+  "sourceCommit": "1cbd622116dbf5acc0f284f57ece22970338afe8",
+  "description": "Build gun, cannon and missile towers to stop waves of soldiers and tanks from reaching your base."
+ },
+ {
+  "id": 101013,
+  "name": "Player Versus Player",
+  "author": "KesieV",
+  "authorLink": "https://github.com/kesiev",
+  "path": "games/player-versus-player/index.html",
+  "cover": "covers/player-versus-player.png",
+  "special": [
+   "shooter",
+   "3d",
+   "multi"
+  ],
+  "license": "GPL-3.0 (code), MIT (engine)",
+  "licenseFile": "games/player-versus-player/COPYING",
+  "source": "https://github.com/kesiev/pvp",
+  "sourceCommit": "81413aef4c50532e11241bc1261a66424b88b4bc",
+  "description": "A retro 3D arena shooter with split screen for up to 4 players, or bots."
+ },
+ {
+  "id": 101014,
+  "name": "Dead Valley",
+  "author": "Doug McInnes",
+  "authorLink": "https://github.com/dmcinnes",
+  "path": "games/dead-valley/index.html",
+  "cover": "covers/dead-valley.png",
+  "special": [
+   "shooter",
+   "survival"
+  ],
+  "license": "CC BY-NC 4.0",
+  "licenseFile": "games/dead-valley/LICENSE.txt",
+  "source": "https://github.com/dmcinnes/dead-valley",
+  "sourceCommit": "c5afca62acee8fa9b1a96215633810de5eb899ba",
+  "description": "Drive, shoot and scavenge your way out of a valley full of zombies."
+ },
+ {
+  "id": 101015,
+  "name": "Just Spaceships",
+  "author": "Ondrej Zara",
+  "authorLink": "https://github.com/ondras",
+  "path": "games/just-spaceships/index.html",
+  "cover": "covers/just-spaceships.png",
+  "special": [
+   "shooter"
+  ],
+  "license": "Free to play, source public (no formal license)",
+  "licenseFile": "games/just-spaceships/LICENSE.txt",
+  "source": "https://github.com/ondras/just-spaceships",
+  "sourceCommit": "a644ffd9ef9456d51457dca5014da2111a135b87",
+  "description": "Team space battles against computer pilots with lasers, mines and huge ships."
+ },
+ {
+  "id": 101016,
+  "name": "Hexahedral",
+  "author": "Matthew Miner",
+  "authorLink": "https://github.com/mminer",
+  "path": "games/hexahedral/index.html",
+  "cover": "covers/hexahedral.png",
+  "special": [
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/hexahedral/LICENSE",
+  "source": "https://github.com/mminer/hexahedral",
+  "sourceCommit": "a2641001e13afe15ca8488be7d739203471fee77",
+  "description": "Push down every block in the fewest moves by walking a cube across them."
+ },
+ {
+  "id": 101017,
+  "name": "The Cube",
+  "author": "Boris Sehovac",
+  "authorLink": "https://github.com/bsehovac",
+  "path": "games/the-cube/index.html",
+  "cover": "covers/the-cube.png",
+  "special": [
+   "puzzle",
+   "3d"
+  ],
+  "license": "ISC",
+  "licenseFile": "games/the-cube/LICENSE.txt",
+  "source": "https://github.com/bsehovac/the-cube",
+  "sourceCommit": "1d6bbca733ce89a88ac084a8ec87a8ba1c5f976d",
+  "description": "A smooth 3D twisty cube with a timer, best times and other sizes to try."
+ },
+ {
+  "id": 101018,
+  "name": "Heroine Dusk",
+  "author": "Clint Bellanger",
+  "authorLink": "https://github.com/clintbellanger",
+  "path": "games/heroine-dusk/index.html",
+  "cover": "covers/heroine-dusk.png",
+  "special": [
+   "rpg"
+  ],
+  "license": "GPL-3.0 (code), CC BY-SA 3.0 (art), CC BY 3.0 (music by Yubatake)",
+  "licenseFile": "games/heroine-dusk/README.md",
+  "source": "https://github.com/clintbellanger/heroine-dusk",
+  "sourceCommit": "2a1f01deff724212a7843e363f9c656fd0b13430",
+  "description": "A first-person retro dungeon crawl: fight, find spells and bring back the sun."
+ },
+ {
+  "id": 101019,
+  "name": "Hauberk",
+  "author": "Bob Nystrom",
+  "authorLink": "https://github.com/munificent",
+  "path": "games/hauberk/index.html",
+  "cover": "covers/hauberk.png",
+  "special": [
+   "rpg"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/hauberk/COPYRIGHT",
+  "source": "https://github.com/munificent/hauberk",
+  "sourceCommit": "ab616ec7eba5645bb68df83a3119541d78f6676d",
+  "description": "A deep roguelike: pick a hero, dive into random dungeons and bring home loot."
+ },
+ {
+  "id": 101020,
+  "name": "Hexa Battle",
+  "author": "Giacomo Tagliabue",
+  "authorLink": "https://github.com/itajaja",
+  "path": "games/hexa-battle/index.html",
+  "cover": "covers/hexa-battle.png",
+  "special": [
+   "rpg",
+   "strategy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/hexa-battle/LICENSE",
+  "source": "https://github.com/itajaja/hb",
+  "sourceCommit": "1f1b35df3e27fb01a2c77bf7cb7bd3f087b9f59a",
+  "description": "A hex-grid dungeon crawler where every step is a turn."
+ },
+ {
+  "id": 101021,
+  "name": "Space Company",
+  "author": "sparticle999",
+  "authorLink": "https://github.com/sparticle999",
+  "path": "games/space-company/index.html",
+  "cover": "covers/space-company.png",
+  "special": [
+   "idle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/space-company/LICENCE.txt",
+  "source": "https://github.com/sparticle999/SpaceCompany",
+  "sourceCommit": "da4881e465a3a713ff0ccf26efc7c30aad905a87",
+  "description": "Mine, research and build rockets to grow a company across the solar system."
+ },
+ {
+  "id": 101022,
+  "name": "Mah Jong Solitaire",
+  "author": "ffalt",
+  "authorLink": "https://github.com/ffalt",
+  "path": "games/mah-jong/index.html",
+  "cover": "covers/mah-jong.png",
+  "special": [
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/mah-jong/LICENSE",
+  "source": "https://github.com/ffalt/mah",
+  "sourceCommit": "2802267640f1c90f82b277a5c1fe092af19ab544",
+  "description": "Clear the tiles in pairs, with loads of layouts, tile sets and backgrounds."
+ },
+ {
+  "id": 101023,
+  "name": "TinyDefence 2",
+  "author": "Milchreis",
+  "authorLink": "https://github.com/Milchreis",
+  "path": "games/tinydefence-2/index.html",
+  "cover": "covers/tinydefence-2.png",
+  "special": [
+   "strategy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/tinydefence-2/LICENSE",
+  "source": "https://github.com/Milchreis/tinydefence2",
+  "sourceCommit": "9bcdf06a58bc0143fd4c0766a5a00759893a0115",
+  "description": "Small, quick tower defense with pixel towers and waves of invaders."
+ },
+ {
+  "id": 101025,
+  "name": "Harvester",
+  "author": "GDQuest",
+  "authorLink": "https://github.com/gdquest-demos",
+  "path": "games/godot/harvester/index.html",
+  "cover": "covers/harvester.png",
+  "special": [
+   "shooter"
+  ],
+  "license": "MIT (code), CC BY-NC-SA 4.0 (art)",
+  "licenseFile": "games/godot/harvester/LICENSE.txt",
+  "source": "https://github.com/gdquest-demos/godot-2d-space-game",
+  "sourceCommit": "661a101d9e4d35f42bca883fb4434986806cabe0",
+  "description": "Mine asteroids for iron, upgrade your ship and fight off pirates."
+ },
+ {
+  "id": 101026,
+  "name": "Starshake",
+  "author": "Pello Xabier Altadill (Phaser by Example)",
+  "authorLink": "https://github.com/pxai",
+  "path": "games/starshake/index.html",
+  "cover": "covers/starshake.png",
+  "special": [
+   "shooter"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/starshake/LICENSE.txt",
+  "source": "https://github.com/phaserjs/phaser-by-example/tree/main/starshake",
+  "sourceCommit": "df1a56d8c7940d8f8642da3b12ad44c58a7863ce",
+  "description": "A fast vertical shoot-em-up: dodge, power up and beat the bosses."
+ },
+ {
+  "id": 101027,
+  "name": "WallHammer",
+  "author": "Pello Xabier Altadill (Phaser by Example)",
+  "authorLink": "https://github.com/pxai",
+  "path": "games/wallhammer/index.html",
+  "cover": "covers/wallhammer.png",
+  "special": [
+   "platformer"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/wallhammer/LICENSE.txt",
+  "source": "https://github.com/phaserjs/phaser-by-example/tree/main/wallhammer",
+  "sourceCommit": "df1a56d8c7940d8f8642da3b12ad44c58a7863ce",
+  "description": "Smash walls with a hammer and build blocks to climb your way out."
+ },
+ {
+  "id": 101028,
+  "name": "Mars (Phaser)",
+  "author": "Pello Xabier Altadill (Phaser by Example)",
+  "authorLink": "https://github.com/pxai",
+  "path": "games/phaser-mars/index.html",
+  "cover": "covers/phaser-mars.png",
+  "special": [
+   "adventure"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/phaser-mars/LICENSE.txt",
+  "source": "https://github.com/phaserjs/phaser-by-example/tree/main/mars",
+  "sourceCommit": "df1a56d8c7940d8f8642da3b12ad44c58a7863ce",
+  "description": "Explore the red surface of Mars on foot in a moody pixel art adventure."
+ },
+ {
+  "id": 101030,
+  "name": "PushPull",
+  "author": "Pello Xabier Altadill (Phaser by Example)",
+  "authorLink": "https://github.com/pxai",
+  "path": "games/push-pull/index.html",
+  "cover": "covers/push-pull.png",
+  "special": [
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/push-pull/LICENSE.txt",
+  "source": "https://github.com/phaserjs/phaser-by-example/tree/main/pushpull",
+  "sourceCommit": "df1a56d8c7940d8f8642da3b12ad44c58a7863ce",
+  "description": "Push and pull the blocks out of the way to slide the red one to the exit."
+ },
+ {
+  "id": 101040,
+  "name": "Black Box",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/blackbox/index.html",
+  "cover": "covers/puzzles/blackbox.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Bounce laser beams off hidden balls to work out where they are."
+ },
+ {
+  "id": 101041,
+  "name": "Bridges",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/bridges/index.html",
+  "cover": "covers/puzzles/bridges.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Link every island with bridges, using each number exactly."
+ },
+ {
+  "id": 101042,
+  "name": "Cube (Puzzle)",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/cube/index.html",
+  "cover": "covers/puzzles/cube.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Roll a cube around and pick up all the blue squares."
+ },
+ {
+  "id": 101043,
+  "name": "Dominosa",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/dominosa/index.html",
+  "cover": "covers/puzzles/dominosa.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Lay a full set of dominoes over the number grid."
+ },
+ {
+  "id": 101044,
+  "name": "Fifteen",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/fifteen/index.html",
+  "cover": "covers/puzzles/fifteen.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "The classic sliding tile puzzle: put 1 to 15 back in order."
+ },
+ {
+  "id": 101045,
+  "name": "Filling",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/filling/index.html",
+  "cover": "covers/puzzles/filling.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Fill the grid so every number sits in a region of that size."
+ },
+ {
+  "id": 101046,
+  "name": "Flip (Puzzle)",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/flip/index.html",
+  "cover": "covers/puzzles/flip.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Flip squares and their neighbors until the whole board is lit."
+ },
+ {
+  "id": 101047,
+  "name": "Flood",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/flood/index.html",
+  "cover": "covers/puzzles/flood.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Flood the board with one color before you run out of moves."
+ },
+ {
+  "id": 101048,
+  "name": "Galaxies",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/galaxies/index.html",
+  "cover": "covers/puzzles/galaxies.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Split the grid into regions that look the same turned around their dot."
+ },
+ {
+  "id": 101049,
+  "name": "Guess (Puzzle)",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/guess/index.html",
+  "cover": "covers/puzzles/guess.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Crack the hidden color code from the feedback pegs."
+ },
+ {
+  "id": 101050,
+  "name": "Inertia",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/inertia/index.html",
+  "cover": "covers/puzzles/inertia.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Slide to collect every gem without hitting a mine."
+ },
+ {
+  "id": 101051,
+  "name": "Keen",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/keen/index.html",
+  "cover": "covers/puzzles/keen.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Fill in the digits so every block makes its sum."
+ },
+ {
+  "id": 101052,
+  "name": "Light Up",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/lightup/index.html",
+  "cover": "covers/puzzles/lightup.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Place bulbs to light every square, with none shining on another."
+ },
+ {
+  "id": 101053,
+  "name": "Loopy",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/loopy/index.html",
+  "cover": "covers/puzzles/loopy.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Draw one closed loop that agrees with all the numbers."
+ },
+ {
+  "id": 101054,
+  "name": "Magnets",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/magnets/index.html",
+  "cover": "covers/puzzles/magnets.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Place magnets to match the plus and minus counts."
+ },
+ {
+  "id": 101055,
+  "name": "Map (Puzzle)",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/map/index.html",
+  "cover": "covers/puzzles/map.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Color the map with four colors so no neighbors match."
+ },
+ {
+  "id": 101056,
+  "name": "Mines",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/mines/index.html",
+  "cover": "covers/puzzles/mines.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Find all the mines without setting one off. Never needs guessing."
+ },
+ {
+  "id": 101057,
+  "name": "Mosaic (Puzzle)",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/mosaic/index.html",
+  "cover": "covers/puzzles/mosaic.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Fill in squares from number clues to reveal the pattern."
+ },
+ {
+  "id": 101058,
+  "name": "Net (Puzzle)",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/net/index.html",
+  "cover": "covers/puzzles/net.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Turn the tiles until the whole network is connected."
+ },
+ {
+  "id": 101059,
+  "name": "Netslide",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/netslide/index.html",
+  "cover": "covers/puzzles/netslide.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Slide rows and columns to reconnect the network."
+ },
+ {
+  "id": 101060,
+  "name": "Palisade",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/palisade/index.html",
+  "cover": "covers/puzzles/palisade.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Divide the grid into equal-sized regions that fit the clues."
+ },
+ {
+  "id": 101061,
+  "name": "Pattern (Puzzle)",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/pattern/index.html",
+  "cover": "covers/puzzles/pattern.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Fill in the grid from the run lengths at the edges."
+ },
+ {
+  "id": 101062,
+  "name": "Pearl",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/pearl/index.html",
+  "cover": "covers/puzzles/pearl.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Draw one loop through every pearl, following the black and white rules."
+ },
+ {
+  "id": 101063,
+  "name": "Pegs",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/pegs/index.html",
+  "cover": "covers/puzzles/pegs.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Jump pegs over each other until only one is left."
+ },
+ {
+  "id": 101064,
+  "name": "Range (Puzzle)",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/range/index.html",
+  "cover": "covers/puzzles/range.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Place black squares so every number can see that many cells."
+ },
+ {
+  "id": 101065,
+  "name": "Rectangles",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/rect/index.html",
+  "cover": "covers/puzzles/rect.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Split the grid into rectangles whose areas match the numbers."
+ },
+ {
+  "id": 101066,
+  "name": "Same Game",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/samegame/index.html",
+  "cover": "covers/puzzles/samegame.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Clear groups of same-colored squares and leave as few as you can."
+ },
+ {
+  "id": 101067,
+  "name": "Signpost",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/signpost/index.html",
+  "cover": "covers/puzzles/signpost.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Follow the arrows to join all the squares into one path."
+ },
+ {
+  "id": 101068,
+  "name": "Singles",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/singles/index.html",
+  "cover": "covers/puzzles/singles.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Black out squares so no number repeats in a row or column."
+ },
+ {
+  "id": 101069,
+  "name": "Sixteen",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/sixteen/index.html",
+  "cover": "covers/puzzles/sixteen.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Slide whole rows and columns to put the tiles in order."
+ },
+ {
+  "id": 101070,
+  "name": "Slant",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/slant/index.html",
+  "cover": "covers/puzzles/slant.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Draw a slanting line in every square with no loops."
+ },
+ {
+  "id": 101071,
+  "name": "Solo (Puzzle)",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/solo/index.html",
+  "cover": "covers/puzzles/solo.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Number placement puzzles in many sizes and variations."
+ },
+ {
+  "id": 101072,
+  "name": "Tents",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/tents/index.html",
+  "cover": "covers/puzzles/tents.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Put a tent next to every tree, with no two tents touching."
+ },
+ {
+  "id": 101073,
+  "name": "Towers",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/towers/index.html",
+  "cover": "covers/puzzles/towers.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Place towers so each clue sees the right number of them."
+ },
+ {
+  "id": 101074,
+  "name": "Tracks",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/tracks/index.html",
+  "cover": "covers/puzzles/tracks.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Lay railway track from A to B through the counted squares."
+ },
+ {
+  "id": 101075,
+  "name": "Twiddle",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/twiddle/index.html",
+  "cover": "covers/puzzles/twiddle.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Rotate blocks of tiles until they are back in order."
+ },
+ {
+  "id": 101076,
+  "name": "Undead",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/undead/index.html",
+  "cover": "covers/puzzles/undead.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Place ghosts, vampires and zombies to match what the mirrors show."
+ },
+ {
+  "id": 101077,
+  "name": "Unequal",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/unequal/index.html",
+  "cover": "covers/puzzles/unequal.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Fill in the digits so all the greater-than signs are right."
+ },
+ {
+  "id": 101078,
+  "name": "Unruly",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/unruly/index.html",
+  "cover": "covers/puzzles/unruly.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Fill the grid with black and white, never three in a row."
+ },
+ {
+  "id": 101079,
+  "name": "Untangle (Puzzle)",
+  "author": "Simon Tatham and contributors",
+  "authorLink": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "path": "games/puzzles/untangle/index.html",
+  "cover": "covers/puzzles/untangle.png",
+  "special": [
+   "tatham",
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/puzzles/LICENCE.txt",
+  "source": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "sourceCommit": "0cc7c85",
+  "description": "Drag the points around until no lines cross."
  }
 ]

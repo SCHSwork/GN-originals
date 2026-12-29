@@ -1,0 +1,56 @@
+package ball-atom
+filename ball-atom-cdc6865802a75741e27a7a051e25cf6a.zip
+size 106740
+name Atom
+shot ball-atom-3839e666a4ba7cd4900dd12ea996a7fc.png
+package ball-earth
+filename ball-earth-d69bbfd337470f80ed1ec0a127c6b8c4.zip
+size 582488
+name Earth
+shot ball-earth-d6270c4e3fe33d8cd2930378304dea55.png
+package ball-lava
+filename ball-lava-c17be51ae30f9572862aa2f12d319a73.zip
+size 470767
+name Lava
+shot ball-lava-29b695b64e2800e18c2ba0a2853bc670.png
+package ball-melon
+filename ball-melon-ab735bc6012c17dfea27188496fdc956.zip
+size 268678
+name Melon
+shot ball-melon-331ac67d23e65c21a1bfb06f9bc606f6.png
+package ball-orange
+filename ball-orange-b1c37620b15776546b7d570b1b5c659d.zip
+size 514930
+name Orange
+shot ball-orange-f94c47e0c022810cfebd5b327aeb9a3f.png
+package ball-saturn
+filename ball-saturn-95ea3b9a5a217544d2e969610a5653a4.zip
+size 138408
+name Saturn
+shot ball-saturn-7ec905fe72e448d19a512fa5d02b18d1.png
+package ball-snowglobe
+filename ball-snowglobe-b86ad1ba668e383470c610a95f9566d5.zip
+size 197219
+name Snowglobe
+shot ball-snowglobe-894e4c61167ced16a145e78388ec3040.png
+package set-easy
+filename set-easy-f160935f965e3b11efc374b6a63e6cbf.zip
+size 3881551
+files set-easy.txt map-easy/easy.sol map-easy/peasy.sol map-easy/coins.sol map-easy/fence.sol map-easy/groundbreak.sol map-easy/goals.sol map-easy/goslow.sol map-easy/slightcurve.sol map-easy/slalom.sol map-easy/lollipop.sol map-easy/bumper.sol map-easy/hole.sol map-easy/speedbumps.sol map-easy/roundlaby.sol map-easy/thwomp2.sol map-easy/easyhalfpipe.sol map-easy/roundcoins.sol map-easy/corners.sol map-easy/greed.sol map-easy/wakka.sol map-easy/maze.sol map-easy/curved.sol map-easy/mover.sol map-easy/bumps.sol map-easy/mazebump.sol
+name Neverball Easy
+desc Difficulty: Beginner through Intermediate\n\n25 levels with a smooth learning curve.\nRead level introductions for gameplay tips.\n \n 
+shot set-easy-3509960213be9c2b02d985fe20e805a0.jpg
+package set-hard
+filename set-hard-0a476aec45c2a2778ec232a739b1477d.zip
+size 2860949
+files set-hard.txt map-hard/grid.sol map-hard/risers.sol map-hard/curbs.sol map-hard/hump.sol map-hard/pyramid.sol map-hard/rampup.sol map-hard/check.sol map-hard/tilt.sol map-hard/sync.sol map-hard/nostairs.sol map-hard/frogger.sol map-hard/quads.sol map-hard/teleport.sol map-hard/gaps.sol map-hard/hallways.sol map-hard/spiralin.sol map-hard/spread.sol map-hard/invis.sol map-hard/ring.sol map-hard/flip.sol map-hard/movers.sol map-hard/pipe.sol map-hard/paths.sol map-hard/poker.sol map-hard/airways.sol
+name Neverball Hard
+desc Difficulty: Intermediate through Expert\n\n25 levels with more of a challenge for\nthe experienced player. Try to claim\nBest Times, Most Coins, and Fast Unlock records.\n 
+shot set-hard-485b493400c3dbdd932e337e8cd67689.jpg
+package set-medium
+filename set-medium-33ccc0ca8d9543fd9d5cdde0c7079207.zip
+size 4401879
+files set-medium.txt map-medium/locks.sol map-medium/multicurves.sol map-medium/accordian.sol map-medium/zigzag.sol map-medium/roundfloors.sol map-medium/four.sol map-medium/hardrise.sol map-medium/easytele.sol map-medium/cross.sol map-medium/sparselines.sol map-medium/qbert.sol map-medium/stairs.sol map-medium/drops.sol map-medium/telemaze.sol map-medium/learngrow.sol map-medium/spiraldn.sol map-medium/timer.sol map-medium/spiralup.sol map-medium/angle.sol map-medium/coneskeleton.sol map-medium/rampdn.sol map-medium/islands.sol map-medium/plinko.sol map-medium/title.sol map-medium/woodmaze.sol
+name Neverball Medium
+desc Difficulty: Beginner through Expert\n\n25 levels which provide a balanced\nchallenge for players. Try to claim\nsome of the records provided.\n 
+shot set-medium-64366be273abb98f92969b4df982ef8b.jpg
