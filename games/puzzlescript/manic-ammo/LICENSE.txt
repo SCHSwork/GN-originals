@@ -1,0 +1,7 @@
+Manic Ammo by David Eastman
+https://www.puzzlescript.net/play.html?p=5eda0138c3d852b27b9c5cd3ca11582e
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/manic-ammo
+License: not checked; no license is stated in the game's source.
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.

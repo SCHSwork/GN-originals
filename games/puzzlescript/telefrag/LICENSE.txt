@@ -1,0 +1,7 @@
+Telefrag by CHz
+https://www.puzzlescript.net/play.html?p=c700c4711064b71e6b72c3f5e2dc67ad
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/telefrag
+License: not checked; no license is stated in the game's source.
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.

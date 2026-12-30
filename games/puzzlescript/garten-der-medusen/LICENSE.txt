@@ -1,0 +1,7 @@
+Garten der Medusen by Stephen Lavelle
+https://www.puzzlescript.net/play.html?p=a4829564ab394e720a82cf25d6c9cd91
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/garten-der-medusen
+License: not checked; no license is stated in the game's source.
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.

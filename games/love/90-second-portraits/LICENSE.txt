@@ -1,0 +1,191 @@
+90 Second Portraits by Simon Larsen, Lukas Hansen and team
+https://github.com/SimonLarsen/90-second-portraits
+A game made with LOVE (https://love2d.org). game.love holds the maker's own files from that page, with small fixes for LOVE 11.5 in a browser; main.lua is renamed game_main.lua and gncompat.lua is added.
+What the repository says about its license is below. Removed on request.
+
+The engine (../engine/) is love.js, MIT license, with LOVE, zlib license.
+
+---- CREDITS.txt ----
+90 SECOND PORTRAITS
+
+Programming: Simon Larsen (@SimonLarsen)
+Artwork: Lukas Hansen (@LukasErritsoe)
+Character design: Frederik Storm (@WonkyPolygons)
+
+Music by Kevin MacLeod:
+"Monkeys Spinning Monkeys" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 3.0
+http://creativecommons.org/licenses/by/3.0/
+
+
+---- CreditsController.lua ----
+local CreditsController = class("CreditsController", Entity)
+
+CreditsController.static.TEXT =
+[[Programming
+Simon Larsen
+
+Artwork
+Lukas Hansen
+
+Character design
+Frederik Storm
+
+Voice acting
+Frederik and Simon
+
+Music
+"Monkeys Spinning Monkeys"
+by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons
+By Attribution 3.0
+creativecommons.org/licenses/by/3.0/
+
+
+
+Thanks for playing!]]
+
+function CreditsController:initialize()
+	Entity.initialize(self)
+
+	self.scroll = 0
+	self.time = 0
+
+	self.arrow = Resources.static:getImage("arrow.png")
+	self.exit = Resources.static:getImage("exit.png")
+	self.cursor = Resources.static:getImage("cursor.png")
+	self.title_font = love.graphics.newFont("data/fonts/yb.ttf", 40)
+	self.text_font = love.graphics.newFont("data/fonts/atari.ttf", 16)
+end
+
+function CreditsController:update(dt)
+	self.time = self.time + dt
+	local mx, my = Mouse.static:getPosition()
+
+	if Keyboard.static:wasPressed("escape")
+	or (Mouse.static:wasPressed(1) and mx >= WIDTH-32 and my <= 32) then
+		gamestate.switch(require("TitleScene")())
+		Sound.play("pageturn.wav")
+	end
+
+	-- Scroll buttons
+	if Mouse.static:isDown(1) then
+		if mx >= WIDTH/2-16 and mx <= WIDTH/2+16 then
+			if my >= HEIGHT-32 and my <= HEIGHT then
+				self.scroll = self.scroll + dt*200
+			elseif my <= 32 then
+				self.scroll = self.scroll - dt*200
+			end
+		end
+	end
+
+	if Mouse.static:wasPressed("wu") then
+		self.scroll = self.scroll - 15
+	end
+	if Mouse.static:wasPressed("wd") then
+		self.scroll = self.scroll + 15
+	end
+	self.scroll = math.cap(self.scroll, 0, 300)
+end
+
+function CreditsController:gui()
+	local mx, my = Mouse.static:getPosition()
+	local offset = math.cos(self.time*10)*2
+
+	love.graphics.setColor(0.208, 0.118, 0.094)
+	love.graphics.rectangle("fill", 0, 0, WIDTH, HEIGHT)
+	love.graphics.setColor(1, 1, 1, 1)
+
+	love.graphics.push()
+	love.graphics.translate(0, -self.scroll)
+
+	love.graphics.setFont(self.title_font)
+	love.graphics.printf("Credits", 0, 10, WIDTH, "center")
+
+	love.graphics.setFont(self.text_font)
+	love.graphics.printf(CreditsController.static.TEXT, 0, 65, WIDTH, "center")
+
+	love.graphics.pop()
+
+	if self.scroll > 0 then
+		love.graphics.draw(self.arrow, WIDTH/2, 16-offset, 3*math.pi/2, 1, 1, 16, 16)
+	end
+	if self.scroll < 300 then
+		love.graphics.draw(self.arrow, WIDTH/2, HEIGHT-16+offset, math.pi/2, 1, 1, 16, 16)
+	end
+
+	love.graphics.draw(self.exit, WIDTH-32, 0)
+
+	self:drawCursor(self.cursor)
+end
+
+return CreditsController
+
+
+---- CreditsScene.lua ----
+local CreditsController = require("CreditsController")
+
+local CreditsScene = class("CreditsScene", Scene)
+
+function CreditsScene:initialize()
+	Scene.initialize(self)
+
+	self:addEntity(CreditsController())
+end
+
+return CreditsScene
+
+
+---- LICENSE.txt ----
+## Assets ##
+
+All assets with the exception of background music by Tangram Games.
+Licensed under Creative Commons Attribution-ShareAlike 4.0 International License.
+See http://creativecommons.org/licenses/by-sa/4.0/ for more info.
+
+Music by Kevin MacLeod.
+"Monkeys Spinning Monkeys" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 3.0
+http://creativecommons.org/licenses/by/3.0/
+
+## Source code ##
+
+All source code with the exception of slam.lua is licensed under
+the zlib license attached below.
+
+See slam.lua for license declaration.
+
+## zlib license ##
+
+Copyright (c) 2014 Tangram Games
+
+This software is provided 'as-is', without any express or implied
+warranty. In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgement in the product documentation would be
+   appreciated but is not required.
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
+
+
+---- from the readme ----
+## Credits ##
+
+* Programming: Simon Larsen ([@SimonLarsen](http://twitter.com/SimonLarsen))
+* Artwork: Lukas Hansen ([@LukasErritsoe](http://twitter.com/LukasErritsoe])
+* Character designs: Frederik Storm ([@WonkyPolygons](http://twitter.com/WonkyPolygons))
+* Voice acting: Simon and Frederik
+
+Music by Kevin MacLeod:
+"Monkeys Spinning Monkeys" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 3.0
+http://creativecommons.org/licenses/by/3.0/
+

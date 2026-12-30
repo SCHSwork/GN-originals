@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <meta http-equiv="content-type" content="text/html; charset=UTF8">
+    <title>Classic Pool Game</title>
+    <link rel="stylesheet" type="text/css" href="css/game-layout.css"/>
+    <link rel="shortcut icon" type="image/png" href="assets/sprites/favicon.png"/>
+    <script src="script/system/Keys.js"></script>
+    <script src="script/system/Color.js"></script>
+    <script src="script/geom/Vector2.js"></script>
+    <script src="script/input/ButtonState.js"></script>
+    <script src="script/input/Keyboard.js"></script>
+    <script src="script/input/Mouse.js"></script>
+    <script src="script/Global.js"></script>
+    <script src="script/Canvas2D.js"></script>
+    <script src="script/game_objects/Score.js"></script>
+    <script src="script/game_objects/Ball.js"></script>
+    <script src="script/game_objects/Stick.js"></script>
+    <script src="script/menu/Label.js"></script>
+    <script src="script/menu/Button.js"></script>
+    <script src="script/menu/Menu.js"></script>
+    <script src="script/menu/MainMenu.js"></script>
+    <script src="script/AI/Opponent.js"></script>
+    <script src="script/AI/AIPolicy.js"></script>
+    <script src="script/AI/AITrainer.js"></script>
+    <script src="script/game_objects/Player.js"></script>
+    <script src="script/GamePolicy.js"></script>
+    <script src="script/GameWorld.js"></script>
+    <script src="script/Game.js"></script>
+    <script src="script/Assets.js"></script>
+    <script>window.addEventListener('load', function () { Game.start('gameArea', 'screen', 1500, 825); });</script>
+</head>
+
+<body style = "background-color:black">
+<div id="gameArea">
+    <canvas id="screen" width="2000" height="1000"></canvas>
+</div>
+</body>
+</html>

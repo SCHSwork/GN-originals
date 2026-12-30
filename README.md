@@ -4,7 +4,7 @@ Open-source browser games for [GN 2.0](https://github.com/SCHSwork/math). Every 
 
 GN 2.0 reads `games.json` and shows these games in its **GN Originals** row. They load through jsDelivr, GitHub and githack, like the rest of the site.
 
-## Games (129 hand-picked + 40 Simon Tatham puzzles + 854 homebrew + 167 crisp-game-lib + 53 CHIP-8 + 171 Arduboy + 667 js13k + 120 WASM-4)
+## Games (170 hand-picked + 100 PuzzleScript + 40 Simon Tatham puzzles + 854 homebrew + 167 crisp-game-lib + 53 CHIP-8 + 171 Arduboy + 667 js13k + 120 WASM-4)
 
 The hundreds of tiny js13k games are listed with their credits in [JS13K-CREDITS.md](JS13K-CREDITS.md). They're in `games/js13k/`, and GN 2.0 shows them under the **js13k (tiny games)** tag.
 
@@ -13,6 +13,8 @@ The WASM-4 games (tiny retro games for the WASM-4 fantasy console) are listed wi
 The crisp-game-lib games (one-button mini games by Kenta Cho, ABA Games) are listed in [CRISP-CREDITS.md](CRISP-CREDITS.md). They're in `games/crisp/`, under the **crisp** tag.
 
 The homebrew console games (Game Boy, Game Boy Advance and NES) are listed in [HOMEBREW-CREDITS.md](HOMEBREW-CREDITS.md). They're in `games/homebrew/`, with one shared emulator.
+
+The LÖVE games are listed in [LOVE-CREDITS.md](LOVE-CREDITS.md) (`games/love/`), and the PuzzleScript games in [PUZZLESCRIPT-CREDITS.md](PUZZLESCRIPT-CREDITS.md) (`games/puzzlescript/`).
 
 The Arduboy games are listed in [ARDUBOY-CREDITS.md](ARDUBOY-CREDITS.md) and live in `games/arduboy/`.
 
@@ -40,6 +42,31 @@ The CHIP-8 games are listed in [CHIP8-CREDITS.md](CHIP8-CREDITS.md) and live in 
 | Dental Defender | [Cody Shepp](https://github.com/cshepp) | MIT | [cshepp/candyjam](https://github.com/cshepp/candyjam/tree/b1530e096c1bf2bf960e99aaf6bc938b37710b69) |
 | Disasteroids | [Pascal Rettig (Cykod)](https://github.com/cykod) | MIT | [cykod/Quintus](https://github.com/cykod/Quintus/tree/b6da4d0fcd786b162144ace7d7844541b4993808) |
 | Dirt Whip MX | [GN 2.0](https://github.com/SCHSwork) | MIT (includes three.js, MIT) | Made for GN 2.0; the source is `games/dirt-whip-mx/` |
+| Ancient Beast | [FreezingMoon and contributors](https://github.com/FreezingMoon) | AGPL-3.0 (code), CC BY-SA 4.0 (art and sound) | [FreezingMoon/AncientBeast](https://github.com/FreezingMoon/AncientBeast/tree/1f1bd217e51a491a968e6523c51fc92c292733da) |
+| Canyon Runner | [Zack Proser](https://github.com/zackproser) | GPL-3.0 | [zackproser/CanyonRunner](https://github.com/zackproser/CanyonRunner/tree/2e484f748f5703377f5c2c54693e4b62acfd6a7c) |
+| The Backdooms | [Kuber Mehta](https://github.com/Kuberwastaken) | MIT | [Kuberwastaken/backdooms](https://github.com/Kuberwastaken/backdooms/tree/34aee3c170fb0e6b9d226412dfd765a175dbf6c9) |
+| Traffic Run | [David Nekovar, after Hunor Marton Borbely](https://github.com/davidnekovarcz) | MIT | [smarlify/traffic-run-game](https://github.com/smarlify/traffic-run-game/tree/971445e4fc2c9e1c294658128e026f527046b7f5) |
+| Track Racer | [shayan5](https://github.com/shayan5) | Not checked (no license file in the repository) | [shayan5/Track-Racer](https://github.com/shayan5/Track-Racer/tree/850988f749d34715cfdbd3bbc2afbc26901eb542) |
+| Rapid Dominance | [wenta](https://github.com/wenta) | Apache-2.0 | [wenta/rapid-dominance](https://github.com/wenta/rapid-dominance/tree/dc9ce747f61d8adeb858dc69aad4d0fbac5d914e) |
+| Bruno Simon's Drive | [Bruno Simon](https://github.com/brunosimon) | MIT | [brunosimon/folio-2019](https://github.com/brunosimon/folio-2019/tree/540f13573a6da282eae942a4c67335b97cd18970) |
+| Spashal | [MrRar](https://github.com/MrRar) | Not checked (no license file in the repository) | [MrRar/spashal](https://github.com/MrRar/spashal/tree/4bc78eb7e03a13411f51a1e979173855f9d757c1) |
+| HTML5 Tower Defense | [oldj](https://github.com/oldj) | MIT | [oldj/html5-tower-defense](https://github.com/oldj/html5-tower-defense/tree/e3e009c7673121e98d6ff02c85fb442c774b6391) |
+| DynaDungeons | [Remi Verschelde (akien-mga)](https://github.com/akien-mga) | GPL-3.0 (code), CC BY 3.0 (art), CC BY-SA 4.0 (music) | [akien-mga/dynadungeons](https://github.com/akien-mga/dynadungeons/tree/4cb71424d0c4aacf08471bb35fc0d5fbeb1c37c5) |
+| Circle Jump | [KidsCanCode](https://github.com/kidscancode) | MIT | [kidscancode/circle_jump](https://github.com/kidscancode/circle_jump/tree/83a5a838b97b2871b9ed975789fbca21a970f284) |
+| 2D Platformer (Godot) | [Godot Engine contributors](https://godotengine.org) | MIT | [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects/tree/64e8cd6dd1495acf1dfa1461d632b9b18abeab0e) |
+| Physics Platformer (Godot) | [Godot Engine contributors](https://godotengine.org) | MIT | [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects/tree/64e8cd6dd1495acf1dfa1461d632b9b18abeab0e) |
+| Dodge the Creeps | [KidsCanCode and Godot Engine contributors](https://godotengine.org) | MIT | [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects/tree/64e8cd6dd1495acf1dfa1461d632b9b18abeab0e) |
+| OpenRPG | [GDQuest](https://github.com/gdquest-demos) | MIT (code); art and music credits in LICENSE.txt | [gdquest-demos/godot-open-rpg](https://github.com/gdquest-demos/godot-open-rpg/tree/d59f2f71bc046ac53239a4e590861269e7100a36) |
+| Rapid Rescue | [Arran (arran-nz)](https://github.com/Azza292) | GPL-3.0 | [Azza292/RapidRescue](https://github.com/Azza292/RapidRescue/tree/6e3dbb73f4e666cb09ae31a0135ae4827027b12f) |
+| IsoCity | [Victor Ribeiro](https://github.com/victorqribeiro) | MIT | [victorqribeiro/isocity](https://github.com/victorqribeiro/isocity/tree/c5772412d3e423318f2cf479ebdd50a2b9029d84) |
+| Sleeping Beauty | [Ondrej Zara](https://github.com/ondras) | Not checked (no license file in the repository) | [ondras/sleeping-beauty](https://github.com/ondras/sleeping-beauty/tree/a2c14527bb40779ec18905388619c102b012f306) |
+| 3D Minigolf | [Chris Bradfield (KidsCanCode)](https://github.com/kidscancode) | Not checked (no license file in the repository) | [PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition](https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition/tree/69cfcbe16d26692189a302bcf1c707ff4e2ee46d) |
+| Infinite Flyer | [Chris Bradfield (KidsCanCode)](https://github.com/kidscancode) | Not checked (no license file in the repository) | [PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition](https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition/tree/69cfcbe16d26692189a302bcf1c707ff4e2ee46d) |
+| Jungle Jump | [Chris Bradfield (KidsCanCode)](https://github.com/kidscancode) | Not checked (no license file in the repository) | [PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition](https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition/tree/69cfcbe16d26692189a302bcf1c707ff4e2ee46d) |
+| Space Rocks (Godot) | [Chris Bradfield (KidsCanCode)](https://github.com/kidscancode) | Not checked (no license file in the repository) | [PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition](https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition/tree/69cfcbe16d26692189a302bcf1c707ff4e2ee46d) |
+| Coin Dash | [Chris Bradfield (KidsCanCode)](https://github.com/kidscancode) | Not checked (no license file in the repository) | [PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition](https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition/tree/69cfcbe16d26692189a302bcf1c707ff4e2ee46d) |
+| Hook! | [GDQuest](https://github.com/GDQuest) | MIT | [GDQuest/godot-platformer-2d](https://github.com/GDQuest/godot-platformer-2d/tree/0ea6cb6056dceeba4b1eeca73bddd9e037e0a7ef) |
+| Classic Pool | [Chen Shmilovich](https://github.com/henshmi) | MIT | [henshmi/Classic-Pool-Game](https://github.com/henshmi/Classic-Pool-Game/tree/f60e9b824648faabe1d931e9116b20333559da2a) |
 | Drakonas | [Fellicht.nl (Casmo)](https://github.com/Casmo) | MIT | [Casmo/Drakonas](https://github.com/Casmo/Drakonas/tree/a85a35bc027f8f62df8245864507df1e49ad77ff) |
 | Drunken Viking | [Cong Xu](https://github.com/cxong) | MIT | [cxong/DrunkenViking](https://github.com/cxong/DrunkenViking/tree/356d8e19f27060e3330de73fa1e0c68accfc5c79) |
 | EKG Runner | [Ryan Kahn and team (Myztiq)](https://github.com/Myztiq) | MIT | [Myztiq/ekgrunner](https://github.com/Myztiq/ekgrunner/tree/dcb6a9af3965cba23c79a869abb15f9e5b02a0e8) |
@@ -173,6 +200,9 @@ The games are unchanged, except for small fixes so they work inside GN 2.0:
 - Neverball's data file is in two parts (`neverball.data.part0`, `.part1`) that `index.html` joins; only the Easy, Medium and Hard sets and 7 balls are offered as add-ons. The Octocat ball isn't.
 - Open TD's soundtrack and font have no open license, so they are left out (Silkscreen, OFL, replaces the font). Dino 3D's background music is left out for the same reason, and its page text is in English. 3D City leaves out helicopter sounds and spare color tables.
 - Outpost Assault and Harvester are Godot packs made with `--export-pack` (Godot 4.7.1 and 4.6.2) that use the shared engines in `games/_godot/`.
+- Ancient Beast is built from source (Vite) without Google Analytics and the supporters list, and with 4 of its 17 music tracks to stay small. Traffic Run is built without its Firebase leaderboard, sign-in and analytics. Canyon Runner's Clicky tracker, The Backdooms' and Bruno Simon's Drive's Google Analytics, and Blood Games' play counter and score server are removed too.
+- Track Racer, Bruno Simon's Drive and Traffic Run load jQuery and fonts from their own folder. Classic Pool loads its scripts with ordinary tags, HTML5 Tower Defense uses its English version and reads the mouse from the drawn canvas size (so it works when the site scales it), and IsoCity keeps the town on the device instead of in the page address.
+- The newer Godot games are packs made with `--export-pack` (4.x) or exported with Godot 3.6, whose engine is shared in `games/_godot/3.6/`.
 - The crisp-game-lib games share one local copy of their engine (`games/crisp/_engine/`), which also keeps the high score on the device. Simon Tatham's puzzles are his own web builds with a shorter page around them.
 - WASM-4 carts are bundled, unchanged, with the WASM-4 web player into one `index.html` (`w4 bundle`).
 

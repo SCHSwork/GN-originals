@@ -1,0 +1,7 @@
+Newton's Crates by Andrey Shevchuk
+https://www.puzzlescript.net/play.html?p=ab33099802e0e151bbfd3861876da9cb
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/newton-s-crates
+License: not checked; no license is stated in the game's source.
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.

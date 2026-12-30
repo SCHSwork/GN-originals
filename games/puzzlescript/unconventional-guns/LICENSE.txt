@@ -1,0 +1,7 @@
+Unconventional Guns by rectangular Tim
+https://www.puzzlescript.net/play.html?p=f0c040ee41c3bd3854ff50db8530355d
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/unconventional-guns
+License: not checked; no license is stated in the game's source.
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.
