@@ -71,6 +71,17 @@ GAMES = {
   "sopwith": ("Sopwith", [("https://github.com/fragglet/sdl-sopwith/releases/download/sdl-sopwith-2.9.0/sdl-sopwith-2.9.0-win32.zip", "", "")]),
   "lugaru": ("Lugaru", [("https://github.com/osslugaru/lugaru/releases/download/1.2/Lugaru-1.2-Windows64.zip", "Lugaru-1.2-Windows64/", "")]),
   "armagetron": ("Armagetron Advanced", [("https://launchpad.net/armagetronad/0.2.9/0.2.9.3.1/+download/armagetronad-0.2.9.3.1.win32.exe", "", r"^\$PLUGINSDIR|[Uu]ninst")]),
+  # ScummVM (one download, "uses" in games.json) and the adventure games its
+  # makers gave it to share: each readme allows free distribution with its notices.
+  # 2.0.0 is the last small one: today's .exe is 209 MB
+  "scummvm": ("ScummVM", [("https://downloads.scummvm.org/frs/scummvm/2.0.0/scummvm-2.0.0-win32.zip", "scummvm-2.0.0-win32/", r"NEWS|NEUES|LIESMICH|PrectiMe|LasMig|Schnell|Demarr|Snabb|Hurtig|Inicio|GuidaR|migration")]),
+  "steelsky": ("Beneath a Steel Sky", [("https://downloads.scummvm.org/frs/extras/Beneath%20a%20Steel%20Sky/BASS-Floppy-1.3.zip", "", "")]),
+  "amazonqueen": ("Flight of the Amazon Queen", [("https://downloads.scummvm.org/frs/extras/Flight%20of%20the%20Amazon%20Queen/FOTAQ_Floppy.zip", "FOTAQ_Floppy/", "")]),
+  "lure": ("Lure of the Temptress", [("https://downloads.scummvm.org/frs/extras/Lure%20of%20the%20Temptress/lure-1.1.zip", "lure/", "")]),
+  "drascula": ("Drascula", [("https://downloads.scummvm.org/frs/extras/Drascula_%20The%20Vampire%20Strikes%20Back/drascula-1.0.zip", "", "")]),
+  "nippon": ("Nippon Safes", [("https://downloads.scummvm.org/frs/extras/Nippon%20Safes/nippon-1.0.zip", "", "")]),
+  "soltys": ("Soltys", [("https://downloads.scummvm.org/frs/extras/Soltys/soltys-en-v1.0.zip", "", "")]),
+  "sfinx": ("Sfinx", [("https://downloads.scummvm.org/frs/extras/Sfinx/sfinx-en-v1.1.zip", "sfinx-en-v1.1/", "")]),
   "puzzles": ("Puzzles", [("https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles.zip", "", r"\.(hlp|cnt)$")]),
 }
 # The one change made to a program itself. Kenta Cho's D games (BSD license) were
@@ -85,6 +96,8 @@ DMD = [(b"\x67\xe3\x10\x33\xc0\xfc\xf3\xaa", b"\x90\xe3\x10\x33\xc0\xfc\xf3\xaa"
 PATCH = {"abagames": (r"^(tt|tf|p47|gr|ttn|mcd|a7xpg)/[a-z0-9]+\.exe$", DMD)}
 # Settings files GN 2.0 adds to a game (nothing else in it is changed)
 EXTRA = {
+  # No update checks (its updater, WinSparkle, is never asked)
+  "scummvm": {"scummvm.ini": "[scummvm]\r\nupdates_check=0\r\nversioninfo=2.0.0\r\nfullscreen=false\r\nsubtitles=true\r\n"},
 }
 SUMS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "games.sha256.json"))) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "games.sha256.json")) else {}
 PART = 19 * 1024 * 1024
@@ -92,13 +105,14 @@ OWN = ("quake", "supertux")
 # Which branch each of the later games goes in: recompilers-<set>
 SETS = {
   "games-2": ("sopwith", "tyrian", "lbreakout"),
-  # Not on the page yet: they start, but weren't seen being played (or, xmoto,
-  # didn't start). Built only when asked for by name (--only)
-  "trial-1": ("nanosaur", "bugdom", "mightymike", "abagames", "blobby"),
-  "trial-2": ("crawl", "luanti", "xmoto", "opensurge", "armagetron"),
-  "trial-3": ("neverball", "lugaru"),
-  "trial-4": ("ottomatic",),
-  "trial-5": ("cromagrally",),
+  "games-3": ("scummvm", "steelsky", "amazonqueen", "lure", "nippon", "soltys", "bugdom", "opensurge"),
+  "games-4": ("abagames", "armagetron", "mightymike", "nanosaur", "crawl"),
+  # Not on the page yet: not seen being played (xmoto never showed a window).
+  # Built only when asked for by name (--only)
+  "trial-1": ("blobby", "drascula", "sfinx", "luanti", "xmoto"),
+  "trial-2": ("neverball", "lugaru"),
+  "trial-3": ("ottomatic",),
+  "trial-4": ("cromagrally",),
 }
 SET_OF = {g: s for s, ids in SETS.items() for g in ids}
 only = None
