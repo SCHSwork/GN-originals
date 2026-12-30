@@ -1,0 +1,3 @@
+Not checked: the repository has no license file.
+From the book "Godot 4 Game Development Projects, Second Edition" by Chris Bradfield (KidsCanCode), published by Packt.
+Source: https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition

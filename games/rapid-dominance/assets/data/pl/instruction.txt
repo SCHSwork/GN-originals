@@ -1,0 +1,37 @@
+RAPID DOMINANCE — INSTRUKCJA
+
+CEL GRY
+Zniszcz wszystkie ratusze przeciwnych drużyn, jednocześnie broniąc własnych. Gracz odpada po utracie ostatniego ratusza.
+
+TURY I SUROWCE
+Każda czynność zużywa punkty akcji (PA). Co rundę otrzymujesz 8 PA oraz premie za kontrolowany teren i dodatkowe ratusze. Każde 8 punktów doświadczenia podnosi limit PA o jeden. Kopalnie produkują złoto, a te zbudowane na złożach są znacznie wydajniejsze. Baraki natychmiast rekrutują armię, którą zużywasz podczas ataków.
+
+ATAK I ZDOBYWANIE TERENU
+Zaznacz sektor i naciśnij A, kliknij Atak albo użyj prawego przycisku myszy. Cel musi stykać się krawędzią z twoim terytorium i sąsiadować z co najmniej dwoma twoimi sektorami (drugi może stykać się narożnikiem). Przy ratuszu wystarczy wspólna krawędź. Budynek lub mur trzeba zniszczyć, zanim zajmiesz sektor.
+
+Pusty sektor otoczony z czterech stron twoim terytorium zostaje automatycznie przejęty bez dodatkowego kosztu PA i armii.
+
+BUDYNKI
+Ratusz (T): chroni przed eliminacją i zwiększa przyrost PA.
+Kopalnia (M): produkuje złoto; na złożu daje największy przychód.
+Barak (B): natychmiast rekrutuje armię; posiadane baraki zwiększają produkcję.
+Wieża obserwacyjna (O): poszerza widoczność; uszkodzona ma mniejszy zasięg.
+Mur drewniany (W) / kamienny (S): konstrukcje obronne o rosnącej wytrzymałości.
+
+Klawisz R naprawia uszkodzony budynek. Klawisz D wyburza własny budynek; nie można wyburzyć ostatniego ratusza. W grze drużynowej zaznacz sektor sojusznika i naciśnij G, aby przekazać mu 50 sztuk złota.
+
+MGŁA WOJNY
+Widzisz własne terytorium oraz sąsiednie sektory. Odkryte wcześniej obszary pozostają przyciemnione. Wieże obserwacyjne odsłaniają większy teren.
+
+STEROWANIE
+Lewy przycisk myszy: zaznacz sektor
+Prawy przycisk myszy / A: zaatakuj zaznaczony sektor
+Strzałki: przesuń zaznaczenie
+Spacja / F: zakończ turę
+L: porzuć sektor (koszt 1 PA)
+T / M / B / O / W / S: buduj
+R: napraw budynek
+D: wyburz budynek
+G: przekaż 50 złota wybranemu sojusznikowi
+
+Panel akcji pokazuje koszty oraz właściciela, typ i wytrzymałość zaznaczonego sektora.

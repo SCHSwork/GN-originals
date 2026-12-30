@@ -36206,5 +36206,417 @@
   "licenseFile": "games/puzzlescript/yin-yang/LICENSE.txt",
   "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/yin-yang",
   "description": "Switch between a black and a white hero who push the opposite crates."
+ },
+ {
+  "id": 101101,
+  "name": "Ancient Beast",
+  "author": "FreezingMoon and contributors",
+  "authorLink": "https://github.com/FreezingMoon",
+  "path": "games/ancient-beast/index.html",
+  "cover": "covers/ancient-beast.png",
+  "special": [
+   "strategy",
+   "multi"
+  ],
+  "license": "AGPL-3.0 (code), CC BY-SA 4.0 (art and sound)",
+  "licenseFile": "games/ancient-beast/LICENSE.md",
+  "source": "https://github.com/FreezingMoon/AncientBeast",
+  "sourceCommit": "1f1bd217e51a491a968e6523c51fc92c292733da",
+  "description": "Turn-based battles for 2 or 4 players on one computer: summon beasts on a hex grid and outplay your rivals."
+ },
+ {
+  "id": 101104,
+  "name": "Canyon Runner",
+  "author": "Zack Proser",
+  "authorLink": "https://github.com/zackproser",
+  "path": "games/canyon-runner/index.html",
+  "cover": "covers/canyon-runner.png",
+  "special": [
+   "arcade",
+   "shooter"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/canyon-runner/LICENSE.md",
+  "source": "https://github.com/zackproser/CanyonRunner",
+  "sourceCommit": "2e484f748f5703377f5c2c54693e4b62acfd6a7c",
+  "description": "Pilot a rocket through dangerous canyons, dodge rocks and fight off a bandit."
+ },
+ {
+  "id": 101105,
+  "name": "The Backdooms",
+  "author": "Kuber Mehta",
+  "authorLink": "https://github.com/Kuberwastaken",
+  "path": "games/backdooms/index.html",
+  "cover": "covers/backdooms.png",
+  "special": [
+   "shooter",
+   "horror",
+   "3d"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/backdooms/LICENSE",
+  "source": "https://github.com/Kuberwastaken/backdooms",
+  "sourceCommit": "34aee3c170fb0e6b9d226412dfd765a175dbf6c9",
+  "description": "A tiny first-person shooter in endless foggy halls, small enough to fit in a QR code."
+ },
+ {
+  "id": 101106,
+  "name": "Traffic Run",
+  "author": "David Nekovar, after Hunor Marton Borbely",
+  "authorLink": "https://github.com/davidnekovarcz",
+  "path": "games/traffic-run/index.html",
+  "cover": "covers/traffic-run.png",
+  "special": [
+   "racing",
+   "3d"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/traffic-run/LICENSE.txt",
+  "source": "https://github.com/smarlify/traffic-run-game",
+  "sourceCommit": "971445e4fc2c9e1c294658128e026f527046b7f5",
+  "description": "Race laps on a figure-8 track and don't hit the traffic."
+ },
+ {
+  "id": 101107,
+  "name": "Track Racer",
+  "author": "shayan5",
+  "authorLink": "https://github.com/shayan5",
+  "path": "games/track-racer/index.html",
+  "cover": "covers/track-racer.png",
+  "special": [
+   "racing",
+   "3d"
+  ],
+  "license": "Not checked (no license file in the repository)",
+  "licenseFile": "games/track-racer/LICENSE.txt",
+  "source": "https://github.com/shayan5/Track-Racer",
+  "sourceCommit": "850988f749d34715cfdbd3bbc2afbc26901eb542",
+  "description": "Race a simple 3D track, or draw your own in the level editor."
+ },
+ {
+  "id": 101108,
+  "name": "Rapid Dominance",
+  "author": "wenta",
+  "authorLink": "https://github.com/wenta",
+  "path": "games/rapid-dominance/index.html",
+  "cover": "covers/rapid-dominance.png",
+  "special": [
+   "strategy"
+  ],
+  "license": "Apache-2.0",
+  "licenseFile": "games/rapid-dominance/LICENSE",
+  "source": "https://github.com/wenta/rapid-dominance",
+  "sourceCommit": "dc9ce747f61d8adeb858dc69aad4d0fbac5d914e",
+  "description": "Build an army, take mines and towns and capture every enemy castle, turn by turn."
+ },
+ {
+  "id": 101110,
+  "name": "Bruno Simon's Drive",
+  "author": "Bruno Simon",
+  "authorLink": "https://github.com/brunosimon",
+  "path": "games/bruno-simon-drive/index.html",
+  "cover": "covers/bruno-simon-drive.png",
+  "special": [
+   "sandbox",
+   "racing",
+   "3d"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/bruno-simon-drive/license.md",
+  "source": "https://github.com/brunosimon/folio-2019",
+  "sourceCommit": "540f13573a6da282eae942a4c67335b97cd18970",
+  "description": "Drive a little RC car around a 3D playground: knock down the pins, hit the ramps and honk."
+ },
+ {
+  "id": 101112,
+  "name": "Spashal",
+  "author": "MrRar",
+  "authorLink": "https://github.com/MrRar",
+  "path": "games/spashal/index.html",
+  "cover": "covers/spashal.png",
+  "special": [
+   "shooter"
+  ],
+  "license": "Not checked (no license file in the repository)",
+  "source": "https://github.com/MrRar/spashal",
+  "sourceCommit": "4bc78eb7e03a13411f51a1e979173855f9d757c1",
+  "description": "A space shooter: aim with the mouse, use your shield and stay alive."
+ },
+ {
+  "id": 101113,
+  "name": "HTML5 Tower Defense",
+  "author": "oldj",
+  "authorLink": "https://github.com/oldj",
+  "path": "games/html5-tower-defense/index.html",
+  "cover": "covers/html5-tower-defense.png",
+  "special": [
+   "strategy"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/html5-tower-defense/License.md",
+  "source": "https://github.com/oldj/html5-tower-defense",
+  "sourceCommit": "e3e009c7673121e98d6ff02c85fb442c774b6391",
+  "description": "Classic open-field tower defense: build a maze of guns and walls to stop the monsters."
+ },
+ {
+  "id": 101114,
+  "name": "DynaDungeons",
+  "author": "Remi Verschelde (akien-mga)",
+  "authorLink": "https://github.com/akien-mga",
+  "path": "games/godot/dynadungeons/index.html",
+  "cover": "covers/dynadungeons.png",
+  "special": [
+   "action",
+   "multi"
+  ],
+  "license": "GPL-3.0 (code), CC BY 3.0 (art), CC BY-SA 4.0 (music)",
+  "licenseFile": "games/godot/dynadungeons/LICENSE.txt",
+  "source": "https://github.com/akien-mga/dynadungeons",
+  "sourceCommit": "4cb71424d0c4aacf08471bb35fc0d5fbeb1c37c5",
+  "description": "Bomb your friends in a dungeon maze, with up to 4 players on one computer."
+ },
+ {
+  "id": 101115,
+  "name": "Circle Jump",
+  "author": "KidsCanCode",
+  "authorLink": "https://github.com/kidscancode",
+  "path": "games/godot/circle-jump/index.html",
+  "cover": "covers/circle-jump.png",
+  "special": [
+   "arcade"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/godot/circle-jump/LICENSE",
+  "source": "https://github.com/kidscancode/circle_jump",
+  "sourceCommit": "83a5a838b97b2871b9ed975789fbca21a970f284",
+  "description": "Jump from circle to spinning circle and see how far you get."
+ },
+ {
+  "id": 101116,
+  "name": "2D Platformer (Godot)",
+  "author": "Godot Engine contributors",
+  "authorLink": "https://godotengine.org",
+  "path": "games/godot/platformer-2d/index.html",
+  "cover": "covers/platformer-2d.png",
+  "special": [
+   "platformer"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/godot/platformer-2d/LICENSE.txt",
+  "source": "https://github.com/godotengine/godot-demo-projects",
+  "sourceCommit": "64e8cd6dd1495acf1dfa1461d632b9b18abeab0e",
+  "description": "Run, jump and shoot robots in a pixel art forest."
+ },
+ {
+  "id": 101117,
+  "name": "Physics Platformer (Godot)",
+  "author": "Godot Engine contributors",
+  "authorLink": "https://godotengine.org",
+  "path": "games/godot/physics-platformer/index.html",
+  "cover": "covers/physics-platformer.png",
+  "special": [
+   "platformer"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/godot/physics-platformer/LICENSE.txt",
+  "source": "https://github.com/godotengine/godot-demo-projects",
+  "sourceCommit": "64e8cd6dd1495acf1dfa1461d632b9b18abeab0e",
+  "description": "A platformer where everything has weight: push, shoot and knock enemies around."
+ },
+ {
+  "id": 101118,
+  "name": "Dodge the Creeps",
+  "author": "KidsCanCode and Godot Engine contributors",
+  "authorLink": "https://godotengine.org",
+  "path": "games/godot/dodge-the-creeps/index.html",
+  "cover": "covers/dodge-the-creeps.png",
+  "special": [
+   "arcade"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/godot/dodge-the-creeps/LICENSE.txt",
+  "source": "https://github.com/godotengine/godot-demo-projects",
+  "sourceCommit": "64e8cd6dd1495acf1dfa1461d632b9b18abeab0e",
+  "description": "Dodge the creeps coming from every side for as long as you can."
+ },
+ {
+  "id": 101119,
+  "name": "OpenRPG",
+  "author": "GDQuest",
+  "authorLink": "https://github.com/gdquest-demos",
+  "path": "games/godot/open-rpg/index.html",
+  "cover": "covers/open-rpg.png",
+  "special": [
+   "rpg"
+  ],
+  "license": "MIT (code); art and music credits in LICENSE.txt",
+  "licenseFile": "games/godot/open-rpg/LICENSE.txt",
+  "source": "https://github.com/gdquest-demos/godot-open-rpg",
+  "sourceCommit": "d59f2f71bc046ac53239a4e590861269e7100a36",
+  "description": "A small role-playing game with a town to explore and party battles."
+ },
+ {
+  "id": 101122,
+  "name": "Rapid Rescue",
+  "author": "Arran (arran-nz)",
+  "authorLink": "https://github.com/Azza292",
+  "path": "games/godot/rapid-rescue/index.html",
+  "cover": "covers/rapid-rescue.png",
+  "special": [
+   "strategy",
+   "multi"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/godot/rapid-rescue/LICENSE",
+  "source": "https://github.com/Azza292/RapidRescue",
+  "sourceCommit": "6e3dbb73f4e666cb09ae31a0135ae4827027b12f",
+  "description": "Shift the river tiles to build a path and be first to rescue 5 people. For friends on one computer."
+ },
+ {
+  "id": 101123,
+  "name": "IsoCity",
+  "author": "Victor Ribeiro",
+  "authorLink": "https://github.com/victorqribeiro",
+  "path": "games/isocity/index.html",
+  "cover": "covers/isocity.png",
+  "special": [
+   "sandbox"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/isocity/LICENSE",
+  "source": "https://github.com/victorqribeiro/isocity",
+  "sourceCommit": "c5772412d3e423318f2cf479ebdd50a2b9029d84",
+  "description": "Build a tiny isometric town, with no budget and no goals."
+ },
+ {
+  "id": 101124,
+  "name": "Sleeping Beauty",
+  "author": "Ondrej Zara",
+  "authorLink": "https://github.com/ondras",
+  "path": "games/sleeping-beauty/index.html",
+  "cover": "covers/sleeping-beauty.png",
+  "special": [
+   "rpg"
+  ],
+  "license": "Not checked (no license file in the repository)",
+  "source": "https://github.com/ondras/sleeping-beauty",
+  "sourceCommit": "a2c14527bb40779ec18905388619c102b012f306",
+  "description": "A short roguelike: climb the castle tower, fight your way up and wake the princess."
+ },
+ {
+  "id": 101126,
+  "name": "3D Minigolf",
+  "author": "Chris Bradfield (KidsCanCode)",
+  "authorLink": "https://github.com/kidscancode",
+  "path": "games/godot/minigolf-3d/index.html",
+  "cover": "covers/minigolf-3d.png",
+  "special": [
+   "sports",
+   "3d"
+  ],
+  "license": "Not checked (no license file in the repository)",
+  "licenseFile": "games/godot/minigolf-3d/LICENSE.txt",
+  "source": "https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition",
+  "sourceCommit": "69cfcbe16d26692189a302bcf1c707ff4e2ee46d",
+  "description": "Aim, set your power and putt through 3D minigolf holes."
+ },
+ {
+  "id": 101127,
+  "name": "Infinite Flyer",
+  "author": "Chris Bradfield (KidsCanCode)",
+  "authorLink": "https://github.com/kidscancode",
+  "path": "games/godot/infinite-flyer/index.html",
+  "cover": "covers/infinite-flyer.png",
+  "special": [
+   "arcade",
+   "3d"
+  ],
+  "license": "Not checked (no license file in the repository)",
+  "licenseFile": "games/godot/infinite-flyer/LICENSE.txt",
+  "source": "https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition",
+  "sourceCommit": "69cfcbe16d26692189a302bcf1c707ff4e2ee46d",
+  "description": "Fly a plane through rings and past buildings in an endless 3D sky before the fuel runs out."
+ },
+ {
+  "id": 101128,
+  "name": "Jungle Jump",
+  "author": "Chris Bradfield (KidsCanCode)",
+  "authorLink": "https://github.com/kidscancode",
+  "path": "games/godot/jungle-jump/index.html",
+  "cover": "covers/jungle-jump.png",
+  "special": [
+   "platformer"
+  ],
+  "license": "Not checked (no license file in the repository)",
+  "licenseFile": "games/godot/jungle-jump/LICENSE.txt",
+  "source": "https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition",
+  "sourceCommit": "69cfcbe16d26692189a302bcf1c707ff4e2ee46d",
+  "description": "A pixel jungle platformer: collect items, climb ladders and jump on enemies."
+ },
+ {
+  "id": 101129,
+  "name": "Space Rocks (Godot)",
+  "author": "Chris Bradfield (KidsCanCode)",
+  "authorLink": "https://github.com/kidscancode",
+  "path": "games/godot/space-rocks-godot/index.html",
+  "cover": "covers/space-rocks-godot.png",
+  "special": [
+   "shooter"
+  ],
+  "license": "Not checked (no license file in the repository)",
+  "licenseFile": "games/godot/space-rocks-godot/LICENSE.txt",
+  "source": "https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition",
+  "sourceCommit": "69cfcbe16d26692189a302bcf1c707ff4e2ee46d",
+  "description": "Blast drifting space rocks and dodge enemy saucers."
+ },
+ {
+  "id": 101130,
+  "name": "Coin Dash",
+  "author": "Chris Bradfield (KidsCanCode)",
+  "authorLink": "https://github.com/kidscancode",
+  "path": "games/godot/coin-dash/index.html",
+  "cover": "covers/coin-dash.png",
+  "special": [
+   "arcade"
+  ],
+  "license": "Not checked (no license file in the repository)",
+  "licenseFile": "games/godot/coin-dash/LICENSE.txt",
+  "source": "https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition",
+  "sourceCommit": "69cfcbe16d26692189a302bcf1c707ff4e2ee46d",
+  "description": "Run around grabbing every coin before the clock hits zero."
+ },
+ {
+  "id": 101132,
+  "name": "Hook!",
+  "author": "GDQuest",
+  "authorLink": "https://github.com/GDQuest",
+  "path": "games/godot/hook/index.html",
+  "cover": "covers/hook.png",
+  "special": [
+   "platformer",
+   "adventure"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/godot/hook/LICENSE",
+  "source": "https://github.com/GDQuest/godot-platformer-2d",
+  "sourceCommit": "0ea6cb6056dceeba4b1eeca73bddd9e037e0a7ef",
+  "description": "Swing through a small platform world with a grappling hook."
+ },
+ {
+  "id": 101133,
+  "name": "Classic Pool",
+  "author": "Chen Shmilovich",
+  "authorLink": "https://github.com/henshmi",
+  "path": "games/classic-pool/index.html",
+  "cover": "covers/classic-pool.png",
+  "special": [
+   "sports",
+   "multi"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/classic-pool/LICENSE.txt",
+  "source": "https://github.com/henshmi/Classic-Pool-Game",
+  "sourceCommit": "f60e9b824648faabe1d931e9116b20333559da2a",
+  "description": "8-ball pool against the computer on four levels, or against a friend."
  }
 ]
