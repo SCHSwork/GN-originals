@@ -1,0 +1,7 @@
+Pants, Shirt, Cap by Jaewoong Hwang
+https://www.puzzlescript.net/play.html?p=457c6d8be68ffb6d921211d40ca48c15
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/pants-shirt-cap
+License: not checked; no license is stated in the game's source.
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.

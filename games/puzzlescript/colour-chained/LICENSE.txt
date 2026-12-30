@@ -1,0 +1,7 @@
+Colour Chained by Dennis Au
+https://www.puzzlescript.net/play.html?p=fa83aa67f2c9fcf1d66200aaedbc762c
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/colour-chained
+The source mentions: CC BY-NC-SA 3.0)
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.

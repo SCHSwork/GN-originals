@@ -34453,5 +34453,1758 @@
   "licenseFile": "games/arduboy/survivor/LICENSE.txt",
   "source": "https://github.com/obono/crisp-game-lib-arduboy",
   "description": "Keep people from falling off a rolling ball for as long as you can."
+ },
+ {
+  "id": 104500,
+  "name": "Mr. Rescue",
+  "author": "Simon Larsen, Lukas Hansen and contributors",
+  "authorLink": "https://github.com/SimonLarsen/mrrescue",
+  "path": "games/love/mr-rescue/index.html",
+  "cover": "covers/love/mr-rescue.png",
+  "special": [
+   "action",
+   "arcade"
+  ],
+  "license": "zlib / CC BY-SA",
+  "licenseFile": "games/love/mr-rescue/LICENSE.txt",
+  "source": "https://github.com/SimonLarsen/mrrescue",
+  "description": "Kick down doors, put out fires and carry people out of burning buildings."
+ },
+ {
+  "id": 104501,
+  "name": "Duck Marines",
+  "author": "Simon Larsen and Lukas Hansen",
+  "authorLink": "https://github.com/SimonLarsen/duckmarines",
+  "path": "games/love/duck-marines/index.html",
+  "cover": "covers/love/duck-marines.png",
+  "special": [
+   "puzzle",
+   "strategy"
+  ],
+  "license": "zlib / CC BY-SA",
+  "licenseFile": "games/love/duck-marines/LICENSE.txt",
+  "source": "https://github.com/SimonLarsen/duckmarines",
+  "description": "Place arrows to lead lines of ducks into your submarine before rivals steal them."
+ },
+ {
+  "id": 104502,
+  "name": "Sienna",
+  "author": "Simon Larsen",
+  "authorLink": "https://github.com/SimonLarsen/sienna",
+  "path": "games/love/sienna/index.html",
+  "cover": "covers/love/sienna.png",
+  "special": [
+   "platformer"
+  ],
+  "license": "zlib",
+  "licenseFile": "games/love/sienna/LICENSE.txt",
+  "source": "https://github.com/SimonLarsen/sienna",
+  "description": "Run and wall-jump through very fast levels full of spikes with one button."
+ },
+ {
+  "id": 104503,
+  "name": "90 Second Portraits",
+  "author": "Simon Larsen, Lukas Hansen and team",
+  "authorLink": "https://github.com/SimonLarsen/90-second-portraits",
+  "path": "games/love/90-second-portraits/index.html",
+  "cover": "covers/love/90-second-portraits.png",
+  "special": [
+   "arcade",
+   "sandbox"
+  ],
+  "license": "zlib / CC BY-SA",
+  "licenseFile": "games/love/90-second-portraits/LICENSE.txt",
+  "source": "https://github.com/SimonLarsen/90-second-portraits",
+  "description": "Paint a customer's portrait with big messy brushes before the time runs out."
+ },
+ {
+  "id": 104504,
+  "name": "Ortho Robot",
+  "author": "Maurice Guégan (Stabyourself)",
+  "authorLink": "https://github.com/Stabyourself/orthorobot",
+  "path": "games/love/ortho-robot/index.html",
+  "cover": "covers/love/ortho-robot.png",
+  "special": [
+   "puzzle"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/love/ortho-robot/LICENSE.txt",
+  "source": "https://github.com/Stabyourself/orthorobot",
+  "description": "Turn a 3D level until far-apart platforms look joined, then walk across."
+ },
+ {
+  "id": 104505,
+  "name": "A Village in the Sky",
+  "author": "Albert Diserholt (Drauthius)",
+  "authorLink": "https://github.com/Drauthius/a-village-in-the-sky",
+  "path": "games/love/a-village-in-the-sky/index.html",
+  "cover": "covers/love/a-village-in-the-sky.png",
+  "special": [
+   "strategy",
+   "sandbox"
+  ],
+  "license": "GPL-3.0 / CC BY-NC-SA / CC0",
+  "licenseFile": "games/love/a-village-in-the-sky/LICENSE.txt",
+  "source": "https://github.com/Drauthius/a-village-in-the-sky",
+  "description": "Build a peaceful Viking village on islands in the sky and look after its people."
+ },
+ {
+  "id": 104506,
+  "name": "Legend of Lua",
+  "author": "Challacade",
+  "authorLink": "https://github.com/challacade/legend-of-lua",
+  "path": "games/love/legend-of-lua/index.html",
+  "cover": "covers/love/legend-of-lua.png",
+  "special": [
+   "adventure",
+   "action"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/love/legend-of-lua/LICENSE.txt",
+  "source": "https://github.com/challacade/legend-of-lua",
+  "description": "Explore a green world with a sword, a bow and bombs, and fight its monsters."
+ },
+ {
+  "id": 104507,
+  "name": "Nova Pinball",
+  "author": "Wesley Werner and Eric Ahnell",
+  "authorLink": "https://github.com/wesleywerner/nova-pinball",
+  "path": "games/love/nova-pinball/index.html",
+  "cover": "covers/love/nova-pinball.png",
+  "special": [
+   "arcade",
+   "sports"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/love/nova-pinball/LICENSE.txt",
+  "source": "https://github.com/wesleywerner/nova-pinball",
+  "description": "Play a space pinball table with missions that turn a star into a nova."
+ },
+ {
+  "id": 104508,
+  "name": "Super Rogue",
+  "author": "bismuthsoft",
+  "authorLink": "https://github.com/bismuthsoft/super_rogue",
+  "path": "games/love/super-rogue/index.html",
+  "cover": "covers/love/super-rogue.png",
+  "special": [
+   "adventure",
+   "strategy"
+  ],
+  "license": "GPL-3.0",
+  "licenseFile": "games/love/super-rogue/LICENSE.txt",
+  "source": "https://github.com/bismuthsoft/super_rogue",
+  "description": "Fight through a dungeon where time only moves when you do."
+ },
+ {
+  "id": 104510,
+  "name": "Gravity Wars",
+  "author": "Boris Yakubchik",
+  "authorLink": "https://github.com/whyboris/Gravity-Wars",
+  "path": "games/love/gravity-wars/index.html",
+  "cover": "covers/love/gravity-wars.png",
+  "special": [
+   "strategy",
+   "multi"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/love/gravity-wars/LICENSE.txt",
+  "source": "https://github.com/whyboris/Gravity-Wars",
+  "description": "Bend shots around planets to hit the other player's ship."
+ },
+ {
+  "id": 104511,
+  "name": "Gravitonik",
+  "author": "Middlerun",
+  "authorLink": "https://github.com/mindreframer/love2d-games/tree/master/gravitonik",
+  "path": "games/love/gravitonik/index.html",
+  "cover": "covers/love/gravitonik.png",
+  "special": [
+   "platformer",
+   "puzzle"
+  ],
+  "license": "CC BY-NC-SA",
+  "licenseFile": "games/love/gravitonik/LICENSE.txt",
+  "source": "https://github.com/mindreframer/love2d-games/tree/master/gravitonik",
+  "description": "Jump between tiny planets that each pull you in with their own gravity."
+ },
+ {
+  "id": 104512,
+  "name": "115",
+  "author": "John Watson",
+  "authorLink": "https://github.com/mindreframer/love2d-games/tree/master/1gam-jan2013",
+  "path": "games/love/one-one-five/index.html",
+  "cover": "covers/love/one-one-five.png",
+  "special": [
+   "shooter"
+  ],
+  "license": "MIT",
+  "licenseFile": "games/love/one-one-five/LICENSE.txt",
+  "source": "https://github.com/mindreframer/love2d-games/tree/master/1gam-jan2013",
+  "description": "Fly a ship through an asteroid field, collect fuel and keep away from mines."
+ },
+ {
+  "id": 104514,
+  "name": "ExoSlime",
+  "author": "Leaf Corcoran (leafo)",
+  "authorLink": "https://github.com/leafo/ludum-dare-24",
+  "path": "games/love/exoslime/index.html",
+  "cover": "covers/love/exoslime.png",
+  "special": [
+   "action",
+   "adventure"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/love/exoslime/LICENSE.txt",
+  "source": "https://github.com/leafo/ludum-dare-24",
+  "description": "Spear slimes and other monsters room by room until you reach the final boss."
+ },
+ {
+  "id": 104515,
+  "name": "Ghostup",
+  "author": "Leaf Corcoran (leafo)",
+  "authorLink": "https://github.com/leafo/ludum-dare-28",
+  "path": "games/love/ghostup/index.html",
+  "cover": "covers/love/ghostup.png",
+  "special": [
+   "action",
+   "adventure"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/love/ghostup/LICENSE.txt",
+  "source": "https://github.com/leafo/ludum-dare-28",
+  "description": "Haunt people as a weak ghost, earn ghost bucks and buy upgrades to go deeper."
+ },
+ {
+  "id": 104516,
+  "name": "Wallrun",
+  "author": "Leaf Corcoran (leafo)",
+  "authorLink": "https://github.com/leafo/ludum-dare-30",
+  "path": "games/love/wallrun/index.html",
+  "cover": "covers/love/wallrun.png",
+  "special": [
+   "platformer",
+   "action"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/love/wallrun/LICENSE.txt",
+  "source": "https://github.com/leafo/ludum-dare-30",
+  "description": "Run up walls, leap and dive-attack across small connected worlds."
+ },
+ {
+  "id": 104517,
+  "name": "Dream Witch Erika",
+  "author": "Simon Larsen",
+  "authorLink": "https://github.com/SimonLarsen/ld30",
+  "path": "games/love/dream-witch-erika/index.html",
+  "cover": "covers/love/dream-witch-erika.png",
+  "special": [
+   "platformer",
+   "adventure"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/love/dream-witch-erika/LICENSE.txt",
+  "source": "https://github.com/SimonLarsen/ld30",
+  "description": "Explore a dream world as a young witch, find powers and open new ways."
+ },
+ {
+  "id": 104000,
+  "name": "1-2-3-Ban",
+  "author": "Alan Hazelden",
+  "authorLink": "http://www.draknek.org/games/puzzlescript/1-2-3-BAN.php",
+  "path": "games/puzzlescript/1-2-3-ban/index.html",
+  "cover": "covers/puzzlescript/1-2-3-ban.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/1-2-3-ban/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/1-2-3-ban",
+  "description": "Push blocks numbered one, two and three, where a number can only push the next one."
+ },
+ {
+  "id": 104001,
+  "name": "2D Whale World",
+  "author": "increpare",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=a3fed21da070715a46661c355b4b3d7b",
+  "path": "games/puzzlescript/2d-whale-world/index.html",
+  "cover": "covers/puzzlescript/2d-whale-world.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/2d-whale-world/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/2d-whale-world",
+  "description": "Push whales off the edge without letting their beams box you in."
+ },
+ {
+  "id": 104002,
+  "name": "A Sneeze A Day Keeps The Crates Away",
+  "author": "Alan Hazelden",
+  "authorLink": "http://www.draknek.org/games/puzzlescript/sneezing.php",
+  "path": "games/puzzlescript/a-sneeze-a-day/index.html",
+  "cover": "covers/puzzlescript/a-sneeze-a-day.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/a-sneeze-a-day/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/a-sneeze-a-day",
+  "description": "Kick up dust and sneeze to blast heavy crates onto their spots."
+ },
+ {
+  "id": 104003,
+  "name": "Aaaah! I'm Being Attacked by a Giant Tentacle!",
+  "author": "Ricky Liu",
+  "authorLink": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/aaaah-i-m-being-attacked",
+  "path": "games/puzzlescript/aaaah-i-m-being-attacked/index.html",
+  "cover": "covers/puzzlescript/aaaah-i-m-being-attacked.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/aaaah-i-m-being-attacked/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/aaaah-i-m-being-attacked",
+  "description": "Run around a room while a giant tentacle fills it behind you."
+ },
+ {
+  "id": 104004,
+  "name": "Alien Disco",
+  "author": "Toph Wells",
+  "authorLink": "https://tophwells.itch.io/alien-disco",
+  "path": "games/puzzlescript/alien-disco/index.html",
+  "cover": "covers/puzzlescript/alien-disco.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/alien-disco/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/alien-disco",
+  "description": "Warp around a dance floor to land on the right tiles."
+ },
+ {
+  "id": 104005,
+  "name": "Atlas Shrank",
+  "author": "James Noeckel",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=6994394",
+  "path": "games/puzzlescript/atlas-shrank/index.html",
+  "cover": "covers/puzzlescript/atlas-shrank.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/atlas-shrank/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/atlas-shrank",
+  "description": "Pick up and drop crates as a very small Atlas to reach each door."
+ },
+ {
+  "id": 104006,
+  "name": "Baguettes",
+  "author": "bregehr",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=acb8f759e725b2f0f879aee8a7c885bc",
+  "path": "games/puzzlescript/baguettes/index.html",
+  "cover": "covers/puzzlescript/baguettes.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/baguettes/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/baguettes",
+  "description": "Push dough balls together into baguettes and get them into the oven."
+ },
+ {
+  "id": 104007,
+  "name": "Beam Islands",
+  "author": "mjau",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=2b9ece642cd7cdfb4a5f2c9fa8455e40",
+  "path": "games/puzzlescript/beam-islands/index.html",
+  "cover": "covers/puzzlescript/beam-islands.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/beam-islands/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/beam-islands",
+  "description": "Merge floating islands and use them to block dangerous beams."
+ },
+ {
+  "id": 104008,
+  "name": "Botsket Ball",
+  "author": "Unknown",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=11e4b70206715622bc03cc5cae16e650",
+  "path": "games/puzzlescript/botsket-ball/index.html",
+  "cover": "covers/puzzlescript/botsket-ball.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/botsket-ball/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/botsket-ball",
+  "description": "Draw robots and paths that carry the ball to the net, then press play."
+ },
+ {
+  "id": 104009,
+  "name": "Bouncers",
+  "author": "Tyler Glaiel",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=8a488a33aa103b51c1d5e6d893cef01b",
+  "path": "games/puzzlescript/bouncers/index.html",
+  "cover": "covers/puzzlescript/bouncers.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/bouncers/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/bouncers",
+  "description": "Place bouncers so that the ball ends up in the hole."
+ },
+ {
+  "id": 104010,
+  "name": "Boxes & Balloons",
+  "author": "Ben Reilly",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=ee39bfe12012c774acfc5e3d32fb4f89",
+  "path": "games/puzzlescript/boxes-and-balloons/index.html",
+  "cover": "covers/puzzlescript/boxes-and-balloons.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/boxes-and-balloons/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/boxes-and-balloons",
+  "description": "Balance crates and balloons as platforms in side-view levels."
+ },
+ {
+  "id": 104011,
+  "name": "Boxes Love Bloxing Gloves",
+  "author": "Alan Hazelden",
+  "authorLink": "http://www.draknek.org/games/puzzlescript/boxing-gloves.php",
+  "path": "games/puzzlescript/boxes-love-bloxing-gloves/index.html",
+  "cover": "covers/puzzlescript/boxes-love-bloxing-gloves.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/boxes-love-bloxing-gloves/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/boxes-love-bloxing-gloves",
+  "description": "Set off boxing gloves to punch boxes onto their targets."
+ },
+ {
+  "id": 104012,
+  "name": "Bubble Butler",
+  "author": "John M. Williams",
+  "authorLink": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/bubble-butler",
+  "path": "games/puzzlescript/bubble-butler/index.html",
+  "cover": "covers/puzzlescript/bubble-butler.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/bubble-butler/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/bubble-butler",
+  "description": "Blow bubbles around objects to move them over holes and lava."
+ },
+ {
+  "id": 104013,
+  "name": "Memories Of Castlemouse",
+  "author": "Wayne Myers",
+  "authorLink": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/castlemouse",
+  "path": "games/puzzlescript/castlemouse/index.html",
+  "cover": "covers/puzzlescript/castlemouse.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/castlemouse/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/castlemouse",
+  "description": "Move elephants, dogs, cats and a mouse one square at a time as they scare each other."
+ },
+ {
+  "id": 104014,
+  "name": "Coin Counter",
+  "author": "Unknown",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=9ebe1e5ad44ac22259343de170a3b337",
+  "path": "games/puzzlescript/coin-counter/index.html",
+  "cover": "covers/puzzlescript/coin-counter.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/coin-counter/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/coin-counter",
+  "description": "Collect the right total of coins before you call the level done."
+ },
+ {
+  "id": 104015,
+  "name": "Colour Chained",
+  "author": "Dennis Au",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=fa83aa67f2c9fcf1d66200aaedbc762c",
+  "path": "games/puzzlescript/colour-chained/index.html",
+  "cover": "covers/puzzlescript/colour-chained.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/colour-chained/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/colour-chained",
+  "description": "Rotate and drop falling pieces to match three colors."
+ },
+ {
+  "id": 104016,
+  "name": "Cratopia",
+  "author": "CHz",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=149f97b5a78fa1d16870bd31fc070bfe",
+  "path": "games/puzzlescript/cratopia/index.html",
+  "cover": "covers/puzzlescript/cratopia.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/cratopia/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/cratopia",
+  "description": "Push, climb and rain down crates to reach every orb."
+ },
+ {
+  "id": 104017,
+  "name": "Cute Train",
+  "author": "Mark Wonnacott",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=5fa6a39d644ac0b4bffd8371b29a5c79",
+  "path": "games/puzzlescript/cute-train/index.html",
+  "cover": "covers/puzzlescript/cute-train.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/cute-train/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/cute-train",
+  "description": "Push carts and tracks around a beach so a cute train can get through."
+ },
+ {
+  "id": 104018,
+  "name": "Dang I'm Huge",
+  "author": "Guilherme Tows",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=c2b1a17ffdab0969993336c643dafe6c",
+  "path": "games/puzzlescript/dang-i-m-huge/index.html",
+  "cover": "covers/puzzlescript/dang-i-m-huge.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/dang-i-m-huge/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/dang-i-m-huge",
+  "description": "Grow from tiny to huge and stomp every tile on the way."
+ },
+ {
+  "id": 104019,
+  "name": "Dangerous Dungeon",
+  "author": "Unknown",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=cbdb2df1e843449b8aec56b7cdae036a",
+  "path": "games/puzzlescript/dangerous-dungeon/index.html",
+  "cover": "covers/puzzlescript/dangerous-dungeon.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/dangerous-dungeon/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/dangerous-dungeon",
+  "description": "Avoid spikes and the monster's gaze to escape a dungeon."
+ },
+ {
+  "id": 104020,
+  "name": "Drop Swap",
+  "author": "Aaron Steed",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=0134940bf3e905b6a941c510e5c8ec7e",
+  "path": "games/puzzlescript/drop-swap/index.html",
+  "cover": "covers/puzzlescript/drop-swap.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/drop-swap/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/drop-swap",
+  "description": "Swap falling pieces to match three and collect the marked orbs."
+ },
+ {
+  "id": 104021,
+  "name": "Dungeon Janitor",
+  "author": "Farbs",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=2364a778ad57da6f781fc35876aa5802",
+  "path": "games/puzzlescript/dungeon-janitor/index.html",
+  "cover": "covers/puzzlescript/dungeon-janitor.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/dungeon-janitor/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/dungeon-janitor",
+  "description": "Mop up all the slime without walking back through it."
+ },
+ {
+  "id": 104022,
+  "name": "Easy Enigma",
+  "author": "Unknown",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=a95269130d520a58adf710b692d1e52e",
+  "path": "games/puzzlescript/easy-enigma/index.html",
+  "cover": "covers/puzzlescript/easy-enigma.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/easy-enigma/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/easy-enigma",
+  "description": "Solve twenty-five short rooms that each hide one small trick."
+ },
+ {
+  "id": 104023,
+  "name": "Element Walkers",
+  "author": "Ove Ahlman",
+  "authorLink": "https://oveahlman.itch.io/elementwalkers",
+  "path": "games/puzzlescript/element-walkers/index.html",
+  "cover": "covers/puzzlescript/element-walkers.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/element-walkers/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/element-walkers",
+  "description": "Switch between colored characters who each paint and walk their own tiles."
+ },
+ {
+  "id": 104024,
+  "name": "Enqueue",
+  "author": "Allen Webster",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=e293906af7a3057b0f2a191d3e555b41",
+  "path": "games/puzzlescript/enqueue/index.html",
+  "cover": "covers/puzzlescript/enqueue.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/enqueue/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/enqueue",
+  "description": "Walk so that the colors you pick up line up in the right order."
+ },
+ {
+  "id": 104025,
+  "name": "ESL Puzzle Game",
+  "author": "A.R.Nakama",
+  "authorLink": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/esl-puzzle-game",
+  "path": "games/puzzlescript/esl-puzzle-game/index.html",
+  "cover": "covers/puzzlescript/esl-puzzle-game.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/esl-puzzle-game/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/esl-puzzle-game",
+  "description": "Push and pull colored blocks while the level hints come in funny broken English."
+ },
+ {
+  "id": 104026,
+  "name": "ESL Puzzle Game: Challenge Mode",
+  "author": "A.R.Nakama",
+  "authorLink": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/esl-puzzle-game-challenge-mode",
+  "path": "games/puzzlescript/esl-puzzle-game-challenge-mode/index.html",
+  "cover": "covers/puzzlescript/esl-puzzle-game-challenge-mode.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/esl-puzzle-game-challenge-mode/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/esl-puzzle-game-challenge-mode",
+  "description": "Push and pull colored blocks in ten harder levels."
+ },
+ {
+  "id": 104027,
+  "name": "Explod",
+  "author": "CHz",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=b21cd47f940494b35b84044f49abe188",
+  "path": "games/puzzlescript/explod/index.html",
+  "cover": "covers/puzzlescript/explod.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/explod/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/explod",
+  "description": "Push bombs, light fuses and blow open a way to the goal."
+ },
+ {
+  "id": 104028,
+  "name": "Fatigued square maze",
+  "author": "Ove Ahlman",
+  "authorLink": "https://oveahlman.itch.io/fatigued-square-maze",
+  "path": "games/puzzlescript/fatigued-square-maze/index.html",
+  "cover": "covers/puzzlescript/fatigued-square-maze.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/fatigued-square-maze/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/fatigued-square-maze",
+  "description": "Cross a maze where you can only use each direction a few times."
+ },
+ {
+  "id": 104029,
+  "name": "Finding my body",
+  "author": "Ove Ahlman",
+  "authorLink": "https://oveahlman.itch.io/finding-my-body",
+  "path": "games/puzzlescript/finding-my-body/index.html",
+  "cover": "covers/puzzlescript/finding-my-body.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/finding-my-body/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/finding-my-body",
+  "description": "Push enemies onto their marks as a small lost head."
+ },
+ {
+  "id": 104030,
+  "name": "Fish Friend",
+  "author": "Unknown",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=5e841571fd059992949fe6940bc95475",
+  "path": "games/puzzlescript/fish-friend/index.html",
+  "cover": "covers/puzzlescript/fish-friend.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/fish-friend/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/fish-friend",
+  "description": "Move a human and a fish together where one needs air and the other water."
+ },
+ {
+  "id": 104031,
+  "name": "Flying Kick",
+  "author": "Aaron Steed",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=4f00d9a8a798fa2ebb0aae488df206a1",
+  "path": "games/puzzlescript/flying-kick/index.html",
+  "cover": "covers/puzzlescript/flying-kick.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/flying-kick/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/flying-kick",
+  "description": "Kick crates and yourself across rooms full of spikes."
+ },
+ {
+  "id": 104032,
+  "name": "Garten der Medusen",
+  "author": "Stephen Lavelle",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=a4829564ab394e720a82cf25d6c9cd91",
+  "path": "games/puzzlescript/garten-der-medusen/index.html",
+  "cover": "covers/puzzlescript/garten-der-medusen.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/garten-der-medusen/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/garten-der-medusen",
+  "description": "Turn medusas to stone in a garden without being seen by them."
+ },
+ {
+  "id": 104033,
+  "name": "Gobble Rush!",
+  "author": "Mark Richardson",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=6a5f68904f1cdb4c91904754719d267e",
+  "path": "games/puzzlescript/gobble-rush/index.html",
+  "cover": "covers/puzzlescript/gobble-rush.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/gobble-rush/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/gobble-rush",
+  "description": "Sneak around chickens as a hungry animal and don't get spotted."
+ },
+ {
+  "id": 104034,
+  "name": "Hack the Net",
+  "author": "Alan Hazelden",
+  "authorLink": "http://www.draknek.org/games/puzzlescript/hack-the-net.php",
+  "path": "games/puzzlescript/hack-the-net/index.html",
+  "cover": "covers/puzzlescript/hack-the-net.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/hack-the-net/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/hack-the-net",
+  "description": "Follow network lines, dodge the anti-virus and reach every target node."
+ },
+ {
+  "id": 104035,
+  "name": "Hazard Golf",
+  "author": "Mark Richardson",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=6dcb8b956d77a3a7dff4c129c58cfa1f",
+  "path": "games/puzzlescript/hazard-golf/index.html",
+  "cover": "covers/puzzlescript/hazard-golf.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/hazard-golf/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/hazard-golf",
+  "description": "Aim and play a round of golf past trees, cracks and bears."
+ },
+ {
+  "id": 104036,
+  "name": "Herding Hero",
+  "author": "Joel Fox and Mike Gelbart",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=134ec80673905d7b4eef543be2a774fc",
+  "path": "games/puzzlescript/herding-hero/index.html",
+  "cover": "covers/puzzlescript/herding-hero.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/herding-hero/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/herding-hero",
+  "description": "Herd goats and push fences as a farm dog on many small farms."
+ },
+ {
+  "id": 104037,
+  "name": "Heroes of Sokoban III: The Bard and The Druid",
+  "author": "Jonah Ostroff",
+  "authorLink": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/heroes-of-sokoban-iii",
+  "path": "games/puzzlescript/heroes-of-sokoban-iii/index.html",
+  "cover": "covers/puzzlescript/heroes-of-sokoban-iii.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/heroes-of-sokoban-iii/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/heroes-of-sokoban-iii",
+  "description": "Switch between heroes such as a bard who charms crates to open the way."
+ },
+ {
+  "id": 104038,
+  "name": "Ice Cream Stick",
+  "author": "Baku",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=1f30ec05343d7bdba25f2baf19de2d87",
+  "path": "games/puzzlescript/ice-cream-stick/index.html",
+  "cover": "covers/puzzlescript/ice-cream-stick.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/ice-cream-stick/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/ice-cream-stick",
+  "description": "Collect sweet dumplings on a stick that turns with you."
+ },
+ {
+  "id": 104039,
+  "name": "IceCrates",
+  "author": "Tyler Glaiel",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=f0b9b8e95d0bc87c9fb9e411756daa23",
+  "path": "games/puzzlescript/icecrates/index.html",
+  "cover": "covers/puzzlescript/icecrates.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/icecrates/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/icecrates",
+  "description": "Slide over ice and push crates to stop in the right place."
+ },
+ {
+  "id": 104040,
+  "name": "It Dies In The Light",
+  "author": "Christopher Wells",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=b5e53f43cdfa86f92270610cf616a483",
+  "path": "games/puzzlescript/it-dies-in-the-light/index.html",
+  "cover": "covers/puzzlescript/it-dies-in-the-light.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/it-dies-in-the-light/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/it-dies-in-the-light",
+  "description": "Bend light with crates, glass and prisms to reach the shadows."
+ },
+ {
+  "id": 104041,
+  "name": "JAM3 Game",
+  "author": "chaotic_iak",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=fd771bca5a1f6b4023fd2e16811688be",
+  "path": "games/puzzlescript/jam3-game/index.html",
+  "cover": "covers/puzzlescript/jam3-game.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/jam3-game/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/jam3-game",
+  "description": "Push gems into rows of three with a new target each level."
+ },
+ {
+  "id": 104042,
+  "name": "Kettle",
+  "author": "stephen lavelle",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=d7c7100e28c3cf0e60f8a5f56dabc457",
+  "path": "games/puzzlescript/kettle/index.html",
+  "cover": "covers/puzzlescript/kettle.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/kettle/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/kettle",
+  "description": "Command lines of police to push everyone into one square."
+ },
+ {
+  "id": 104043,
+  "name": "Knightoban",
+  "author": "Nick Sperry",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=2d2fd4a272739ef04ff08d634e5e0d7f",
+  "path": "games/puzzlescript/knightoban/index.html",
+  "cover": "covers/puzzlescript/knightoban.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/knightoban/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/knightoban",
+  "description": "Push crates, then place them with a chess knight's jump."
+ },
+ {
+  "id": 104044,
+  "name": "The Lil' Purple Marble",
+  "author": "Hoboken Pudding",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=66a3fe32cd0c02188b502043c78f9899",
+  "path": "games/puzzlescript/lil-purple/index.html",
+  "cover": "covers/puzzlescript/lil-purple.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/lil-purple/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/lil-purple",
+  "description": "Hop a purple marble over holes and ice to collect golden rings."
+ },
+ {
+  "id": 104045,
+  "name": "Lime Rick",
+  "author": "Tommi Tuovinen",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=5b51dfdb2f48ccedec33b0898e54f532",
+  "path": "games/puzzlescript/lime-rick/index.html",
+  "cover": "covers/puzzlescript/lime-rick.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/lime-rick/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/lime-rick",
+  "description": "Stretch a lime-green creature upward and climb on its body to the exit."
+ },
+ {
+  "id": 104046,
+  "name": "Line of Sight",
+  "author": "Joel Fox and Mike Gelbart",
+  "authorLink": "https://joel-fox.itch.io/line-of-sight",
+  "path": "games/puzzlescript/line-of-sight/index.html",
+  "cover": "covers/puzzlescript/line-of-sight.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/line-of-sight/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/line-of-sight",
+  "description": "Move crates and towers until every tower can see another one."
+ },
+ {
+  "id": 104047,
+  "name": "Linked",
+  "author": "Unknown",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=4183971eb94557d86479d4cced4c3d24",
+  "path": "games/puzzlescript/linked/index.html",
+  "cover": "covers/puzzlescript/linked.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/linked/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/linked",
+  "description": "Push blocks on two layers that can be linked together."
+ },
+ {
+  "id": 104048,
+  "name": "Love and Pieces",
+  "author": "lexaloffle",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=372087f4734188ee8bc66acd1360b6e4",
+  "path": "games/puzzlescript/love-and-pieces/index.html",
+  "cover": "covers/puzzlescript/love-and-pieces.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/love-and-pieces/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/love-and-pieces",
+  "description": "Pick up gray blocks that stick to you until you have the right shape."
+ },
+ {
+  "id": 104049,
+  "name": "Maera Public Works",
+  "author": "CHz",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=e3eb8a58787f1ac88cb37b6dbc5a292b",
+  "path": "games/puzzlescript/maera-public-works/index.html",
+  "cover": "covers/puzzlescript/maera-public-works.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/maera-public-works/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/maera-public-works",
+  "description": "Push crates and climb ladders to fix a town's ditches."
+ },
+ {
+  "id": 104050,
+  "name": "Manic Ammo",
+  "author": "David Eastman",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=5eda0138c3d852b27b9c5cd3ca11582e",
+  "path": "games/puzzlescript/manic-ammo/index.html",
+  "cover": "covers/puzzlescript/manic-ammo.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/manic-ammo/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/manic-ammo",
+  "description": "Push guns and shells in a bunker and don't set off the wrong one."
+ },
+ {
+  "id": 104051,
+  "name": "Marble Shoot",
+  "author": "Stuart Burfield",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=7ea61f2862095950611d07cc27015851",
+  "path": "games/puzzlescript/marble-shoot/index.html",
+  "cover": "covers/puzzlescript/marble-shoot.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/marble-shoot/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/marble-shoot",
+  "description": "Shoot marbles so arrows send them into their goals."
+ },
+ {
+  "id": 104052,
+  "name": "MatchPub",
+  "author": "bregehr",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=c245fcffc400e90732a452cf6a4c099d",
+  "path": "games/puzzlescript/matchpub/index.html",
+  "cover": "covers/puzzlescript/matchpub.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/matchpub/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/matchpub",
+  "description": "Match things in a pub by pushing them together, with a fixed number of moves."
+ },
+ {
+  "id": 104053,
+  "name": "Microban",
+  "author": "David Skinner",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=69d053ed70273e3dc4bd5a8f684a6a66",
+  "path": "games/puzzlescript/microban/index.html",
+  "cover": "covers/puzzlescript/microban.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/microban/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/microban",
+  "description": "Push crates onto targets in ten classic small warehouses."
+ },
+ {
+  "id": 104054,
+  "name": "Midas",
+  "author": "wanderlands",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=406fdfd9e17d9b39bf16f9b6f6071a97",
+  "path": "games/puzzlescript/midas/index.html",
+  "cover": "covers/puzzlescript/midas.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/midas/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/midas",
+  "description": "Turn what you touch into gold and use it to climb to someone you love."
+ },
+ {
+  "id": 104055,
+  "name": "Mirror Isles",
+  "author": "Alan Hazelden",
+  "authorLink": "http://www.draknek.org/games/puzzlescript/mirrors.php",
+  "path": "games/puzzlescript/mirror-isles/index.html",
+  "cover": "covers/puzzlescript/mirror-isles.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/mirror-isles/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/mirror-isles",
+  "description": "Swap places with your mirror image to cross between islands."
+ },
+ {
+  "id": 104056,
+  "name": "Mirror Mines",
+  "author": "Marcos Donnantuoni",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=7375ea35efdd23517a4588b9af589e5b",
+  "path": "games/puzzlescript/mirror-mines/index.html",
+  "cover": "covers/puzzlescript/mirror-mines.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/mirror-mines/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/mirror-mines",
+  "description": "Push ore that reflects light so the beam opens the mine door."
+ },
+ {
+  "id": 104057,
+  "name": "Miss Direction",
+  "author": "Malcolm Tyrrell",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=181f370a15625905ca6e844a972a4abf",
+  "path": "games/puzzlescript/miss-direction/index.html",
+  "cover": "covers/puzzlescript/miss-direction.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/miss-direction/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/miss-direction",
+  "description": "Walk on the walls and flip gravity through sixty-seven rooms."
+ },
+ {
+  "id": 104058,
+  "name": "Modality",
+  "author": "Sean Barrett",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=a50bbd6c0fa497e0a83a0f863af47ffd",
+  "path": "games/puzzlescript/modality/index.html",
+  "cover": "covers/puzzlescript/modality.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/modality/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/modality",
+  "description": "Push crates between black and white areas that follow different rules."
+ },
+ {
+  "id": 104059,
+  "name": "Monkey Ruins",
+  "author": "Sky",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=aef004d4ddf1fbd66179c04a7a8fd3f5",
+  "path": "games/puzzlescript/monkey-ruins/index.html",
+  "cover": "covers/puzzlescript/monkey-ruins.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/monkey-ruins/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/monkey-ruins",
+  "description": "Dig through sand in old ruins as a monkey."
+ },
+ {
+  "id": 104060,
+  "name": "Movement Garden",
+  "author": "Jack Kutilek",
+  "authorLink": "https://jackkutilek.itch.io/movement-garden",
+  "path": "games/puzzlescript/movement-garden/index.html",
+  "cover": "covers/puzzlescript/movement-garden.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/movement-garden/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/movement-garden",
+  "description": "Visit shrines that change how you can move."
+ },
+ {
+  "id": 104061,
+  "name": "Mowing",
+  "author": "Unknown",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=332c05c6247230db8b9367b66098bdc8",
+  "path": "games/puzzlescript/mowing/index.html",
+  "cover": "covers/puzzlescript/mowing.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/mowing/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/mowing",
+  "description": "Swing a sword to cut all the grass around trees and rocks."
+ },
+ {
+  "id": 104062,
+  "name": "Newton's Crates",
+  "author": "Andrey Shevchuk",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=ab33099802e0e151bbfd3861876da9cb",
+  "path": "games/puzzlescript/newton-s-crates/index.html",
+  "cover": "covers/puzzlescript/newton-s-crates.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/newton-s-crates/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/newton-s-crates",
+  "description": "Push crates that keep sliding until something stops them."
+ },
+ {
+  "id": 104063,
+  "name": "Okosban",
+  "author": "Ove Ahlman",
+  "authorLink": "https://oveahlman.itch.io/okosban",
+  "path": "games/puzzlescript/okosban/index.html",
+  "cover": "covers/puzzlescript/okosban.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/okosban/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/okosban",
+  "description": "Pull crates instead of pushing them."
+ },
+ {
+  "id": 104064,
+  "name": "Oskar's Maze",
+  "author": "Whuk Games",
+  "authorLink": "https://ayelis.itch.io/oskars-maze",
+  "path": "games/puzzlescript/oskars-maze/index.html",
+  "cover": "covers/puzzlescript/oskars-maze.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/oskars-maze/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/oskars-maze",
+  "description": "Slide a 3D cross through three mazes at the same time."
+ },
+ {
+  "id": 104065,
+  "name": "Pants, Shirt, Cap",
+  "author": "Jaewoong Hwang",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=457c6d8be68ffb6d921211d40ca48c15",
+  "path": "games/puzzlescript/pants-shirt-cap/index.html",
+  "cover": "covers/puzzlescript/pants-shirt-cap.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/pants-shirt-cap/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/pants-shirt-cap",
+  "description": "Get dressed in the right order before the package arrives."
+ },
+ {
+  "id": 104066,
+  "name": "ParaLands",
+  "author": "Lukas",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=08be4edbe4649b9cfbb37daec1264231",
+  "path": "games/puzzlescript/paralands/index.html",
+  "cover": "covers/puzzlescript/paralands.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/paralands/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/paralands",
+  "description": "Move platforms that only exist while you stand in the right half of the world."
+ },
+ {
+  "id": 104067,
+  "name": "Pot Wash Panic",
+  "author": "Dan Howard",
+  "authorLink": "https://hauntpun.itch.io/pot-wash-panic",
+  "path": "games/puzzlescript/pot-wash-panic/index.html",
+  "cover": "covers/puzzlescript/pot-wash-panic.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/pot-wash-panic/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/pot-wash-panic",
+  "description": "Wash dirty dishes in clean water and put them on the trolley."
+ },
+ {
+  "id": 104068,
+  "name": "PrograMaze",
+  "author": "Adam Gashlin",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=dbf240983263bef164e1b5a9403ccc76",
+  "path": "games/puzzlescript/programaze/index.html",
+  "cover": "covers/puzzlescript/programaze.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/programaze/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/programaze",
+  "description": "Edit the lines of a tiny program so a block walks to its goal."
+ },
+ {
+  "id": 104069,
+  "name": "Punt mazes",
+  "author": "mathgrant et al.",
+  "authorLink": "https://chz.itch.io/punt-mazes",
+  "path": "games/puzzlescript/punt-mazes/index.html",
+  "cover": "covers/puzzlescript/punt-mazes.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/punt-mazes/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/punt-mazes",
+  "description": "Kick a puck across checkerboard mazes and stop it on the target."
+ },
+ {
+  "id": 104070,
+  "name": "Pushcat Jr",
+  "author": "Zut!",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=e13482e035a5f75e9b0e4d0b5f28f8b6",
+  "path": "games/puzzlescript/pushcat-jr/index.html",
+  "cover": "covers/puzzlescript/pushcat-jr.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/pushcat-jr/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/pushcat-jr",
+  "description": "Dig and push boulders as a cat to match gems and collect coins."
+ },
+ {
+  "id": 104071,
+  "name": "Rainbow Keys Plus",
+  "author": "Zelveri",
+  "authorLink": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/rainbow-keys-plus",
+  "path": "games/puzzlescript/rainbow-keys-plus/index.html",
+  "cover": "covers/puzzlescript/rainbow-keys-plus.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/rainbow-keys-plus/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/rainbow-keys-plus",
+  "description": "Carry colored keys to matching holes to open the chamber."
+ },
+ {
+  "id": 104072,
+  "name": "Robot Repairs",
+  "author": "Weeble",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=6b958e449b7dcb2d1582fe4da343ca97",
+  "path": "games/puzzlescript/robot-repairs-1-2/index.html",
+  "cover": "covers/puzzlescript/robot-repairs-1-2.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/robot-repairs-1-2/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/robot-repairs-1-2",
+  "description": "Push power cores into sockets as a robot fixing its base."
+ },
+ {
+  "id": 104073,
+  "name": "Rock, Paper, Scissors Puzzle",
+  "author": "chaotic_iak",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=6daa8b63cf79202cd085c1b168048c09",
+  "path": "games/puzzlescript/rock-paper-scissors/index.html",
+  "cover": "covers/puzzlescript/rock-paper-scissors.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/rock-paper-scissors/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/rock-paper-scissors",
+  "description": "Push rocks, paper and scissors that beat each other to collect gems."
+ },
+ {
+  "id": 104074,
+  "name": "Singleton Traffic",
+  "author": "Toph Wells",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=ff72f059a4b217d130e6ed5f9947646d",
+  "path": "games/puzzlescript/singleton-traffic/index.html",
+  "cover": "covers/puzzlescript/singleton-traffic.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/singleton-traffic/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/singleton-traffic",
+  "description": "Slide tiles past each other until nothing can move any more."
+ },
+ {
+  "id": 104075,
+  "name": "Skipping Stones to Lonely Homes",
+  "author": "Alan Hazelden",
+  "authorLink": "http://www.draknek.org/games/puzzlescript/skipping-stones.php",
+  "path": "games/puzzlescript/skipping-stones/index.html",
+  "cover": "covers/puzzlescript/skipping-stones.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/skipping-stones/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/skipping-stones",
+  "description": "Skip stones over water to build paths between small islands."
+ },
+ {
+  "id": 104076,
+  "name": "Slime Saga",
+  "author": "Alan Hazelden",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=22a8707b469222e4a7d5",
+  "path": "games/puzzlescript/slime-saga/index.html",
+  "cover": "covers/puzzlescript/slime-saga.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/slime-saga/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/slime-saga",
+  "description": "Push slimes that stick together into one big shape."
+ },
+ {
+  "id": 104077,
+  "name": "Slime Swap",
+  "author": "Alan Hazelden",
+  "authorLink": "http://www.draknek.org/games/puzzlescript/slime-swap.php",
+  "path": "games/puzzlescript/slime-swap/index.html",
+  "cover": "covers/puzzlescript/slime-swap.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/slime-swap/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/slime-swap",
+  "description": "Swap places with slimes to get around each room."
+ },
+ {
+  "id": 104078,
+  "name": "Smother",
+  "author": "Team Borse",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=86bfa2b11d7b489dab4d410bdf245f49",
+  "path": "games/puzzlescript/smother/index.html",
+  "cover": "covers/puzzlescript/smother.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/smother/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/smother",
+  "description": "Hide behind a protector who blocks lasers but also gets in your way."
+ },
+ {
+  "id": 104079,
+  "name": "Sokoboros",
+  "author": "Trevor Newton",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=542b97948cb1d377dce6d276c0bcd9d5",
+  "path": "games/puzzlescript/sokoboros/index.html",
+  "cover": "covers/puzzlescript/sokoboros.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/sokoboros/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/sokoboros",
+  "description": "Push crates as a snake that grows with every apple."
+ },
+ {
+  "id": 104080,
+  "name": "Sokofun Clone",
+  "author": "ncrecc",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=cb8800a16dd6f73012900953ebde3e4e",
+  "path": "games/puzzlescript/sokofun-clone/index.html",
+  "cover": "covers/puzzlescript/sokofun-clone.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/sokofun-clone/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/sokofun-clone",
+  "description": "Try pins, lasers, holes and other twists on crate pushing."
+ },
+ {
+  "id": 104081,
+  "name": "Spacekoban",
+  "author": "Connorses",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=6a6c07f71d7039e4155e",
+  "path": "games/puzzlescript/spacekoban/index.html",
+  "cover": "covers/puzzlescript/spacekoban.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/spacekoban/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/spacekoban",
+  "description": "Push crates on a space station with ladders and beams."
+ },
+ {
+  "id": 104082,
+  "name": "Spider's Hollow",
+  "author": "John Thyer",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=b8cb7c315faf4b28601c7d411fe70993",
+  "path": "games/puzzlescript/spider-s-hollow/index.html",
+  "cover": "covers/puzzlescript/spider-s-hollow.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/spider-s-hollow/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/spider-s-hollow",
+  "description": "Cut through webs in an old tree to rescue lost fairies."
+ },
+ {
+  "id": 104083,
+  "name": "Spikes 'n' Stuff",
+  "author": "Alan Hazelden",
+  "authorLink": "http://www.draknek.org/games/puzzlescript/spikes-n-stuff.php",
+  "path": "games/puzzlescript/spikes-n-stuff/index.html",
+  "cover": "covers/puzzlescript/spikes-n-stuff.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/spikes-n-stuff/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/spikes-n-stuff",
+  "description": "Push crates over spike traps and don't step on armed ones."
+ },
+ {
+  "id": 104084,
+  "name": "Spooky Pumpkin Game",
+  "author": "Alan Hazelden",
+  "authorLink": "http://www.draknek.org/games/puzzlescript/pumpkin.php",
+  "path": "games/puzzlescript/spooky-pumpkin-game/index.html",
+  "cover": "covers/puzzlescript/spooky-pumpkin-game.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/spooky-pumpkin-game/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/spooky-pumpkin-game",
+  "description": "Push candles into pumpkins so they light up a dark room."
+ },
+ {
+  "id": 104085,
+  "name": "Stairs",
+  "author": "Unknown",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=2825915f92c5c3461a3b57e40099de35",
+  "path": "games/puzzlescript/stairs/index.html",
+  "cover": "covers/puzzlescript/stairs.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/stairs/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/stairs",
+  "description": "Climb and lower stairs step by step to reach the goal."
+ },
+ {
+  "id": 104086,
+  "name": "Stand Off",
+  "author": "Mark Richardson",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=9a1172cfa00cfb1e932514b6f101ef6d",
+  "path": "games/puzzlescript/stand-off/index.html",
+  "cover": "covers/puzzlescript/stand-off.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/stand-off/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/stand-off",
+  "description": "Point your two guns at the right outlaws before you walk past."
+ },
+ {
+  "id": 104087,
+  "name": "SwapBot",
+  "author": "John Williams",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=e86e1d6cf24307499c1cd1aaaa733a91",
+  "path": "games/puzzlescript/swapbot/index.html",
+  "cover": "covers/puzzlescript/swapbot.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/swapbot/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/swapbot",
+  "description": "Swap any two tiles with a robot's limited batteries."
+ },
+ {
+  "id": 104088,
+  "name": "Take Heart Lass",
+  "author": "Kevin Zuhn",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=6902186",
+  "path": "games/puzzlescript/take-heart-lass/index.html",
+  "cover": "covers/puzzlescript/take-heart-lass.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/take-heart-lass/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/take-heart-lass",
+  "description": "Bring hope to the tiles around you before despair spreads."
+ },
+ {
+  "id": 104089,
+  "name": "Telefrag",
+  "author": "CHz",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=c700c4711064b71e6b72c3f5e2dc67ad",
+  "path": "games/puzzlescript/telefrag/index.html",
+  "cover": "covers/puzzlescript/telefrag.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/telefrag/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/telefrag",
+  "description": "Drive a forklift and use teleporters to clear a path through the blocks."
+ },
+ {
+  "id": 104090,
+  "name": "The Saga of the Candy Scroll",
+  "author": "Jim Palmeri",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=839e07e805520591bc5e64c7ecf73409",
+  "path": "games/puzzlescript/the-saga-of-the-candy-scroll/index.html",
+  "cover": "covers/puzzlescript/the-saga-of-the-candy-scroll.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/the-saga-of-the-candy-scroll/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/the-saga-of-the-candy-scroll",
+  "description": "Clear all the candy on the way out of a magical candy world."
+ },
+ {
+  "id": 104091,
+  "name": "The Workshop",
+  "author": "bregehr",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=05ae3176db4aa399973038a671ca7f73",
+  "path": "games/puzzlescript/the-workshop/index.html",
+  "cover": "covers/puzzlescript/the-workshop.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/the-workshop/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/the-workshop",
+  "description": "Push blocks into cutters to make the shape on the plan."
+ },
+ {
+  "id": 104092,
+  "name": "Tidy the Cafe!",
+  "author": "Sally Bridgwater",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=754f6de4a6e6dff47a5004ad40494f77",
+  "path": "games/puzzlescript/tidy-the-cafe/index.html",
+  "cover": "covers/puzzlescript/tidy-the-cafe.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/tidy-the-cafe/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/tidy-the-cafe",
+  "description": "Push tables and chairs back into place before the cafe opens."
+ },
+ {
+  "id": 104093,
+  "name": "Tiny Treasure Hunt",
+  "author": "Weeble",
+  "authorLink": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/tiny-treasure-hunt",
+  "path": "games/puzzlescript/tiny-treasure-hunt/index.html",
+  "cover": "covers/puzzlescript/tiny-treasure-hunt.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/tiny-treasure-hunt/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/tiny-treasure-hunt",
+  "description": "Push ice and crates past fire pits to reach the treasure."
+ },
+ {
+  "id": 104094,
+  "name": "Train (PuzzleScript)",
+  "author": "Unknown",
+  "authorLink": "http://www.puzzlescript.net/play.html?p=9121824",
+  "path": "games/puzzlescript/train/index.html",
+  "cover": "covers/puzzlescript/train.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/train/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/train",
+  "description": "Hop on and off a moving train by timing your steps."
+ },
+ {
+  "id": 104095,
+  "name": "Train Braining",
+  "author": "Alan Hazelden",
+  "authorLink": "http://www.draknek.org/games/puzzlescript/train.php",
+  "path": "games/puzzlescript/train-braining/index.html",
+  "cover": "covers/puzzlescript/train-braining.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/train-braining/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/train-braining",
+  "description": "Plan train routes that pick up every cart in the right order."
+ },
+ {
+  "id": 104096,
+  "name": "Two and a Half",
+  "author": "scorched",
+  "authorLink": "https://igorsgames.itch.io/",
+  "path": "games/puzzlescript/two-and-a-half/index.html",
+  "cover": "covers/puzzlescript/two-and-a-half.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/two-and-a-half/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/two-and-a-half",
+  "description": "Help Mary, Hans and little Half across the river safely."
+ },
+ {
+  "id": 104097,
+  "name": "Unclean Residues",
+  "author": "Stephen Lavelle",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=f47cd8a5cb9288f6f2792d37e44c0bfc",
+  "path": "games/puzzlescript/unclean-residues/index.html",
+  "cover": "covers/puzzlescript/unclean-residues.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/unclean-residues/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/unclean-residues",
+  "description": "Push stones that leave stains and don't let them touch."
+ },
+ {
+  "id": 104098,
+  "name": "Unconventional Guns",
+  "author": "rectangular Tim",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=f0c040ee41c3bd3854ff50db8530355d",
+  "path": "games/puzzlescript/unconventional-guns/index.html",
+  "cover": "covers/puzzlescript/unconventional-guns.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/unconventional-guns/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/unconventional-guns",
+  "description": "Fight zombies with odd guns such as one that shoots snakes."
+ },
+ {
+  "id": 104099,
+  "name": "Yin Yang",
+  "author": "Le Slo",
+  "authorLink": "https://www.puzzlescript.net/play.html?p=7ecb41d970c1a553323726d2bea14935",
+  "path": "games/puzzlescript/yin-yang/index.html",
+  "cover": "covers/puzzlescript/yin-yang.png",
+  "special": [
+   "puzzlescript"
+  ],
+  "license": "Not checked",
+  "licenseFile": "games/puzzlescript/yin-yang/LICENSE.txt",
+  "source": "https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/yin-yang",
+  "description": "Switch between a black and a white hero who push the opposite crates."
  }
 ]

@@ -4,7 +4,7 @@ Open-source browser games for [GN 2.0](https://github.com/SCHSwork/math). Every 
 
 GN 2.0 reads `games.json` and shows these games in its **GN Originals** row. They load through jsDelivr, GitHub and githack, like the rest of the site.
 
-## Games (129 hand-picked + 40 Simon Tatham puzzles + 854 homebrew + 167 crisp-game-lib + 53 CHIP-8 + 171 Arduboy + 667 js13k + 120 WASM-4)
+## Games (145 hand-picked + 100 PuzzleScript + 40 Simon Tatham puzzles + 854 homebrew + 167 crisp-game-lib + 53 CHIP-8 + 171 Arduboy + 667 js13k + 120 WASM-4)
 
 The hundreds of tiny js13k games are listed with their credits in [JS13K-CREDITS.md](JS13K-CREDITS.md). They're in `games/js13k/`, and GN 2.0 shows them under the **js13k (tiny games)** tag.
 
@@ -13,6 +13,8 @@ The WASM-4 games (tiny retro games for the WASM-4 fantasy console) are listed wi
 The crisp-game-lib games (one-button mini games by Kenta Cho, ABA Games) are listed in [CRISP-CREDITS.md](CRISP-CREDITS.md). They're in `games/crisp/`, under the **crisp** tag.
 
 The homebrew console games (Game Boy, Game Boy Advance and NES) are listed in [HOMEBREW-CREDITS.md](HOMEBREW-CREDITS.md). They're in `games/homebrew/`, with one shared emulator.
+
+The LÖVE games are listed in [LOVE-CREDITS.md](LOVE-CREDITS.md) (`games/love/`), and the PuzzleScript games in [PUZZLESCRIPT-CREDITS.md](PUZZLESCRIPT-CREDITS.md) (`games/puzzlescript/`).
 
 The Arduboy games are listed in [ARDUBOY-CREDITS.md](ARDUBOY-CREDITS.md) and live in `games/arduboy/`.
 

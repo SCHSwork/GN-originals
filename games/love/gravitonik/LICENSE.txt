@@ -1,0 +1,29 @@
+Gravitonik by Middlerun
+https://github.com/mindreframer/love2d-games/tree/master/gravitonik
+A game made with LOVE (https://love2d.org). game.love holds the maker's own files from that page, with small fixes for LOVE 11.5 in a browser; main.lua is renamed game_main.lua and gncompat.lua is added.
+What the repository says about its license is below. Removed on request.
+
+The engine (../engine/) is love.js, MIT license, with LOVE, zlib license.
+
+
+
+---- from the readme ----
+
+
+Credits, attributions and other rubbish:
+----------------------------------------
+
+Made with the LÖVE framework
+http://www.love2d.org
+
+Inspired by the games Gravity Wars, Pluto Strikes Back by Petri Purho, and
+Duality (from GTA IV).
+
+Starfield background by Justin Zamora
+http://thebrb.com/stockpile/index.php?act=view&item=starfieldimage
+
+
+This game is released under Creative Commons Attribution-Noncommercial-
+Share Alike 3.0 Unported License
+http://creativecommons.org/licenses/by-nc-sa/3.0/
+

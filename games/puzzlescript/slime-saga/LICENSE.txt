@@ -1,0 +1,7 @@
+Slime Saga by Alan Hazelden
+https://www.puzzlescript.net/play.html?p=22a8707b469222e4a7d5
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/slime-saga
+License: not checked; no license is stated in the game's source.
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.

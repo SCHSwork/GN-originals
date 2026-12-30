@@ -1,0 +1,10 @@
+Dream Witch Erika by Simon Larsen
+https://github.com/SimonLarsen/ld30
+A game made with LOVE (https://love2d.org). game.love holds the maker's own files from that page, with small fixes for LOVE 11.5 in a browser; main.lua is renamed game_main.lua and gncompat.lua is added.
+License: not checked; none is stated in the repository. Removed on request.
+
+The engine (../engine/) is love.js, MIT license, with LOVE, zlib license.
+
+
+
+

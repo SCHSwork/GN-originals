@@ -1,0 +1,7 @@
+Marble Shoot by Stuart Burfield
+https://www.puzzlescript.net/play.html?p=7ea61f2862095950611d07cc27015851
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/marble-shoot
+The source mentions: CC00
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.

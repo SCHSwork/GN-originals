@@ -1,0 +1,7 @@
+Knightoban by Nick Sperry
+https://www.puzzlescript.net/play.html?p=2d2fd4a272739ef04ff08d634e5e0d7f
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/knightoban
+License: not checked; no license is stated in the game's source.
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.

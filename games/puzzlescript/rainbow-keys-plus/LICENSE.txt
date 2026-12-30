@@ -1,0 +1,7 @@
+Rainbow Keys Plus by Zelveri
+https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/rainbow-keys-plus
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/rainbow-keys-plus
+License: not checked; no license is stated in the game's source.
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.

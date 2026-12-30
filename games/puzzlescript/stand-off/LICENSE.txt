@@ -1,0 +1,7 @@
+Stand Off by Mark Richardson
+https://www.puzzlescript.net/play.html?p=9a1172cfa00cfb1e932514b6f101ef6d
+A PuzzleScript game. game.txt is its public source, unchanged, as found in https://github.com/philschatz/puzzlescript/tree/main/packages/puzzlescript/games/stand-off
+License: not checked; no license is stated in the game's source.
+Free to play; removed on request.
+
+The engine (../engine/) is PuzzleScript by Stephen Lavelle, MIT license.
